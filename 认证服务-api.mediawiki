@@ -72,12 +72,89 @@ Content-Type: application/json
 </pre>
 ===节点===
 ====  [POST]/nodes 创建节点====
+*请求类型 post
+*接口描述 创建节点
+*请求内容
+<pre>
+{
+"parent_id":"1419314824490dj83hs9s", --父级编号
+"name" : "POST" ,--名称
+"area_id" : "" ,--归属区域id
+"remarks" : "" --备注信息
+}
+</pre>
+*响应代码
+**201 操作成功
+*响应示例
+<pre>
+{
+"node_id":"", --编号
+"parent_id":"1419314824490dj83hs9s", --父级编号
+"name" : "POST" ,--名称
+"area_id" : "" ,--归属区域id
+"remarks" : "" --备注信息
+}
+</pre>
 ====  [PATCH]/nodes/{node_id} 修改节点====
 ====  [DELETE]/nodes/{node_id} 删除节点信息====
 ====  [GET]/nodes/{node_id} 获取节点信息====
 ====  [GET]/nodes/{node_id}/childnodes 获取下一级节点列表====
 ===用户===
 ====  [POST]/nodes/{node_id}/users 新增用户到指定节点====
+*请求类型 post
+*请求内容
+<pre>
+{
+ "user_name":"昵称",-必填
+ "password":"密码", -必填
+ "org_id":"1", --归属组织-必填
+ "node_id":"1", --归属节点-必填
+ "org_user_code":"工号/学号",-必填
+ "real_name":"真实姓名",
+ "email":"",
+ "phone":"",
+ "mobile":"",
+ "photo":"",
+ "sb_no":"",
+ "sfz_no":"",
+ "sex":"",
+ "birthday":"",
+ "sf_type":"",
+ "zw_type":"",
+ "bianzhi":"",
+ "in_date":"",
+ "end_date":"",
+ "remarks":""
+}
+</pre>
+*响应代码
+**201 操作成功
+*响应示例
+<pre>
+{
+ "user_id":"",
+ "user_name":"昵称",-必填
+ "password":"密码", -必填
+ "org_id":"1", --归属组织-必填
+ "node_id":"1", --归属节点-必填
+ "org_user_code":"工号/学号",-必填
+ "real_name":"真实姓名",
+ "email":"",
+ "phone":"",
+ "mobile":"",
+ "photo":"",
+ "sb_no":"",
+ "sfz_no":"",
+ "sex":"",
+ "birthday":"",
+ "sf_type":"",
+ "zw_type":"",
+ "bianzhi":"",
+ "in_date":"",
+ "end_date":"",
+ "remarks":""
+}
+</pre>
 ====  [PATCH]/nodes/{node_id}/users/{user_id} 修改用户====
 ====  [DELETE]/nodes/{node_id}/users{user_id} 删除用户====
 ====  [GET]/nodes/{node_id}/users 获取节点下一级用户列表====

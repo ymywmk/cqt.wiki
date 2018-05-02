@@ -3,8 +3,14 @@
 ==接口==
 ===登录===
 ==== [POST]/tokens 用户登录====
-*t1
-**t11
+*请求类型 post
+*接口描述 用户登录
+*请求参数
+{
+    "login_name": "",
+    "password": ""
+}
+*响应参数
 <pre>
 {
     "access_token": "2YotnFZFEj r1zCsicMWpAA",
@@ -17,8 +23,5 @@
 }
 </pre>
 
-* t2
-**t21
-***t211
-**t22
+
 

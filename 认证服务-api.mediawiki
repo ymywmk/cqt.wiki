@@ -42,7 +42,7 @@ Content-Type: application/json
 }
 </pre>
 
-====[POST]/tokens/{access_token}/actions/valid 令牌检查[S]====
+====[POST]/tokens/{access_token}/actions/valid 令牌检查====
 *请求类型 post
 *接口描述 检查用户登录令牌的合法性
 *URL参数说明

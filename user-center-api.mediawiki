@@ -24,6 +24,36 @@
     "user_id": "" //用户编号
 }
 </pre>
-
+====[POST]/tokens/{access_token}/actions/valid 令牌检查====
+*请求类型 post
+*接口描述 检查用户登录令牌的合法性
+*请求参数
+<pre>
+POST/v0.93/tokens/tGzv3JOkF0XG5Qx2TlKWIA/actions/valid HTTP/1.1
+HOST: aqapi.101.com
+Accept: application/json
+Content-Type: application/json
+{
+"mac":"", --签名值
+"nonce":"1419314824490:dj83hs9s", --时间戳(到毫秒) + ":" + 随机码
+"http_method" : "POST" ,--http请求方法名称
+"request_uri" : "/v2/user/get?id=13123" ,--请求的URI
+"host" : "" ,-- Header中的HOST
+}
+</pre>
+*响应参数
+<pre>
+HTTP/1.1 201OK
+Content-Type: application/json
+ 
+{
+"user_id":"", --用户编号
+"access_token" : "tGzv3JOkF0XG5Qx2TlKWIA" ,--Token
+"refresh_token" : " tGzv3J OkF0XG5Qx2TlKWIA" , --刷新用Token(该字段v0.93版本才返回)
+"mac_key" : " adij q39j dlaska9asud" , --Mac key值(该字段v0.93版本才返回)
+"expires_at" : " 2015-06-30T14:17:21.275+0800", --Token过期时间
+"server_time": " 2015-06-30T14:17:21.275+0800" -- 服务器时间
+}
+</pre>
 
 

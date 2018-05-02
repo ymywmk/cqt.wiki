@@ -25,6 +25,7 @@
     "user_id": "" //用户编号
 }
 </pre>
+
 **失败
 <pre>
 HTTP/1.1 400 BadRequest
@@ -38,6 +39,7 @@ Content-Type: application/json
 "server_time":"2015-06-30T14:17:21.275+0800"
 }
 </pre>
+
 ====[POST]/tokens/{access_token}/actions/valid 令牌检查====
 *请求类型 post
 *接口描述 检查用户登录令牌的合法性

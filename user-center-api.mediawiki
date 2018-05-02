@@ -20,7 +20,7 @@ Content-Type: application/json
 ==== [POST]/tokens 用户登录====
 *请求类型 post
 *接口描述 用户登录
-*请求参数
+*请求内容
 <pre>
 {
     "login_name": "",
@@ -44,12 +44,10 @@ Content-Type: application/json
 ====[POST]/tokens/{access_token}/actions/valid 令牌检查====
 *请求类型 post
 *接口描述 检查用户登录令牌的合法性
+*URL参数说明
+**access_token：Token
 *请求参数
 <pre>
-POST/v0.93/tokens/tGzv3JOkF0XG5Qx2TlKWIA/actions/valid HTTP/1.1
-HOST: aqapi.101.com
-Accept: application/json
-Content-Type: application/json
 {
 "mac":"", --签名值
 "nonce":"1419314824490:dj83hs9s", --时间戳(到毫秒) + ":" + 随机码
@@ -60,9 +58,7 @@ Content-Type: application/json
 </pre>
 *响应参数
 <pre>
-HTTP/1.1 201OK
-Content-Type: application/json
- 
+
 {
 "user_id":"", --用户编号
 "access_token" : "tGzv3JOkF0XG5Qx2TlKWIA" ,--Token

@@ -73,7 +73,7 @@ Content-Type: application/json
 ===节点===
 ====  [POST]/nodes 创建节点====
 ====  [PATCH]/nodes/{node_id} 修改节点====
-====  [DELETE]/nodes/{node_id} 获取节点信息====
+====  [DELETE]/nodes/{node_id} 删除节点信息====
 ====  [GET]/nodes/{node_id} 获取节点信息====
 ====  [GET]/nodes/{node_id}/childnodes 获取下一级节点列表====
 ===用户===

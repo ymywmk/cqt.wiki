@@ -15,7 +15,7 @@
 *响应参数
 <pre>
 {
-    "access_token": "2YotnFZFEj r1zCsicMWpAA",
+    "access_token": "2YotnFZFEj r1zCsicMWpAA",  //Token
     "expires_time": "2015-06-30T14:17:21.275+0800",
     "mac_algorithm": "hmac- sha- 256",
     "mac_key": "adij q39j dlaska9asud",

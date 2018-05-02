@@ -27,8 +27,9 @@ Content-Type: application/json
     "password": ""
 }
 </pre>
-*响应参数
-**成功
+*响应代码
+**201 操作成功
+*响应示例
 <pre>
 {
     "access_token": "2YotnFZFEj r1zCsicMWpAA",  //Token
@@ -46,7 +47,7 @@ Content-Type: application/json
 *接口描述 检查用户登录令牌的合法性
 *URL参数说明
 **access_token：Token
-*请求参数
+*请求内容
 <pre>
 {
 "mac":"", --签名值
@@ -56,7 +57,9 @@ Content-Type: application/json
 "host" : "" ,-- Header中的HOST
 }
 </pre>
-*响应参数
+*响应代码
+**201 操作成功
+*响应示例
 <pre>
 
 {

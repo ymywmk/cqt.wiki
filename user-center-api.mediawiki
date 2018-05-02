@@ -6,10 +6,12 @@
 *请求类型 post
 *接口描述 用户登录
 *请求参数
+<pre>
 {
     "login_name": "",
     "password": ""
 }
+</pre>
 *响应参数
 <pre>
 {

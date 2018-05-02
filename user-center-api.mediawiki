@@ -13,6 +13,7 @@
 }
 </pre>
 *响应参数
+**成功
 <pre>
 {
     "access_token": "2YotnFZFEj r1zCsicMWpAA",  //Token
@@ -22,6 +23,19 @@
     "refresh_token": "tGzv3J OkF0XG5Qx2TlKWIA", //刷新用Token
     "server_time": "2015-06-30T14:17:21.275+0800", //服务器时间
     "user_id": "" //用户编号
+}
+</pre>
+**失败
+<pre>
+HTTP/1.1 400 BadRequest
+Content-Type: application/json
+ 
+{
+"code":"UC/REQUIRE_ARGUMENT",
+"message":"{error message}",
+"request_id":"1234567",
+"host_id":"{server identity}",
+"server_time":"2015-06-30T14:17:21.275+0800"
 }
 </pre>
 ====[POST]/tokens/{access_token}/actions/valid 令牌检查====

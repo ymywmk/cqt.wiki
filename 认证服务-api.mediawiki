@@ -23,7 +23,7 @@ Content-Type: application/json
 *请求内容
 <pre>
 {
-    "login_name": "",
+    "user_name": "",
     "password": ""
 }
 </pre>

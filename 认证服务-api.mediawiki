@@ -100,7 +100,7 @@ Content-Type: application/json
 ====  [GET]/nodes/{node_id} 获取节点信息====
 ====  [GET]/nodes/{node_id}/childnodes 获取下一级节点列表====
 ===用户===
-====  [POST]/nodes/{node_id}/users 新增用户到指定节点====
+====  [POST]/users 新增用户到指定节点====
 *请求类型 post
 *请求内容
 <pre>
@@ -155,7 +155,7 @@ Content-Type: application/json
  "remarks":""
 }
 </pre>
-====  [PATCH]/nodes/{node_id}/users/{user_id} 修改用户====
+====  [PATCH]/users/{user_id} 修改用户====
 ====  [DELETE]/nodes/{node_id}/users{user_id} 删除用户====
 ====  [GET]/nodes/{node_id}/users 获取节点下一级用户列表====
 

@@ -109,7 +109,7 @@ Content-Type: application/json
  "password":"密码", -必填
  "org_id":"1", --归属组织-必填
  "node_id":"1", --归属节点-必填
- "org_user_code":"工号/学号",-必填
+ "user_code":"工号/学号",
  "real_name":"真实姓名",
  "email":"",
  "phone":"",

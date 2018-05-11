@@ -45,6 +45,7 @@ Content-Type: application/json
 *请求内容
 <pre>
 {
+    --客户信息
     "user_name": "", --(1)客户名称：必填，文本输入框，支持输入128个字符
     "user_type": "", --(2)客户类型:非必填，下拉选项，可选普通客户、优质客户——待确认
     "user_id_type": "",（3）证件类型：非必填，下拉选项
@@ -58,24 +59,26 @@ Content-Type: application/json
 
     "user_operator_id": "", （9）经办人身份证：非必填，支持图片附件上传
 
-    "user_contact_people": "",（10）联系人：必填，文本输入框，支持输入128个字符
+    "user_contacts": "",（10）联系人：必填，文本输入框，支持输入128个字符
 
-    "user_contact_tel": "",（11）联系电话：必填，文本输入框，支持数字输入，对输入号码做强校验，必须为11位有效数字，满足运营商号段；或者为固话：区号+电话号码格式
+    "user_contacts_tel": "",（11）联系电话：必填，文本输入框，支持数字输入，对输入号码做强校验，必须为11位有效数字，满足运营商号段；或者为固话：区号+电话号码格式
 
     "user_email": "",（12）电子信箱：必填，文本输入框，对电子邮件格式做强校验
 
     "user_delivery address": "",（13）联系人通信地址：非必填，文本输入框，支持输入256个字符
-1）开户银行
 
-（2）开户名称
+    --银行账户信息
+    "bank_deposit": "",(1）开户银行
 
-（3）银行账号
+    "bank_account_name": "",（2）开户名称
 
-（4）财务联系人
+    "bank_account": "",（3）银行账号
 
-（5）联系电话  
+    "bank_account_financial_contacts": "",（4）财务联系人
 
-（6）电子信箱
+    "bank_account_contacts_tel": "",（5）联系电话  
+
+    "bank_account_email": "",（6）电子信箱
 
 
 }

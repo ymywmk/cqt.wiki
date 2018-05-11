@@ -83,7 +83,7 @@ Content-Type: application/json
     "am_tel": "",（2）联系电话：必填，文本输入框，支持数字输入，对输入号码做强校验，必须为11位有效数字，满足运营商号段；或者为固话：区号+电话号码格式
 
     "am_email": "",（3）电子信箱：必填，文本输入框，对电子邮件格式做强校验
-
+    "create_time": "",--创建时间
 --工单审核
     "Audit_status": "",--业务审核状态
 --工单状态
@@ -93,7 +93,7 @@ Content-Type: application/json
     "enable_status": "",--启用状态
     "enable_time": "",--启用时间
     "payment_status": "",--支付状态
-    "due_time--到期时间
+    "due_time": "",--到期时间
 }
 </pre>
 ==接口==

@@ -77,7 +77,7 @@ Content-Type: application/json
 
     "sl_port_address": "",（11）专线对端地址：必填，先选省份地市，省份地市做联动，街道地址为文本输入框，支持输入256个字符
 
-    "sl_Redundant": "",（12）冗余的物理专线：非必填，下拉选
+    "sl_redundant": "",（12）冗余的物理专线：非必填，下拉选
 
     --阿里云客户经理(aliyun manager)信息  缩写am
     "am_name": "",（1）姓名：必填，文本输入框，支持输入128个字符
@@ -96,7 +96,7 @@ Content-Type: application/json
     "enable_status": "",--启用状态
     "enable_time": "",--启用时间
     "payment_status": "",--支付状态
-    "due_time": "",--到期时间
+    "due_date": "",--到期时间
 }
 </pre>
 ==接口==
@@ -188,7 +188,7 @@ Content-Type: application/json
 
     "sl_port_address": "",（11）专线对端地址：必填，先选省份地市，省份地市做联动，街道地址为文本输入框，支持输入256个字符
 
-    "sl_Redundant": "",（12）冗余的物理专线：非必填，下拉选
+    "sl_redundant": "",（12）冗余的物理专线：非必填，下拉选
 
     --阿里云客户经理(aliyun manager)信息  缩写am
     "am_name": "",（1）姓名：必填，文本输入框，支持输入128个字符
@@ -213,5 +213,5 @@ WORK_ORDER
 === [PATCH]/work_orders/{work_order_id}/action/deal 处理工单===
 === [GET]/work_orders/{work_order_id}/approval_logs 工单审核记录===
 === [GET]/work_orders/{work_order_id}/deal_logs 工单处理记录===
-=== [PATCH]/work_orders/{work_order_id}/payment_status 工单续费状态更新===
+=== [PATCH]/work_orders/{work_order_id}/due_date 工单续费状态(根据到期时间)更新===
 === [PATCH]/work_orders/{work_order_id}/enable_status 工单启用状态更新===

@@ -95,6 +95,7 @@ Content-Type: application/json
     "payment_status": "",--支付状态
     "due_time--到期时间
 }
+</pre>
 ==接口==
 === [POST]/tokens 用户登录===
 *请求类型 post

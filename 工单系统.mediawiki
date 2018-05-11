@@ -303,7 +303,7 @@ WORK_ORDER
 <pre>
 WORK_ORDER
 </pre>
-=== [GET]/work_orders?offset=偏移量&limit=数量&count=true 查询工单列表===
+=== [GET]/work_orders?offset=偏移量&limit=数量&count=true&sl_special_line_operators=中国电信&enable_status={enable_status}&due_date={due_date}&enable_time={due_date} 查询工单列表===
 *请求类型 GET
 *接口描述 查询工单列表
 *响应代码
@@ -315,6 +315,7 @@ WORK_ORDER
 "items":[WORK_ORDER,...]
 }
 </pre>
+=== [GET]/work_orders?offset=偏移量&limit=数量&count=true&sl_special_line_operators=中国电信&enable_status={enable_status}&due_date={due_date}&enable_time={due_date} 导出工单列表===
 === [GET]/work_orders/{work_order_id} 查询工单详情===
 *请求类型 GET
 *接口描述 查询工单列表

@@ -90,6 +90,7 @@ Content-Type: application/json
     "audit_status": "",--业务审核状态
 --工单状态
     "order_status": "",  --工单状态
+    "setup_fees": "", --初装费
 
 --已竣工的工单 仅已竣工的显示
     "enable_status": "",--启用状态

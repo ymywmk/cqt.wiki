@@ -210,3 +210,7 @@ WORK_ORDER
 === [DELETE]/work_orders/{work_order_id} 删除工单===
 === [PATCH]/work_orders/{work_order_id}/action/approval 审核工单===
 === [PATCH]/work_orders/{work_order_id}/action/deal 处理工单===
+=== [GET]/work_orders/{work_order_id}/approval_logs 工单审核记录===
+=== [GET]/work_orders/{work_order_id}/deal_logs 工单处理记录===
+=== [GET]/work_orders/{work_order_id}/action/renew 工单续费===
+=== [GET]/work_orders/{work_order_id}/action/enable 工单续费===

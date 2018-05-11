@@ -18,6 +18,7 @@ Content-Type: application/json
 ===WORK_ORDER 工单===
 <pre>
 {
+    "work_order_id": "",  --工单ID
     --客户信息
     "user_name": "", --(1)客户名称：必填，文本输入框，支持输入128个字符
     "user_type": "", --(2)客户类型:非必填，下拉选项，可选普通客户、优质客户——待确认

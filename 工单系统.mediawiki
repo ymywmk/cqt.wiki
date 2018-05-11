@@ -205,7 +205,7 @@ WORK_ORDER
 </pre>
 
 === [PATCH]/work_orders/{work_order_id} 修改工单===
-=== [GET]/work_orders/{work_order_id} 查询工单详情===
+=== [GET]/work_orders 查询工单列表===
 === [GET]/work_orders/{work_order_id} 查询工单详情===
 === [DELETE]/work_orders/{work_order_id} 删除工单===
 === [PATCH]/work_orders/{work_order_id}/action/approval 审核工单===

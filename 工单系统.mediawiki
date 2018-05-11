@@ -99,6 +99,24 @@ Content-Type: application/json
     "due_date": "",--到期时间
 }
 </pre>
+===WORK_ORDER_DEAL_LOG 业务处理记录===
+<pre>
+{
+"order_status": "",--工单状态
+"remark": "",--备注
+"create_user": "",--创建者
+"create_time": "",--创建时间
+}
+</pre>
+===WORK_ORDER_APPROVAL_LOG 业务审核记录===
+<pre>
+{
+"order_status": "",--工单状态
+"remark": "",--备注
+"create_user": "",--创建者
+"create_time": "",--创建时间
+}
+</pre>
 ==接口==
 === [POST]/tokens 用户登录===
 *请求类型 post
@@ -308,7 +326,44 @@ WORK_ORDER
 </pre>
 === <s>[DELETE]/work_orders/{work_order_id} 删除工单</s>===
 === [PATCH]/work_orders/{work_order_id}/action/approval 审核工单===
+*请求类型 PATCH
+*接口描述 审核工单
+*请求内容
+<pre>
+{
+"approval_status": "",--业务审核状态
+"reason": "",--原因
+"create_user": "",--创建者
+"create_time": "",--创建时间
+}
+</pre>
+*响应代码
+**200 操作成功
+*响应示例
+<pre>
+WORK_ORDER
+</pre>
 === [PATCH]/work_orders/{work_order_id}/action/deal 处理工单===
+*请求类型 PATCH
+*接口描述 处理工单
+*请求内容
+<pre>
+{
+"order_status": "",--工单状态
+"remark": "",--备注
+}
+</pre>
+*响应代码
+**200 操作成功
+*响应示例
+<pre>
+{
+"order_status": "",--工单状态
+"remark": "",--备注
+"create_user": "",--创建者
+"create_time": "",--创建时间
+}
+</pre>
 === [GET]/work_orders/{work_order_id}/approval_logs 工单审核记录===
 === [GET]/work_orders/{work_order_id}/deal_logs 工单处理记录===
 === [PATCH]/work_orders/{work_order_id}/due_date 工单续费状态(根据到期时间)更新===

@@ -87,7 +87,7 @@ Content-Type: application/json
     "am_email": "",（3）电子信箱：必填，文本输入框，对电子邮件格式做强校验
     "create_time": "",--创建时间
 --工单审核
-    "audit_status": "",--业务审核状态
+    "approval_status": "",--业务审核状态
 --工单状态
     "order_status": "",  --工单状态
     "setup_fees": "", --初装费

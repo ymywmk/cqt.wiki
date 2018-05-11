@@ -285,7 +285,7 @@ WORK_ORDER
 <pre>
 WORK_ORDER
 </pre>
-=== [GET]/work_orders 查询工单列表===
+=== [GET]/work_orders?offset=偏移量&limit=数量&count=true 查询工单列表===
 *请求类型 GET
 *接口描述 查询工单列表
 *响应代码

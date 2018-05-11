@@ -365,6 +365,54 @@ WORK_ORDER
 }
 </pre>
 === [GET]/work_orders/{work_order_id}/approval_logs 工单审核记录===
+*请求类型 GET
+*接口描述 工单审核记录
+*响应代码
+**200 操作成功
+*响应示例
+<pre>
+WORK_ORDER_APPROVAL_LOG 
+</pre>
 === [GET]/work_orders/{work_order_id}/deal_logs 工单处理记录===
+*请求类型 GET
+*接口描述 工单处理记录
+*响应代码
+**200 操作成功
+*响应示例
+<pre>
+WORK_ORDER_DEAL_LOG 
+</pre>
 === [PATCH]/work_orders/{work_order_id}/due_date 工单续费状态(根据到期时间)更新===
+*请求类型 PATCH
+*接口描述 工单续费状态(根据到期时间)更新
+*请求内容
+<pre>
+{
+"due_date": "",--到期时间
+}
+</pre>
+*响应代码
+**200 操作成功
+*响应示例
+<pre>
+{
+"due_date": "",--到期时间
+}
+</pre>
 === [PATCH]/work_orders/{work_order_id}/enable_status 工单启用状态更新===
+*请求类型 PATCH
+*接口描述 工单启用状态更新
+*请求内容
+<pre>
+{
+"enable_status": "",--启用状态
+}
+</pre>
+*响应代码
+**200 操作成功
+*响应示例
+<pre>
+{
+"enable_status": "",--启用状态
+}
+</pre>

@@ -429,7 +429,7 @@ Content-Type: multipart/form-data;
 </pre>                              
 * 响应内容:
  对象上传成功
-=== [POST]/download?dentry_id={dentry_id} 文件下载 ===
+=== [GET]/download?dentry_id={dentry_id} 文件下载 ===
 *请求类型 GET
 *请求参数：dentry_id:目录项ID(UUID)
 * 响应内容:

@@ -417,4 +417,17 @@ WORK_ORDER_DEAL_LOG
 "enable_status": "",--启用状态
 }
 </pre>
-=== [POST]/file/upload 文件上传===
+=== [POST]/upload 文件上传===
+*请求类型 POST
+*接口描述 工单启用状态更新
+*额外请求头部：
+Content-Type: multipart/form-data;
+注：Content-Type必须正确
+*请求内容
+<pre>
+"name":"name.zip",                                       //对象名，包括后缀名 必选   不合法字符 /:*?"<>|
+"otherName":"xxx"
+</pre>                                     //备注名，可选
+* 响应内容:
+对象上传成功
+=== [POST]/download 文件下载===

@@ -27,11 +27,11 @@ Content-Type: application/json
     "user_id_address": "",（5）证件地址：非必填，文本输入框，支持输入128个字符
     "user_valid_period": "",（6）证件有效期：非必填，时间控件，可选年月日
 
-    "user_copy_business_license": "",（7）营业执照复印件：非必填，支持图片附件上传
+    "user_copy_business_license": "",（7）营业执照复印件：非必填，支持图片附件上传 格式为dentry_id:目录项ID(UUID)
 
-    "user_account_opening_license": "",（8）开户许可证：非必填，支持图片附件上传
+    "user_account_opening_license": "",（8）开户许可证：非必填，支持图片附件上传 格式为dentry_id:目录项ID(UUID)
 
-    "user_operator_id": "", （9）经办人身份证：非必填，支持图片附件上传
+    "user_operator_id": "", （9）经办人身份证：非必填，支持图片附件上传 格式为dentry_id:目录项ID(UUID)
 
     "user_contacts": "",（10）联系人：必填，文本输入框，支持输入128个字符
 

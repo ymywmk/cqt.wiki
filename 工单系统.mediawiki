@@ -453,7 +453,12 @@ Content-Type: multipart/form-data;
 "name":"name.zip",                                       //对象名，包括后缀名 必选 
 </pre>                              
 * 响应内容:
- 对象上传成功
+<pre>
+{
+"dentry_id":"name.zip", //文件id
+"name":"name.zip"    //对象名，包括后缀名 必选 
+}                                   
+</pre>
 === [GET]/download?dentry_id={dentry_id} 文件下载 ===
 *请求类型 GET
 *请求参数：dentry_id:目录项ID(UUID)

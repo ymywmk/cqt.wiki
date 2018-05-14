@@ -383,13 +383,14 @@ WORK_ORDER_APPROVAL_LOG
 <pre>
 WORK_ORDER_DEAL_LOG 
 </pre>
-=== [PATCH]/work_orders/{work_order_id}/due_date 工单续费状态(根据到期时间)更新===
+=== [PATCH]/work_orders/{work_order_id}/due_date 月租费缴费(根据到期时间)更新===
 *请求类型 PATCH
 *接口描述 工单续费状态(根据到期时间)更新
 *请求内容
 <pre>
 {
 "due_date": "",--到期时间
+"pay_time":""--缴费时间
 }
 </pre>
 *响应代码
@@ -398,6 +399,7 @@ WORK_ORDER_DEAL_LOG
 <pre>
 {
 "due_date": "",--到期时间
+"pay_time":""--缴费时间
 }
 </pre>
 === [PATCH]/work_orders/{work_order_id}/enable_status 工单启用状态更新===

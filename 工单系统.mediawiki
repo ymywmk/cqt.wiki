@@ -93,6 +93,9 @@ Content-Type: application/json
 
     "am_email": "",（3）电子信箱：必填，文本输入框，对电子邮件格式做强校验
     "create_time": "",--创建时间
+    "create_user_name": "",--创建者用户名
+    "create_user_id": "",--创建者id
+    "create_time": "",--创建时间
 --工单审核
     "approval_status": "",--业务审核状态
 --工单状态

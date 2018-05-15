@@ -442,6 +442,23 @@ WORK_ORDER_DEAL_LOG
 "enable_status": "",--启用状态
 }
 </pre>
+=== [PATCH]/work_orders/{work_order_id}/setup_fees_status 工单初装费状态更新===
+*请求类型 PATCH
+*接口描述 工单初装费状态更新
+*请求内容
+<pre>
+{
+"setup_fees_status": "",--初装费状态
+}
+</pre>
+*响应代码
+**200 操作成功
+*响应示例
+<pre>
+{
+"setup_fees_status": "",--启用状态
+}
+</pre>
 === [POST]/files文件上传===
 *请求类型 POST
 *接口描述 工单启用状态更新

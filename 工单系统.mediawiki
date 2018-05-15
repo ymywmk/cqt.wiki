@@ -342,7 +342,7 @@ WORK_ORDER
 WORK_ORDER
 </pre>
 === <s>[DELETE]/work_orders/{work_order_id} 删除工单</s>===
-=== [PATCH]/work_orders/{work_order_id}/action/approval 审核工单===
+=== [PATCH]/work_orders/{work_order_id}/actions/approval 审核工单===
 *请求类型 PATCH
 *接口描述 审核工单
 *请求内容
@@ -365,7 +365,7 @@ WORK_ORDER
 "approval_user_id": ""--审核者id
 }
 </pre>
-=== [PATCH]/work_orders/{work_order_id}/action/deal 处理工单===
+=== [PATCH]/work_orders/{work_order_id}/actions/deal 处理工单===
 *请求类型 PATCH
 *接口描述 处理工单
 *请求内容

@@ -155,7 +155,7 @@ Content-Type: application/json
     "user_id": "" //用户编号
 }
 </pre>
-=== [POST]/work_order 创建工单===
+=== [POST]/work_orders 创建工单===
 *请求类型 post
 *接口描述 创建工单
 *请求内容

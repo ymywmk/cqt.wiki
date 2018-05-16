@@ -374,7 +374,6 @@ WORK_ORDER_APPROVAL_LOG
 "remark": "",--备注
 "deal_user_name": "",--处理用户名
 "deal_user_id": "",--处理者id
-"create_time": "",--创建时间
 }
 </pre>
 *响应代码

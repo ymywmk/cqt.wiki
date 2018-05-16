@@ -111,18 +111,22 @@ Content-Type: application/json
 ===WORK_ORDER_DEAL_LOG 业务处理记录===
 <pre>
 {
+"work_order_id": "",
 "order_status": "",--工单状态
 "remark": "",--备注
-"create_user": "",--创建者
+"deal_user_name": "",--审核者用户名
+"deal_user_id": "",--审核者id
 "create_time": "",--创建时间
 }
 </pre>
 ===WORK_ORDER_APPROVAL_LOG 业务审核记录===
 <pre>
 {
-"order_status": "",--工单状态
-"remark": "",--备注
-"create_user": "",--创建者
+"work_order_id": "",
+"approval_status": "",--业务审核状态
+"reason": "",--原因
+"approval_user_name": "",--审核者用户名
+"approval_user_id": "",--审核者id
 "create_time": "",--创建时间
 }
 </pre>
@@ -358,12 +362,7 @@ WORK_ORDER
 **200 操作成功
 *响应示例
 <pre>
-{
-"approval_status": "",--业务审核状态
-"reason": "",--原因
-"approval_user_name": "",--审核者用户名
-"approval_user_id": ""--审核者id
-}
+WORK_ORDER_APPROVAL_LOG
 </pre>
 === [PATCH]/work_orders/{work_order_id}/actions/deal 处理工单===
 *请求类型 PATCH
@@ -375,18 +374,14 @@ WORK_ORDER
 "remark": "",--备注
 "deal_user_name": "",--处理用户名
 "deal_user_id": "",--处理者id
+"create_time": "",--创建时间
 }
 </pre>
 *响应代码
 **200 操作成功
 *响应示例
 <pre>
-{
-"work_order_status": "",--工单状态
-"remark": "",--备注
-"deal_user_name": "",--处理用户名
-"deal_user_id": "",--处理者id
-}
+WORK_ORDER_DEAL_LOG
 </pre>
 === [GET]/work_orders/{work_order_id}/approval_logs 工单审核记录===
 *请求类型 GET

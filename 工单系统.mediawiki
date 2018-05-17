@@ -100,8 +100,9 @@ Content-Type: application/json
 
 --工单状态
     "work_order_status": "",  --工单状态 （1）待受理 （2）退回（3）资源确认（4）线路施工（5）联调测试（6）交付验收（7）待处理（8）已竣工
-    "setup_fees_status": "", --初装费  未支付10 支付 20
-
+    "setup_fees_status": "", --初装费状态  未支付10 支付 20
+    "setup_fees": "", --初装费 
+    "month_rental": "", --月租费 
 --已竣工的工单 仅已竣工的显示
     "enable_status": "",--启用状态
     "enable_time": "",--启用时间
@@ -371,6 +372,8 @@ WORK_ORDER_APPROVAL_LOG
 <pre>
 {
 "work_order_status": "",--工单状态
+"setup_fees": "", --初装费 资源确认时，需要填写初装费和月租费
+"month_rental": "", --月租费 资源确认时，需要填写初装费和月租费
 "remark": "",--备注
 "deal_user_name": "",--处理用户名
 "deal_user_id": "",--处理者id

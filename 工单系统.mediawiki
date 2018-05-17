@@ -105,7 +105,7 @@ Content-Type: application/json
     "month_rental": "", --月租费 
 --已竣工的工单 仅已竣工的显示
     "enable_status": "",--启用状态
-    "enable_time": "",--启用时间
+    "enable_date": "",--启用时间
     "due_date": "",--到期时间
 }
 </pre>
@@ -324,7 +324,7 @@ WORK_ORDER
 <pre>
 WORK_ORDER
 </pre>
-=== [GET]/work_orders?offset=偏移量&limit=数量&count=true&order_status={order_status}&sl_special_line_operators=中国电信&setup_fees={初装费}&enable_status={enable_status}&due_date={due_date}&enable_time={due_date} 查询工单列表===
+=== [GET]/work_orders?offset=偏移量&limit=数量&count=true&order_status={order_status}&sl_special_line_operators=中国电信&setup_fees_status={setup_fees_status}&enable_status={enable_status}&due_date_start={due_date_start}&due_date_end={due_date_end}&enable_date_start={due_date_end}&user_name={user_name} 查询工单列表===
 *请求类型 GET
 *接口描述 查询工单列表
 *响应代码

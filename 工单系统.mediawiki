@@ -85,15 +85,15 @@ Content-Type: application/json
     "create_user_id": "",--创建者id
     "create_time": "",--创建时间
 --工单审核
-    "approval_status": "",--业务审核状态  审核状态：包括待审核、通过、退回
+    "approval_status": "",--业务审核状态  审核状态：包括待审核（10）、通过（20）、退回（30） 
 
 --工单状态
-    "work_order_status": "",  --工单状态 （1）待受理 （2）退回（3）资源确认（4）线路施工（5）联调测试（6）交付验收（7）待处理（8）已竣工
+    "work_order_status": "",  --工单状态 （10）待受理 （20）退回（30）资源确认（40）线路施工（50）联调测试（60）交付验收（70）待处理（80）已竣工
     "setup_fees_status": "", --初装费状态  未支付10 支付 20
     "setup_fees": "", --初装费 
     "month_rental": "", --月租费 
 --已竣工的工单 仅已竣工的显示
-    "enable_status": "",--启用状态
+    "enable_status": "",--启用状态 0:停用  1:启用
     "enable_date": "",--启用时间
     "due_date": "",--到期时间
 }

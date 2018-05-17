@@ -453,7 +453,7 @@ WORK_ORDER_DEAL_LOG
 *响应示例
 <pre>
 {
-"setup_fees_status": "",--启用状态
+"setup_fees_status": "",--初装费状态
 }
 </pre>
 === [POST]/files文件上传===

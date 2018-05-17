@@ -131,6 +131,14 @@ Content-Type: application/json
 "create_time": "",--创建时间
 }
 </pre>
+===MONTH_RENTAL_LOG 月租费记录===
+<pre>
+{
+"month_rental_id": "",--缴费id
+"due_date": "",--到期时间
+"pay_time":""--缴费时间
+}
+</pre>
 ==接口==
 ===<s>[POST]/tokens 用户登录</s>===
 *请求类型 post
@@ -417,10 +425,16 @@ WORK_ORDER_DEAL_LOG
 **200 操作成功
 *响应示例
 <pre>
-{
-"due_date": "",--到期时间
-"pay_time":""--缴费时间
-}
+MONTH_RENTAL_LOG
+</pre>
+=== [GET]/work_orders/{work_order_id}/month_rental_logs 月租缴费记录===
+*请求类型 GET
+*接口描述 工单处理记录
+*响应代码
+**200 操作成功
+*响应示例
+<pre>
+MONTH_RENTAL_LOG
 </pre>
 === [PATCH]/work_orders/{work_order_id}/enable_status 工单启用状态更新===
 *请求类型 PATCH

@@ -478,13 +478,14 @@ Content-Type: multipart/form-data;
 注：Content-Type必须正确
 *请求内容
 <pre>
-"name":"name.zip",                                       //对象名，包括后缀名 必选 
+"file":"", --二进制文件
+"file_name":"name.zip"                                       //对象名，包括后缀名 必选 
 </pre>                              
 * 响应内容:
 <pre>
 {
 "dentry_id":"name.zip", //文件id
-"name":"name.zip"    //对象名，包括后缀名 必选 
+"file_name":"name.zip"    //对象名，包括后缀名 必选 
 }                                   
 </pre>
 === [GET]/files/{dentry_id} 文件下载 ===

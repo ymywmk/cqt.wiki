@@ -344,7 +344,7 @@ WORK_ORDER
 "items":[WORK_ORDER,...]
 }
 </pre>
-=== [GET]/work_orders?offset=偏移量&limit=数量&count=true&sl_special_line_operators=中国电信&enable_status={enable_status}&due_date={due_date}&enable_time={due_date} 导出工单列表===
+=== [GET]/work_orders/actions/export?offset=偏移量&limit=数量&count=true&order_status={order_status}&sl_special_line_operators=中国电信&setup_fees_status={setup_fees_status}&enable_status={enable_status}&due_date_start={due_date_start}&due_date_end={due_date_end}&enable_date_start={due_date_end}&user_name={user_name} 导出工单列表===
 === [GET]/work_orders/{work_order_id} 查询工单详情===
 *请求类型 GET
 *接口描述 查询工单列表

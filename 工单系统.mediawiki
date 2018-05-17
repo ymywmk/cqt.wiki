@@ -20,19 +20,19 @@ Content-Type: application/json
 {
     "work_order_id": "",  --工单ID
     --客户信息
-    "user_name": "", --(1)客户名称：必填，文本输入框，支持输入128个字符
-    "user_type": "", --(2)客户类型:非必填，下拉选项，可选普通客户、优质客户——待确认
-    "user_id_type": "",（3）证件类型：非必填，下拉选项
-    "user_id_number": "",（4）证件号码；非必填，文本输入框，支持输入128个字符
-    "user_id_address": "",（5）证件地址：非必填，文本输入框，支持输入128个字符
-    "user_valid_period": "",（6）证件有效期：非必填，时间控件，可选年月日
-    "user_copy_business_license": "",（7）营业执照复印件：非必填，支持图片附件上传 格式为dentry_id:目录项ID(UUID)
-    "user_account_opening_license": "",（8）开户许可证：非必填，支持图片附件上传 格式为dentry_id:目录项ID(UUID)
-    "user_operator_id_image": "", （9）经办人身份证：非必填，支持图片附件上传 格式为dentry_id:目录项ID(UUID)
-    "user_contacts": "",（10）联系人：必填，文本输入框，支持输入128个字符
-    "user_contacts_tel": "",（11）联系电话：必填，文本输入框，支持数字输入，对输入号码做强校验，必须为11位有效数字，满足运营商号段；或者为固话：区号+电话号码格式
-    "user_email": "",（12）电子信箱：必填，文本输入框，对电子邮件格式做强校验
-    "user_delivery_address": "",（13）联系人通信地址：非必填，文本输入框，支持输入256个字符
+    "client_name": "", --(1)客户名称：必填，文本输入框，支持输入128个字符
+    "client_type": "", --(2)客户类型:非必填，下拉选项，可选普通客户、优质客户——待确认
+    "client_id_type": "",（3）证件类型：非必填，下拉选项
+    "client_id_number": "",（4）证件号码；非必填，文本输入框，支持输入128个字符
+    "client_id_address": "",（5）证件地址：非必填，文本输入框，支持输入128个字符
+    "client_valid_period": "",（6）证件有效期：非必填，时间控件，可选年月日
+    "client_copy_business_license": "",（7）营业执照复印件：非必填，支持图片附件上传 格式为dentry_id:目录项ID(UUID)
+    "client_account_opening_license": "",（8）开户许可证：非必填，支持图片附件上传 格式为dentry_id:目录项ID(UUID)
+    "client_operator_id_image": "", （9）经办人身份证：非必填，支持图片附件上传 格式为dentry_id:目录项ID(UUID)
+    "client_contacts": "",（10）联系人：必填，文本输入框，支持输入128个字符
+    "client_contacts_tel": "",（11）联系电话：必填，文本输入框，支持数字输入，对输入号码做强校验，必须为11位有效数字，满足运营商号段；或者为固话：区号+电话号码格式
+    "client_email": "",（12）电子信箱：必填，文本输入框，对电子邮件格式做强校验
+    "client_delivery_address": "",（13）联系人通信地址：非必填，文本输入框，支持输入256个字符
 
     --银行账户信息
     "bank_deposit": "",(1）开户银行
@@ -45,41 +45,28 @@ Content-Type: application/json
 
      --专线(special line)受理信息 缩写sl
     "sl_work_order_type": "",（1）工单类型：必填，下拉选项框，可选项为：新装、暂停、修改，默认选中为新装
-
     "sl_a_port_province": "",（2）A端(CE端)城市(省)：非必填，下拉选项，可选省份地市，省份地市做联动
     "sl_a_port_city": "",（2）A端(CE端)城市（市）：非必填，下拉选项，可选省份地市，省份地市做联动
-
     "sl_a_port_type": "",（3）A端(CE端)接口类型:非必填，下拉选项
-
     "sl_a_port_setup_province": "",（4）A端(CE端)装机地址(省):必填，先选省份地市，省份地市做联动，街道地址为文本输入框，支持输入256个字符
     "sl_a_port_setup_city": "",（4）A端(CE端)装机地址（市）:必填，先选省份地市，省份地市做联动，街道地址为文本输入框，支持输入256个字符
     "sl_a_port_setup_county": "",（4）A端(CE端)装机地址（县）:必填，先选省份地市，省份地市做联动，街道地址为文本输入框，支持输入256个字符
     "sl_a_port_setup_address_detail": "",（4）A端(CE端)装机地址（详细地址）:必填，先选省份地市，省份地市做联动，街道地址为文本输入框，支持输入256个字符
-
     "sl_vpc": "",（5）接入类型：非必填，单选项，可选项为VPC
-
     "sl_special_line_name": "",（6）专线名称：非必填，文本输入框，支持输入256个字符
-
     "sl_access_point": "",（7）*接入点：必填，下拉选项，可选项
-
     "sl_special_line_operators": "",（8）*使用运营商：必填，下拉选项，可选项为中国电信、中国联通、中国移动、中国其他、Equinix、境外其他
-
     "sl_access_type": "",（9）*接入端口类型：必填项，下拉选项，可选项为100Base-T-百兆电口、1000Base-T-千兆电口、1000Base-LX-千兆单模光（10千米）、10GBase-T-万兆电口、10GBase-LX-万兆单模光（10千米）
-
     "sl_access_bandwidth": "",（10）接入带宽：非必填项，文本输入框，支持输入2~10000的数字，单位为Mbps
-
     "sl_port_province": "",（11）专线对端地址(省)：必填，先选省份地市，省份地市做联动，街道地址为文本输入框，支持输入256个字符
     "sl_port_city": "",（11）专线对端地址（市）:必填，先选省份地市，省份地市做联动，街道地址为文本输入框，支持输入256个字符
     "sl_port_county": "",（11）专线对端地址（县）:必填，先选省份地市，省份地市做联动，街道地址为文本输入框，支持输入256个字符
     "sl_port_address_detail": "",（11）专线对端地址（详细地址）：必填，先选省份地市，省份地市做联动，街道地址为文本输入框，支持输入256个字符
-
     "sl_redundant": "",（12）冗余的物理专线：非必填，下拉选
 
     --阿里云客户经理(aliyun manager)信息  缩写am
     "am_name": "",（1）姓名：必填，文本输入框，支持输入128个字符
-
     "am_tel": "",（2）联系电话：必填，文本输入框，支持数字输入，对输入号码做强校验，必须为11位有效数字，满足运营商号段；或者为固话：区号+电话号码格式
-
     "am_email": "",（3）电子信箱：必填，文本输入框，对电子邮件格式做强校验
     "create_user_name": "",--创建者用户名
     "create_user_id": "",--创建者id
@@ -160,19 +147,20 @@ Content-Type: application/json
 <pre>
 {
     --客户信息
-    "user_name": "", --(1)客户名称：必填，文本输入框，支持输入128个字符
-    "user_type": "", --(2)客户类型:非必填，下拉选项，可选普通客户、优质客户——待确认
-    "user_id_type": "",（3）证件类型：非必填，下拉选项
-    "user_id_number": "",（4）证件号码；非必填，文本输入框，支持输入128个字符
-    "user_id_address": "",（5）证件地址：非必填，文本输入框，支持输入128个字符
-    "user_valid_period": "",（6）证件有效期：非必填，时间控件，可选年月日
-    "user_copy_business_license": "",（7）营业执照复印件：非必填，支持图片附件上传 格式为dentry_id:目录项ID(UUID)
-    "user_account_opening_license": "",（8）开户许可证：非必填，支持图片附件上传 格式为dentry_id:目录项ID(UUID)
-    "user_operator_id_image": "", （9）经办人身份证：非必填，支持图片附件上传 格式为dentry_id:目录项ID(UUID)
-    "user_contacts": "",（10）联系人：必填，文本输入框，支持输入128个字符
-    "user_contacts_tel": "",（11）联系电话：必填，文本输入框，支持数字输入，对输入号码做强校验，必须为11位有效数字，满足运营商号段；或者为固话：区号+电话号码格式
-    "user_email": "",（12）电子信箱：必填，文本输入框，对电子邮件格式做强校验
-    "user_delivery_address": "",（13）联系人通信地址：非必填，文本输入框，支持输入256个字符
+    "client_name": "", --(1)客户名称：必填，文本输入框，支持输入128个字符
+    "client_type": "", --(2)客户类型:非必填，下拉选项，可选普通客户、优质客户——待确认
+    "client_id_type": "",（3）证件类型：非必填，下拉选项
+    "client_id_number": "",（4）证件号码；非必填，文本输入框，支持输入128个字符
+    "client_id_address": "",（5）证件地址：非必填，文本输入框，支持输入128个字符
+    "client_valid_period": "",（6）证件有效期：非必填，时间控件，可选年月日
+    "client_copy_business_license": "",（7）营业执照复印件：非必填，支持图片附件上传 格式为dentry_id:目录项ID(UUID)
+    "client_account_opening_license": "",（8）开户许可证：非必填，支持图片附件上传 格式为dentry_id:目录项ID(UUID)
+    "client_operator_id_image": "", （9）经办人身份证：非必填，支持图片附件上传 格式为dentry_id:目录项ID(UUID)
+    "client_contacts": "",（10）联系人：必填，文本输入框，支持输入128个字符
+    "client_contacts_tel": "",（11）联系电话：必填，文本输入框，支持数字输入，对输入号码做强校验，必须为11位有效数字，满足运营商号段；或者为固话：区号+电话号码格式
+    "client_email": "",（12）电子信箱：必填，文本输入框，对电子邮件格式做强校验
+    "client_delivery_address": "",（13）联系人通信地址：非必填，文本输入框，支持输入256个字符
+
     --银行账户信息
     "bank_deposit": "",(1）开户银行
     "bank_account_name": "",（2）开户名称
@@ -207,6 +195,8 @@ Content-Type: application/json
     "am_name": "",（1）姓名：必填，文本输入框，支持输入128个字符
     "am_tel": "",（2）联系电话：必填，文本输入框，支持数字输入，对输入号码做强校验，必须为11位有效数字，满足运营商号段；或者为固话：区号+电话号码格式
     "am_email": "",（3）电子信箱：必填，文本输入框，对电子邮件格式做强校验
+    "create_user_name": "",--创建者用户名
+    "create_user_id": "",--创建者id
 }
 </pre>
 *响应代码
@@ -223,19 +213,20 @@ WORK_ORDER
 <pre>
 {
     --客户信息
-    "user_name": "", --(1)客户名称：必填，文本输入框，支持输入128个字符
-    "user_type": "", --(2)客户类型:非必填，下拉选项，可选普通客户、优质客户——待确认
-    "user_id_type": "",（3）证件类型：非必填，下拉选项
-    "user_id_number": "",（4）证件号码；非必填，文本输入框，支持输入128个字符
-    "user_id_address": "",（5）证件地址：非必填，文本输入框，支持输入128个字符
-    "user_valid_period": "",（6）证件有效期：非必填，时间控件，可选年月日
-    "user_copy_business_license": "",（7）营业执照复印件：非必填，支持图片附件上传 格式为dentry_id:目录项ID(UUID)
-    "user_account_opening_license": "",（8）开户许可证：非必填，支持图片附件上传 格式为dentry_id:目录项ID(UUID)
-    "user_operator_id_image": "", （9）经办人身份证：非必填，支持图片附件上传 格式为dentry_id:目录项ID(UUID)
-    "user_contacts": "",（10）联系人：必填，文本输入框，支持输入128个字符
-    "user_contacts_tel": "",（11）联系电话：必填，文本输入框，支持数字输入，对输入号码做强校验，必须为11位有效数字，满足运营商号段；或者为固话：区号+电话号码格式
-    "user_email": "",（12）电子信箱：必填，文本输入框，对电子邮件格式做强校验
-    "user_delivery_address": "",（13）联系人通信地址：非必填，文本输入框，支持输入256个字符
+    "client_name": "", --(1)客户名称：必填，文本输入框，支持输入128个字符
+    "client_type": "", --(2)客户类型:非必填，下拉选项，可选普通客户、优质客户——待确认
+    "client_id_type": "",（3）证件类型：非必填，下拉选项
+    "client_id_number": "",（4）证件号码；非必填，文本输入框，支持输入128个字符
+    "client_id_address": "",（5）证件地址：非必填，文本输入框，支持输入128个字符
+    "client_valid_period": "",（6）证件有效期：非必填，时间控件，可选年月日
+    "client_copy_business_license": "",（7）营业执照复印件：非必填，支持图片附件上传 格式为dentry_id:目录项ID(UUID)
+    "client_account_opening_license": "",（8）开户许可证：非必填，支持图片附件上传 格式为dentry_id:目录项ID(UUID)
+    "client_operator_id_image": "", （9）经办人身份证：非必填，支持图片附件上传 格式为dentry_id:目录项ID(UUID)
+    "client_contacts": "",（10）联系人：必填，文本输入框，支持输入128个字符
+    "client_contacts_tel": "",（11）联系电话：必填，文本输入框，支持数字输入，对输入号码做强校验，必须为11位有效数字，满足运营商号段；或者为固话：区号+电话号码格式
+    "client_email": "",（12）电子信箱：必填，文本输入框，对电子邮件格式做强校验
+    "client_delivery_address": "",（13）联系人通信地址：非必填，文本输入框，支持输入256个字符
+
     --银行账户信息
     "bank_deposit": "",(1）开户银行
     "bank_account_name": "",（2）开户名称
@@ -270,6 +261,8 @@ WORK_ORDER
     "am_name": "",（1）姓名：必填，文本输入框，支持输入128个字符
     "am_tel": "",（2）联系电话：必填，文本输入框，支持数字输入，对输入号码做强校验，必须为11位有效数字，满足运营商号段；或者为固话：区号+电话号码格式
     "am_email": "",（3）电子信箱：必填，文本输入框，对电子邮件格式做强校验
+    "create_user_name": "",--创建者用户名
+    "create_user_id": "",--创建者id
 }
 </pre>
 *响应代码

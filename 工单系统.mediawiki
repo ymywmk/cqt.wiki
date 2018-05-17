@@ -31,7 +31,7 @@ Content-Type: application/json
 
     "user_account_opening_license": "",（8）开户许可证：非必填，支持图片附件上传 格式为dentry_id:目录项ID(UUID)
 
-    "user_operator_id": "", （9）经办人身份证：非必填，支持图片附件上传 格式为dentry_id:目录项ID(UUID)
+    "user_operator_id_image": "", （9）经办人身份证：非必填，支持图片附件上传 格式为dentry_id:目录项ID(UUID)
 
     "user_contacts": "",（10）联系人：必填，文本输入框，支持输入128个字符
 
@@ -182,7 +182,7 @@ Content-Type: application/json
 
     "user_account_opening_license": "",（8）开户许可证：非必填，支持图片附件上传 格式为dentry_id:目录项ID(UUID)
 
-    "user_operator_id": "", （9）经办人身份证：非必填，支持图片附件上传 格式为dentry_id:目录项ID(UUID)
+    "user_operator_id_image": "", （9）经办人身份证：非必填，支持图片附件上传 格式为dentry_id:目录项ID(UUID)
 
     "user_contacts": "",（10）联系人：必填，文本输入框，支持输入128个字符
 
@@ -266,11 +266,11 @@ WORK_ORDER
     "user_id_address": "",（5）证件地址：非必填，文本输入框，支持输入128个字符
     "user_valid_period": "",（6）证件有效期：非必填，时间控件，可选年月日
 
-    "user_copy_business_license": "",（7）营业执照复印件：非必填，支持图片附件上传
+    "user_copy_business_license": "",（7）营业执照复印件：非必填，支持图片附件上传 格式为dentry_id:目录项ID(UUID)
 
-    "user_account_opening_license": "",（8）开户许可证：非必填，支持图片附件上传
+    "user_account_opening_license": "",（8）开户许可证：非必填，支持图片附件上传 格式为dentry_id:目录项ID(UUID)
 
-    "user_operator_id": "", （9）经办人身份证：非必填，支持图片附件上传
+    "user_operator_id_image": "", （9）经办人身份证：非必填，支持图片附件上传 格式为dentry_id:目录项ID(UUID)
 
     "user_contacts": "",（10）联系人：必填，文本输入框，支持输入128个字符
 
@@ -296,11 +296,15 @@ WORK_ORDER
      --专线(special line)受理信息 缩写sl
     "sl_work_order_type": "",（1）工单类型：必填，下拉选项框，可选项为：新装、暂停、修改，默认选中为新装
 
-    "sl_a_port_city": "",（2）A端(CE端)城市：非必填，下拉选项，可选省份地市，省份地市做联动
+    "sl_a_port_province": "",（2）A端(CE端)城市(省)：非必填，下拉选项，可选省份地市，省份地市做联动
+    "sl_a_port_city": "",（2）A端(CE端)城市（市）：非必填，下拉选项，可选省份地市，省份地市做联动
 
     "sl_a_port_type": "",（3）A端(CE端)接口类型:非必填，下拉选项
 
-    "sl_a_port_address": "",（4）A端(CE端)装机地址:必填，先选省份地市，省份地市做联动，街道地址为文本输入框，支持输入256个字符
+    "sl_a_port_setup_province": "",（4）A端(CE端)装机地址(省):必填，先选省份地市，省份地市做联动，街道地址为文本输入框，支持输入256个字符
+    "sl_a_port_setup_city": "",（4）A端(CE端)装机地址（市）:必填，先选省份地市，省份地市做联动，街道地址为文本输入框，支持输入256个字符
+    "sl_a_port_setup_county": "",（4）A端(CE端)装机地址（县）:必填，先选省份地市，省份地市做联动，街道地址为文本输入框，支持输入256个字符
+    "sl_a_port_setup_address_detail": "",（4）A端(CE端)装机地址（详细地址）:必填，先选省份地市，省份地市做联动，街道地址为文本输入框，支持输入256个字符
 
     "sl_vpc": "",（5）接入类型：非必填，单选项，可选项为VPC
 
@@ -314,7 +318,10 @@ WORK_ORDER
 
     "sl_access_bandwidth": "",（10）接入带宽：非必填项，文本输入框，支持输入2~10000的数字，单位为Mbps
 
-    "sl_port_address": "",（11）专线对端地址：必填，先选省份地市，省份地市做联动，街道地址为文本输入框，支持输入256个字符
+    "sl_port_province": "",（11）专线对端地址(省)：必填，先选省份地市，省份地市做联动，街道地址为文本输入框，支持输入256个字符
+    "sl_port_city": "",（11）专线对端地址（市）:必填，先选省份地市，省份地市做联动，街道地址为文本输入框，支持输入256个字符
+    "sl_port_county": "",（11）专线对端地址（县）:必填，先选省份地市，省份地市做联动，街道地址为文本输入框，支持输入256个字符
+    "sl_port_address_detail": "",（11）专线对端地址（详细地址）：必填，先选省份地市，省份地市做联动，街道地址为文本输入框，支持输入256个字符
 
     "sl_redundant": "",（12）冗余的物理专线：非必填，下拉选
 

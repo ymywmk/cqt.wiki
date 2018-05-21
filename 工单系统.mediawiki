@@ -339,7 +339,9 @@ WORK_ORDER_DEAL_LOG
 **200 操作成功
 *响应示例
 <pre>
-WORK_ORDER_APPROVAL_LOG 
+{
+"items":[WORK_ORDER_APPROVAL_LOG,...]
+}
 </pre>
 === [GET]/work_orders/{work_order_id}/deal_logs 工单处理记录===
 *请求类型 GET
@@ -348,7 +350,9 @@ WORK_ORDER_APPROVAL_LOG
 **200 操作成功
 *响应示例
 <pre>
-WORK_ORDER_DEAL_LOG 
+{
+"items":[WORK_ORDER_DEAL_LOG ,...]
+}
 </pre>
 === [PATCH]/work_orders/{work_order_id}/due_date 月租费缴费(根据到期时间)更新===
 *请求类型 PATCH

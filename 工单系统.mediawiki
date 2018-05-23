@@ -405,7 +405,7 @@ MONTH_RENTAL_LOG
 "enable_status": "",--启用状态
 }
 </pre>
-=== [PATCH]/work_orders/{work_order_id}/setup_fees_status 工单初装费状态更新===
+===<s> [PATCH]/work_orders/{work_order_id}/setup_fees_status 工单初装费状态更新</s>===
 *请求类型 PATCH
 *接口描述 工单初装费状态更新
 *请求内容

@@ -355,7 +355,7 @@ WORK_ORDER_DEAL_LOG
 "items":[WORK_ORDER_DEAL_LOG ,...]
 }
 </pre>
-=== [PATCH]/work_orders/{work_order_id}/due_date 月租费缴费(根据到期时间)更新===
+===<s>  [PATCH]/work_orders/{work_order_id}/due_date 月租费缴费(根据到期时间)更新</s> ===
 *请求类型 PATCH
 *接口描述 工单续费状态(根据到期时间)更新
 *请求内容
@@ -371,7 +371,7 @@ WORK_ORDER_DEAL_LOG
 <pre>
 MONTH_RENTAL_LOG
 </pre>
-=== [GET]/work_orders/{work_order_id}/month_rental_logs 月租缴费记录===
+===<s> [GET]/work_orders/{work_order_id}/month_rental_logs 月租缴费记录</s>===
 *请求类型 GET
 *接口描述 工单处理记录
 *响应代码

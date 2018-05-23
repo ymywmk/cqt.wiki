@@ -110,6 +110,7 @@ Content-Type: application/json
 ===MONTH_RENTAL_LOG 月租费记录===
 <pre>
 {
+"work_order_id": "",
 "month_rental_id": "",--缴费id
 "due_date": "",--到期时间
 "pay_time":""--缴费时间

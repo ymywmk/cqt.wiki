@@ -81,7 +81,7 @@ Content-Type: application/json
     "month_rental": "", --月租费 
 --已竣工的工单 仅已竣工的显示
     "enable_status": "",--启用状态 0:停用  1:启用
-    "enable_date": "",--启用时间
+    "enable_time": "",--启用时间
     "due_date": "",--到期时间
 }
 </pre>

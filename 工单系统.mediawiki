@@ -320,8 +320,12 @@ WORK_ORDER_APPROVAL_LOG
 <pre>
 {
 "status": "",--工单状态  1 通过（或者初装费已支付） 0退回（有退回需求时才填）
-"setup_fees": "", --初装费 资源确认时，需要填写初装费和月租费
-"month_rental": "", --月租费 资源确认时，需要填写初装费和月租费
+"cost_setup_fees": "", --初装费 资源确认时，需要填写初装费和月租费
+"cost_month_rental": "", --月租费 资源确认时，需要填写初装费和月租费
+"cost_others": "", --月租费 资源确认时，需要填写初装费和月租费
+"income_setup_fees": "", --初装费 资源确认时，需要填写初装费和月租费
+"income_month_rental": "", --月租费 资源确认时，需要填写初装费和月租费
+"income_others": "", --月租费 资源确认时，需要填写初装费和月租费
 "remark": "",--备注
 "deal_user_name": "",--处理用户名
 "deal_user_id": "",--处理者id

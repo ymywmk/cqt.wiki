@@ -76,7 +76,7 @@ Content-Type: application/json
 
 --工单状态
     "work_order_status": "",  --工单状态 （10）待受理 （20）退回（30）资源确认（40）初装费（50）线路施工（60）联调测试（70）交付验收（80）待处理（90）已竣工
-    "setup_fees_status": "", --初装费状态  未支付10 支付 20
+    "setup_fees_status": "", --初装费状态  未支付false 支付 true
     "cost_setup_fees": "", --初装费成本 资源确认时，需要填写初装费和月租费
     "cost_month_rental": "", --月租费成本 资源确认时，需要填写初装费和月租费
     "cost_others": "", --其他费用成本

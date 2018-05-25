@@ -445,3 +445,17 @@ Content-Type: multipart/form-data;
 *请求参数：dentry_id:目录项ID(UUID)
 * 响应内容:
  对象内容
+
+=== [GET]/images/{dentry_id} 读取图片 ===
+*请求类型 GET
+*请求参数：dentry_id:目录项ID(UUID)
+* 响应内容:
+ 对象内容
+*访问方式一
+<pre>
+<span style="white-space:pre;"> </span><div style="float: left;">  
+          <#--${model.userDatil.photo} 为数据库存放的文件名称-->  
+          <img src="${ctx}/userInfo/IoReadImage/${model.userDatil.photo}" id="npcImg" width="125" height="148"/>  
+          <input type="hidden" id="photo" name="photo"/>  
+        </div>  
+</pre>

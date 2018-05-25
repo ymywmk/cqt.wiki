@@ -93,6 +93,10 @@ Content-Type: application/json
 <pre>
 {
 "work_order_id": "",
+"from_flow_id": "",--开始流程id
+"from_status": "",--开始流程状态
+"to_flow_id": "",--结束流程id
+"to_status": "",--结束流程状态
 "order_status": "",--工单状态
 "remark": "",--备注
 "deal_user_name": "",--审核者用户名
@@ -104,10 +108,6 @@ Content-Type: application/json
 <pre>
 {
 "work_order_id": "",
-"from_flow_id": "",--开始流程id
-"from_status": "",--开始流程状态
-"to_flow_id": "",--结束流程id
-"to_status": "",--结束流程状态
 "approval_status": "",--业务审核状态
 "reason": "",--原因
 "approval_user_name": "",--审核者用户名

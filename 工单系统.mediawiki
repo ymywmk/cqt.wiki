@@ -451,7 +451,16 @@ Content-Type: multipart/form-data;
 *请求参数：dentry_id:目录项ID(UUID)
 * 响应内容:
  对象内容
-*访问方式一
+*前台代码 - 方式一:
 <pre>
-<img src="http://localhost:8090/v0.1/images/d7e44e83-30bb-481c-ab82-c93f50e1fc95" id="npcImg" width="1250" height="1480"/>  
+<img src="http://localhost:8090/v0.1/images/{dentry_id}" id="npcImg" width="1250" height="1480"/>  
+</pre>
+*js代码 - 方式二:
+<pre>
+var img = document.getElementById("npcImg");  
+img.src = 'http://localhost:8090/v0.1/images/{dentry_id}'; 
+</pre>
+*jQuery代码 - 方式三:
+<pre>
+<span style="white-space:pre;"> </span>$('#npcImg').attr('src','http://localhost:8090/v0.1/images/{dentry_id}');  
 </pre>

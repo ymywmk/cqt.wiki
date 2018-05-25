@@ -276,7 +276,7 @@ WORK_ORDER
 <pre>
 WORK_ORDER
 </pre>
-=== [GET]/work_orders?offset=偏移量&limit=数量&count=true&work_order_status={work_order_status}&sl_special_line_operators=中国电信&setup_fees_status={setup_fees_status}&enable_status={enable_status}&enable_date_start={due_date}&enable_date_end={due_date}&client_name={user_name} 查询工单列表===
+=== [GET]/work_orders?offset=偏移量&limit=数量&count=true&work_order_status={work_order_status}&sl_special_line_operators=中国电信&setup_fees_status={setup_fees_status}&enable_status={enable_status}&enable_time_start={enable_time}&enable_time_end={enable_time}&client_name={user_name} 查询工单列表===
 *请求类型 GET
 *接口描述 查询工单列表
 *响应代码

@@ -104,6 +104,10 @@ Content-Type: application/json
 <pre>
 {
 "work_order_id": "",
+"from_flow_id": "",--开始流程id
+"from_status": "",--开始流程状态
+"to_flow_id": "",--结束流程id
+"to_status": "",--结束流程状态
 "approval_status": "",--业务审核状态
 "reason": "",--原因
 "approval_user_name": "",--审核者用户名
@@ -111,7 +115,7 @@ Content-Type: application/json
 "create_time": "",--创建时间
 }
 </pre>
-===MONTH_RENTAL_LOG 月租费记录===
+===<s>MONTH_RENTAL_LOG</s> 月租费记录===
 <pre>
 {
 "work_order_id": "",

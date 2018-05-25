@@ -453,9 +453,5 @@ Content-Type: multipart/form-data;
  对象内容
 *访问方式一
 <pre>
-<span style="white-space:pre;"> </span><div style="float: left;">  
-          <#--${model.userDatil.photo} 为数据库存放的文件名称-->  
-          <img src="${ctx}/userInfo/IoReadImage/${model.userDatil.photo}" id="npcImg" width="125" height="148"/>  
-          <input type="hidden" id="photo" name="photo"/>  
-        </div>  
+<img src="http://localhost:8090/v0.1/images/d7e44e83-30bb-481c-ab82-c93f50e1fc95" id="npcImg" width="1250" height="1480"/>  
 </pre>

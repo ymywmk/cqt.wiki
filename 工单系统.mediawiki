@@ -215,7 +215,7 @@ Content-Type: application/json
 WORK_ORDER
 </pre>
 
-=== [PUT]/work_orders/{work_order_id} 修改工单===
+=== [PATCH]/work_orders/{work_order_id} 修改工单===
 *请求类型 PATCH
 *接口描述 修改工单
 *请求内容

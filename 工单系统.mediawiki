@@ -398,7 +398,7 @@ MONTH_RENTAL_LOG
 *请求内容
 <pre>
 {
-"enable_status": "",--启用状态
+"enable_status": "",--启用状态 true：启用 false:关停
 }
 </pre>
 *响应代码

@@ -50,7 +50,7 @@ Content-Type: application/json
     "invoice_unit_tel": "",--必填，指开票单位在税务局登记的电话。文本输入框，支持数字输入，对输入号码做强校验，必须为11位有效数字，满足运营商号段；或者为固话：区号+电话号码格式
     "invoice_unit_bank_deposit": "",--必填，文本输入框，支持输入128个字符，默认填充为：银行账户信
     "invoice_bank_account": "",--必填，文本输入框，支持输入数字，默认填充为“银行账户信息”中的银行账号
-    "invoice_receive_address" : "",--必填，文本输入框，支持输入256个字符
+    "invoice_receive_address" : "",--必填，发票寄送地址，文本输入框，支持输入256个字符
 
      --专线(special line)受理信息 缩写sl
     "sl_work_order_type": "",（1）工单类型：必填，下拉选项框，可选项为：新装、暂停、修改，默认选中为新装

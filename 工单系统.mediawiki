@@ -43,6 +43,15 @@ Content-Type: application/json
     "bank_account_email": "",（6）电子信箱
     "bank_delivery_address": "",（7）通信地址：非必填，文本输入框，支持输入256个字符
 
+    ---开票信息
+    "invoice_unit_name": "",  --必填，指需要开票的单位名称，文本输入框，支持输入128个字符
+    "invoice_taxpayer_id": "",--必填，指开票单位对应的纳税人识别号，支持数字和字母输入
+    "invoice_unit_address": "",--必填，指开票单位在税务局登记的地址，文本输入框，支持输入128个字符
+    "invoice_unit_tel": "",--必填，指开票单位在税务局登记的电话。文本输入框，支持数字输入，对输入号码做强校验，必须为11位有效数字，满足运营商号段；或者为固话：区号+电话号码格式
+    "invoice_unit_bank_deposit": "",--必填，文本输入框，支持输入128个字符，默认填充为：银行账户信
+    "invoice_bank_account": "",--必填，文本输入框，支持输入数字，默认填充为“银行账户信息”中的银行账号
+    "invoice_receive_address" : "",--必填，文本输入框，支持输入256个字符
+
      --专线(special line)受理信息 缩写sl
     "sl_work_order_type": "",（1）工单类型：必填，下拉选项框，可选项为：新装、暂停、修改，默认选中为新装
     "sl_aport_province": "",（2）A端(CE端)城市(省)：非必填，下拉选项，可选省份地市，省份地市做联动

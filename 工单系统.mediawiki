@@ -325,7 +325,7 @@ WORK_ORDER
 *参数说明
 ** enable_time_start 启动开始时间 如：2018/05/31 00:00:00
 ** enable_time_end 启动结束时间  如：2018/05/31 23:59:59
-** ge_work_order_status 大于等于work_order_status状态参数
+** ge_work_order_status 大于等于work_order_status状态参数 用于运营商审核列表
 *响应代码
 **200 操作成功
 *响应示例

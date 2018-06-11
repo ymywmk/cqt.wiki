@@ -2,7 +2,7 @@
 ==用户指引==
 ===请求地址===
 ====测试环境：http://58.220.51.56/work-order/v0.1/====
-====正式环境：http://charge.linkcircle.cn/work-order/====
+====正式环境：http://charge.linkcircle.cn/work-order/v0.1/====
 ===异常处理===
 *接口调失败统一返回格式
 <pre>

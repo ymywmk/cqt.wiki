@@ -91,7 +91,7 @@ Content-Type: application/json
     
    --2018-6-8新增 套餐 运营商审核协议状态
     "packet_service": "",--套餐 整型 可选项为3（月）、6、9、12（一年）（套餐确认关卡填写）
-    "agreement_status":"",--运营商审核协议状态（100）待审核（110）退回（120）通过
+    "agreement_status":"",--运营商审核协议状态（90）待审核（100）退回（110）通过
 
     "setup_fees_status": "", --初装费状态  未支付false 支付 true
     "cost_setup_fees": "", --初装费成本 资源确认时，需要填写初装费和月租费

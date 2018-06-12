@@ -104,7 +104,7 @@ Content-Type: application/json
 --已竣工的工单 仅已竣工的显示
     "enable_status": "",--启用状态 false:停用  true:启用
     "enable_time": "",--启用时间
-    "due_date": "",--到期时间
+    "due_date": "2018-06-12",--到期时间 2018-06-12 这天就表示关停
 }
 </pre>
 ===WORK_ORDER_DEAL_LOG 业务处理记录===

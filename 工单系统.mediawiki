@@ -4,10 +4,11 @@
 ====本地环境环境：http://localhost:xx/v0.1/====
 ====测试环境：http://58.220.51.56/work-order/v0.1/====
 *测试环境测试账号
+**运维账号:trans
 **运营商
-***中国联通账号：LianTong
-***中国移动账号：YiDong
-***中国电信账号：DianXin
+***中国联通账号：liantong
+***中国移动账号：yidong
+***中国电信账号：dianxin
 ====正式环境：http://charge.linkcircle.cn/work-order/v0.1/====
 
 ===异常处理===

@@ -4,3 +4,28 @@
 ===请求地址===
 ====本地环境环境：http://localhost:xx/v0.1/====
 ====测试环境：http://58.220.51.56/CEdu/v0.1/====
+==接口==
+===<s>[POST]/tokens 用户登录</s>===
+*请求类型 post
+*接口描述 用户登录
+*请求内容
+<pre>
+{
+    "login_name": "", 
+    "password": ""
+}
+</pre>
+*响应代码
+**201 操作成功
+*响应示例
+<pre>
+{
+    "access_token": "2YotnFZFEj r1zCsicMWpAA",  //Token
+    "expires_time": "2015-06-30T14:17:21.275+0800", //Token过期时间
+    "mac_algorithm": "hmac- sha- 256", //Mac算法
+    "mac_key": "adij q39j dlaska9asud", //Mac key值，注：对于安全等级高的登录，该字段返回的是密文，客户端用户创建会话时返回的会话密钥
+    "refresh_token": "tGzv3J OkF0XG5Qx2TlKWIA", //刷新用Token
+    "server_time": "2015-06-30T14:17:21.275+0800", //服务器时间
+    "user_id": "" //用户编号
+}
+</pre>

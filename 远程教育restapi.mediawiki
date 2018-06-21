@@ -5,7 +5,7 @@
 ====本地环境环境：http://localhost:xx/v0.1/====
 ====测试环境：http://58.220.51.56/CEdu/v0.1/====
 ==接口==
-===[POST]/user/actions/login 用户登录===
+===[POST]/users/actions/login 用户登录===
 *请求类型 post
 *接口描述 用户登录
 *请求内容

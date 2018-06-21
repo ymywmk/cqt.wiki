@@ -12,7 +12,7 @@
 <pre>
 {
     "login_name": "", 
-    "password": "",
+    "password": "", --用户密码或者验证码登录
     "office_id": ""  --组织id（多租户隔离）
 }
 </pre>
@@ -24,3 +24,35 @@
     "customerId": "" //用户编号
 }
 </pre>
+===[PATCH]/users/{userId}/passwords 设置密码===
+*请求类型 post
+*接口描述 发送验证码
+*请求内容
+===[POST]/codes/actions/send 发送验证码===
+*请求类型 post
+*接口描述 发送验证码
+*请求内容
+===[GET]/classrooms?userId={userId} 获取用户的课堂列表===
+*请求类型 GET
+*接口描述 获取用户的课堂列表
+*请求内容
+===[POST]/leaves 请假===
+*请求类型 POST
+*接口描述 请假
+*请求内容
+===[GET]/files 获取共享文件信息===
+*请求类型 GET
+*接口描述 获取共享文件信息
+*请求内容
+===[POST]/questions 学生提问===
+*请求类型 POST
+*接口描述 学生提问
+*请求内容
+===[GET]/questions 提问查询===
+*请求类型 GET
+*接口描述 提问查询
+*请求内容
+===[GET]/msgs 消息（公告）查询===
+*请求类型 ]
+*接口描述 消息（公告）查询
+*请求内容

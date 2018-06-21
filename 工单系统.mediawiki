@@ -72,12 +72,10 @@ Content-Type: application/json
     "sl_aport_setup_city": "",（4）A端(CE端)装机地址（市）:必填，先选省份地市，省份地市做联动，街道地址为文本输入框，支持输入256个字符
     "sl_aport_setup_county": "",（4）A端(CE端)装机地址（县）:必填，先选省份地市，省份地市做联动，街道地址为文本输入框，支持输入256个字符
     "sl_aport_setup_address_detail": "",（4）A端(CE端)装机地址（详细地址）:必填，先选省份地市，省份地市做联动，街道地址为文本输入框，支持输入256个字符
-    "sl_vpc": "",（5）接入类型：非必填，单选项，可选项为VPC --作废 替换为sl_access_model
     "sl_access_model": "",（5）接入类型：非必填，单选项，可选项为VPC
     "sl_special_line_name": "",（6）专线名称：非必填，文本输入框，支持输入256个字符
     "sl_access_point": "",（7）*接入点：必填，下拉选项，可选项
     "sl_special_line_operators": "",（8）*使用运营商：必填，下拉选项，可选项为中国电信、中国联通、中国移动、中国其他、Equinix、境外其他
-    "sl_access_type": "",（9）*接入端口类型：必填项，下拉选项，可选项为100Base-T-百兆电口、1000Base-T-千兆电口、1000Base-LX-千兆单模光（10千米）、10GBase-T-万兆电口、10GBase-LX-万兆单模光（10千米） --作废 替换为sl_access_port_type
     "sl_access_port_type": "",（9）*接入端口类型：必填项，下拉选项，可选项为100Base-T-百兆电口、1000Base-T-千兆电口、1000Base-LX-千兆单模光（10千米）、10GBase-T-万兆电口、10GBase-LX-万兆单模光（10千米）
     "sl_access_bandwidth": "",（10）接入带宽：非必填项，文本输入框，支持输入2~10000的数字，单位为Mbps
     "sl_port_province": "",（11）专线对端地址(省)：必填，先选省份地市，省份地市做联动，街道地址为文本输入框，支持输入256个字符

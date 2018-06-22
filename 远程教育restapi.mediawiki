@@ -100,7 +100,7 @@ classroom对象,...
 *请求类型 POST
 *接口描述 请假
 *请求内容
-===[GET]/files?classroomId={classroomId}&fileFlag={fileFlag}&delFlag={delFlag}&limit=10&offset=0&count=true  获取共享文件列表信息列表===
+===[GET]/classroom_files?classroomId={classroomId}&fileFlag={fileFlag}&delFlag={delFlag}&limit=10&offset=0&count=true  获取共享文件列表信息列表===
 *请求类型 GET
 *接口描述 获取共享文件列表信息列表
 *请求内容
@@ -113,7 +113,7 @@ file对象,...
 ]
 }
 </pre>
-===[GET]/files/{fileId} 获取共享文件列表信息详情===
+===[GET]/classroom_files/{fileId} 获取共享文件列表信息详情===
 *请求类型 GET
 *接口描述 获取共享文件列表信息详情
 *请求内容

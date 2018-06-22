@@ -36,18 +36,39 @@
 </pre>
 *响应代码
 **201 操作成功
-===[PUT]/users/{userId}/passwords 设置密码===
-*请求类型 PUT
-*接口描述 设置密码
+===[GET]/users/{userId} 获取用户信息===
+*请求类型 GET
+*接口描述 获取用户信息
+*请求内容
+*响应代码
+**200 操作成功
+*响应示例
+<pre>
+user对象
+</pre>
+===[GET]/users/{userId} 获取用户信息===
+*请求类型 GET
+*接口描述 获取用户信息
+*请求内容
+*响应代码
+**200 操作成功
+*响应示例
+<pre>
+user对象
+</pre>
+===[PATCH]/users/{userId} 修改用户信息(包括头像)===
+*请求类型 PATCH
+*接口描述 修改用户信息
 *请求内容
 <pre>
-{
-"mobile":"15980082804", --手机号码
-"mobile_code":"", --客户端收到的手机验证码
-"new_password":"", --新密码(加密算法由uc_sdk提供)
-"officeId":"", --组织登录名称(可选)，注：组织用户修改需要填写。
-}
+user对象
 </pre>
+*响应代码
+**200 操作成功
+===[POST]/users/{userId}/actions/upload 上传头像===
+*请求类型 POST
+*接口描述 上传头像
+*请求内容
 *响应代码
 **200 操作成功
 ===[GET]/classrooms?userId={userId}&beginDateStart={beginDate}&beginDateEnd={beginDate}&studyied=true&limit=10&offset=0&count=true 获取用户的课堂列表===

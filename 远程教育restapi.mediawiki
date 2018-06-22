@@ -50,39 +50,86 @@
 </pre>
 *响应代码
 **200 操作成功
-===[GET]/classrooms?userId={userId}&begin_date_start={begin_date}&begin_date_end={begin_date}&studyied=true 获取用户的课堂列表===
+===[GET]/classrooms?userId={userId}&begin_date_start={begin_date}&begin_date_end={begin_date}&studyied=true&limit=10&offset=0&count=true 获取用户的课堂列表===
 *请求类型 GET
 *接口描述 获取用户的课堂列表
 *请求内容
-===[POST]/leaves 请假===
+*响应示例
+<pre>
+{
+"count"：10，
+"items":[
+classroom对象,...
+]
+}
+</pre>
+===<s>[POST]/leaves 请假</s>===
 *请求类型 POST
 *接口描述 请假
 *请求内容
-===[GET]/files?classroomId={classroomId}&fileFlag={fileFlag}&delFlag={delFlag} 获取共享文件列表信息列表===
+===[GET]/files?classroomId={classroomId}&fileFlag={fileFlag}&delFlag={delFlag}&limit=10&offset=0&count=true  获取共享文件列表信息列表===
 *请求类型 GET
 *接口描述 获取共享文件列表信息列表
 *请求内容
+*响应示例
+<pre>
+{
+"count"：10，
+"items":[
+file对象,...
+]
+}
+</pre>
 ===[GET]/files/{file_id} 获取共享文件列表信息详情===
 *请求类型 GET
 *接口描述 获取共享文件列表信息详情
 *请求内容
+*响应示例
+<pre>
+file对象
+</pre>
 ===[POST]/questions 学生提问===
 *请求类型 POST
 *接口描述 学生提问
 *请求内容
-===[GET]/questions?create_by={userId}&questionType={questionType}&questionState={questionState} 获取提问列表===
+*响应示例
+<pre>
+question对象
+</pre>
+===[GET]/questions?create_by={userId}&questionType={questionType}&questionState={questionState}&limit=10&offset=0&count=true  获取提问列表===
 *请求类型 GET
 *接口描述 获取提问列表
 *请求内容
+*响应示例
+<pre>
+{
+"count"：10，
+"items":[
+question对象,...
+]
+}
+</pre>
 ===[GET]/questions/{questionId} 获取提问详情===
 *请求类型 GET
 *接口描述 获取提问详情
 *请求内容
-===[GET]/msgs 获取消息（公告）列表===
+*响应示例
+<pre>
+question对象
+</pre>
+===[GET]/msgs?officeId={officeId}&limit=10&offset=0&count=true  获取消息（公告）列表===
 *请求类型 GET
 *接口描述 获取消息（公告）列表
 *请求内容
+*响应示例
+<pre>
+msg对象
+</pre>
 ===[GET]/msgs/{msgId} 获取消息（公告）详情===
 *请求类型 GET
 *接口描述 获取消息（公告）详情
 *请求内容
+*响应示例
+<pre>
+msg对象
+</pre>

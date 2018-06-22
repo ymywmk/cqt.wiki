@@ -77,6 +77,12 @@ user对象
 *请求内容
 *响应代码
 **200 操作成功
+===[GET]/images/{dentry_id} 获取头像===
+*请求类型 GET
+*接口描述 获取头像
+*请求内容
+*响应代码
+**200 操作成功
 ===[GET]/classrooms?userId={userId}&beginDateStart={beginDate}&beginDateEnd={beginDate}&studyied=true&limit=10&offset=0&count=true 获取用户的课堂列表===
 *请求类型 GET
 *接口描述 获取用户的课堂列表

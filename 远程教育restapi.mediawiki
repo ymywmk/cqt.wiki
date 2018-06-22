@@ -70,7 +70,7 @@
 *请求类型 POST
 *接口描述 学生提问
 *请求内容
-===[GET]/questions 获取提问列表===
+===[GET]/questions?create_by={userId}&questionType={questionType}&questionState={questionState} 获取提问列表===
 *请求类型 GET
 *接口描述 获取提问列表
 *请求内容

@@ -50,7 +50,7 @@
 </pre>
 *响应代码
 **200 操作成功
-===[GET]/classrooms?userId={userId}&begin_date_start={begin_date}&begin_date_end={begin_date}&studyied=true&limit=10&offset=0&count=true 获取用户的课堂列表===
+===[GET]/classrooms?userId={userId}&beginDateStart={beginDate}&beginDateEnd={beginDate}&studyied=true&limit=10&offset=0&count=true 获取用户的课堂列表===
 *请求类型 GET
 *接口描述 获取用户的课堂列表
 *请求内容
@@ -80,7 +80,7 @@ file对象,...
 ]
 }
 </pre>
-===[GET]/files/{file_id} 获取共享文件列表信息详情===
+===[GET]/files/{fileId} 获取共享文件列表信息详情===
 *请求类型 GET
 *接口描述 获取共享文件列表信息详情
 *请求内容

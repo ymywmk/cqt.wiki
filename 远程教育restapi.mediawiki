@@ -12,7 +12,7 @@
 {
 "loginName": "", 
 "password": "", --用户密码或者验证码登录
-"officeId": ""  --组织id（多租户隔离）
+"appName": ""  --租户名（多租户隔离）
 }
 </pre>
 *响应代码

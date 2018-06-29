@@ -35,7 +35,6 @@ Content-Type: application/json
 "registerTime":"",--客户注册时间
 "loginTimes":"",--登陆次数
 "updateTime":"",--修改密码时间
-"custPhoto":"",--头像
 "delFlag":""--状态（1启动，0停用）
 }
 </pre>

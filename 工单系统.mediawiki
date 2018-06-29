@@ -4,6 +4,7 @@
 ====本地环境环境：http://localhost:xx/v0.1/====
 ====测试环境：http://58.220.51.56/work-order/v0.1/====
 *测试环境测试账号
+**管理员:admin
 **运维账号:trans
 **运营商
 ***中国联通账号：liantong

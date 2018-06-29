@@ -19,11 +19,24 @@ Content-Type: application/json
 }
 </pre>
 ==数据结构==
-===WORK_ORDER 工单===
+===USER 用户信息===
 <pre>
 {
-    "work_order_id": "",  --工单ID
-    --客户信息
+"customerId":"",--用户id
+"companyId":"",--租户id
+"wechatId":"",--微信号
+"nickName":"",--昵称
+"englishName":"",--英文昵称
+"sex":"",--性别
+"icode":"",--识别码
+"photo":"",--客户头像
+"telephone":"",--客户手机
+"email":"",--邮箱
+"registerTime":"",--客户注册时间
+"loginTimes":"",--登陆次数
+"updateTime":"",--修改密码时间
+"custPhoto":"",--头像
+"delFlag":""--状态（1启动，0停用）
 }
 </pre>
 ==接口==

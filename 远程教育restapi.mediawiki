@@ -3,6 +3,29 @@
 ===请求地址===
 ====本地环境环境：http://localhost:xx/v0.1/====
 ====测试环境：http://58.220.51.56/CEdu/v0.1/====
+
+===异常处理===
+*接口调失败统一返回格式
+<pre>
+HTTP/1.1 400 BadRequest
+Content-Type: application/json
+ 
+{
+"code":"WO/REQUIRE_ARGUMENT",
+"message":"{error message}",
+"request_id":"1234567",
+"host_id":"{server identity}",
+"server_time":"2015-06-30T14:17:21.275+0800"
+}
+</pre>
+==数据结构==
+===WORK_ORDER 工单===
+<pre>
+{
+    "work_order_id": "",  --工单ID
+    --客户信息
+}
+</pre>
 ==接口==
 ===[POST]/users/actions/login 用户登录===
 *请求类型 post

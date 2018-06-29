@@ -20,7 +20,9 @@
 *响应示例
 <pre>
 {
-"customerId": "" //用户编号
+  "accessToken": "8b463a3a1f874645ae309b69b03cdf65", //sission id
+  "userId": "ff8080815f7598b4015f7598b40e0000",
+  "serverTime": "2018-06-29T10:48:21.121+0800"
 }
 </pre>
 ===[POST]/codes/actions/send 发送验证码===

@@ -81,7 +81,7 @@ Content-Type: application/json
 {
 "mobile":"15980082804", --手机号码
 "mobileCode":"", --客户端收到的手机验证码
-"newPassword":"", --新密码(加密算法由uc_sdk提供)
+"password":"", --新密码
 }
 </pre>
 *响应代码

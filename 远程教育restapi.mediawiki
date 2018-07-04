@@ -29,7 +29,7 @@ Content-Type: application/json
 "englishName":"",--英文昵称
 "sex":"",--性别 1 男 0 女
 "icode":"",--识别码
-"photo":"",--客户头像
+"photo":"",--客户头像(保存的是dentryId)
 "telephone":"",--客户手机
 "email":"",--邮箱
 "registerTime":"",--客户注册时间

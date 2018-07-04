@@ -228,31 +228,31 @@ msg对象
 * 响应内容:
 <pre>
 {
-"dentry_id":"name.zip", //文件id
-"file_name":"name.zip"    //对象名，包括后缀名 必选 
+"dentryId":"name.zip", //文件id
+"fileName":"name.zip"    //对象名，包括后缀名 必选 
 }                                   
 </pre>
-=== [GET]/files/{dentry_id} 文件下载 ===
+=== [GET]/files/{dentryId} 文件下载 ===
 *请求类型 GET
 *请求参数：dentry_id:目录项ID(UUID)
 * 响应内容:
 **对象内容
 
-=== [GET]/images/{dentry_id} 读取图片 ===
+=== [GET]/images/{dentryId} 读取图片 ===
 *请求类型 GET
 *请求参数：dentry_id:目录项ID(UUID)
 * 响应内容:
 **对象内容
 *前台代码 - 方式一:
 <pre>
-<img src="http://localhost:8090/v0.1/images/{dentry_id}" id="npcImg" width="1250" height="1480"/>  
+<img src="http://localhost:8090/v0.1/images/{dentryId}" id="npcImg" width="1250" height="1480"/>  
 </pre>
 *js代码 - 方式二:
 <pre>
 var img = document.getElementById("npcImg");  
-img.src = 'http://localhost:8090/v0.1/images/{dentry_id}'; 
+img.src = 'http://localhost:8090/v0.1/images/{dentryId}'; 
 </pre>
 *jQuery代码 - 方式三:
 <pre>
-<span style="white-space:pre;"> </span>$('#npcImg').attr('src','http://localhost:8090/v0.1/images/{dentry_id}');  
+<span style="white-space:pre;"> </span>$('#npcImg').attr('src','http://localhost:8090/v0.1/images/{dentryId}');  
 </pre>

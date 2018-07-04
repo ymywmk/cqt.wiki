@@ -487,8 +487,8 @@ MONTH_RENTAL_LOG
 *请求类型 POST
 *接口描述 工单启用状态更新
 *额外请求头部：
-Content-Type: multipart/form-data;
-注：Content-Type必须正确
+**Content-Type: multipart/form-data;
+**注：Content-Type必须正确
 *请求内容
 <pre>
 "file":"", --二进制文件
@@ -505,13 +505,13 @@ Content-Type: multipart/form-data;
 *请求类型 GET
 *请求参数：dentry_id:目录项ID(UUID)
 * 响应内容:
- 对象内容
+**对象内容
 
 === [GET]/images/{dentry_id} 读取图片 ===
 *请求类型 GET
 *请求参数：dentry_id:目录项ID(UUID)
 * 响应内容:
- 对象内容
+**对象内容
 *前台代码 - 方式一:
 <pre>
 <img src="http://localhost:8090/v0.1/images/{dentry_id}" id="npcImg" width="1250" height="1480"/>  

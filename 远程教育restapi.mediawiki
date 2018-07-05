@@ -143,6 +143,18 @@ lessonDetail对象,...
 ]
 }
 </pre>
+===[GET]/users/{userId}/orders?orderState={orderState} 获取用户的订单列表===
+*请求类型 GET
+*接口描述 获取用户的订单列表
+*请求内容
+*响应示例
+<pre>
+{
+"items":[
+  order,...
+]
+}
+</pre>
 ===<s>[POST]/leaves 请假</s>===
 *请求类型 POST
 *接口描述 请假

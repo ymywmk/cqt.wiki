@@ -155,6 +155,18 @@ lessonDetail对象,...
 ]
 }
 </pre>
+===[GET]/orders/{orderId} 获取订单详情===
+*请求类型 GET
+*接口描述 获取订单详情
+*请求内容
+*响应示例
+<pre>
+{
+"items":[
+  order,...
+]
+}
+</pre>
 ===<s>[POST]/leaves 请假</s>===
 *请求类型 POST
 *接口描述 请假
@@ -188,7 +200,7 @@ file对象
 <pre>
 question对象
 </pre>
-===[GET]/questions?create_by={userId}&questionType={questionType}&questionState={questionState}&limit=10&offset=0&count=true  获取提问列表===
+===[GET]/questions?createBy={userId}&questionType={questionType}&questionState={questionState}&limit=10&offset=0&count=true  获取提问列表===
 *请求类型 GET
 *接口描述 获取提问列表
 *请求内容

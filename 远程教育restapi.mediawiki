@@ -131,7 +131,7 @@ user对象
 *请求内容
 *响应代码
 **200 操作成功
-===[GET]/users/{userId}/lesson_detail?studyTimeStart={studyTime}&studyTimeEnd={studyTime}&limit=10&offset=0&count=true 获取用户的课堂列表===
+===[GET]/users/{userId}/lesson_details?studyTimeStart={studyTime}&studyTimeEnd={studyTime}&limit=10&offset=0&count=true 获取用户的课堂列表===
 *请求类型 GET
 *接口描述 获取用户的课堂列表
 *请求内容

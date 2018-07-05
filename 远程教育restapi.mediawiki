@@ -161,11 +161,7 @@ lessonDetail对象,...
 *请求内容
 *响应示例
 <pre>
-{
-"items":[
-  order,...
-]
-}
+  order对象
 </pre>
 ===<s>[POST]/leaves 请假</s>===
 *请求类型 POST

@@ -143,9 +143,9 @@ lessonDetail对象,...
 ]
 }
 </pre>
-===[GET]/users/{userId}/orders?orderStateNe={orderState} 获取用户的订单列表===
+===[GET]/orders?customerId={userId}&orderStateNe={orderState} 获取订单列表===
 *请求类型 GET
-*接口描述 获取用户的订单列表
+*接口描述 获取订单列表
 *请求内容
 **orderStateNe:订单状态不等于某个状态
 *响应示例

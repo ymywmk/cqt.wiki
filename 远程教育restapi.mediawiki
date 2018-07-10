@@ -19,7 +19,8 @@ Content-Type: application/json
 }
 </pre>
 ==数据结构==
-===FILE 二进制文件对象===
+
+===USER 用户信息===
 <pre>
 {
 "customerId":"",--用户id
@@ -38,7 +39,7 @@ Content-Type: application/json
 "delFlag":""--状态（1启动，0停用）
 }
 </pre>
-===USER 用户信息===
+===FILE 二进制文件对象===
 <pre>
 {
     "dentryId": "bb8184f4efcf4fdfaf6e4145531df603",

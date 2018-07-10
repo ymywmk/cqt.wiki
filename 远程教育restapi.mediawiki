@@ -251,14 +251,11 @@ msg对象
 *请求内容
 <pre>
 "file":"", --二进制文件
-"fileName":"name.zip"                                       //对象名，包括后缀名 必选 
+"fileName":"name.zip"  //对象名，包括后缀名 必选 
 </pre>                              
 * 响应内容:
 <pre>
-{
-"dentryId":"name.zip", //文件id
-"fileName":"name.zip"    //对象名，包括后缀名 必选 
-}                                   
+FILE 对象                                
 </pre>
 === [GET]/files/{dentryId} 文件下载 ===
 *请求类型 GET

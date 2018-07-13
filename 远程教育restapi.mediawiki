@@ -172,7 +172,7 @@ Content-Type: application/json
             "classroomId": 7578,--课堂id
             "fileType": "doc",--文件后缀
             "fileFlag": "1",--文件标识（1-课件，2-预习，3-复习，4-资料）
-            "fileUrl": "upload/master/1522046964013.doc",--文件路径
+            "fileUrl": "",--文件路径
             "downloadTimes": "",--下载次数
             "fileSize": 3077632,--文件大小
             "createBy": "",--创建人

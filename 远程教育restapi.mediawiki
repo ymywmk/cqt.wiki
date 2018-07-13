@@ -163,6 +163,27 @@ Content-Type: application/json
     "delFlag": "0"
 }
 </pre>
+
+===COURSE_FILE 课程文件对象===
+<pre>
+ {
+            "fileId": 56,
+            "fileName": "话务条操作手册",
+            "classroomId": 7578,
+            "fileType": "doc",
+            "fileFlag": "1",
+            "fileUrl": "upload/master/1522046964013.doc",
+            "downloadTimes": "",
+            "fileSize": 3077632,
+            "createBy": "",
+            "createDate": "2018-03-26 14:49:24",
+            "fileRemark": "",
+            "overDate": "",
+            "updateBy": "",
+            "updateDate": "2018-03-26 14:49:24",
+            "delFlag": "1"
+        }
+</pre>
 ==/api 接口==
 ===[POST]/users/actions/login 用户登录===
 *请求类型 post
@@ -285,16 +306,16 @@ lessonDetail对象,...
 *请求类型 POST
 *接口描述 请假
 *请求内容
-===[GET]/course_files?classroomId={classroomId}&fileFlag={fileFlag}&limit=10&offset=0&count=true  获取共享文件列表信息列表===
+===[GET]/course_files?classroomId={classroomId}&fileFlag={fileFlag}&limit=10&offset=0&count=true  获取课程文件对象列表列表===
 *请求类型 GET
-*接口描述 获取共享文件列表信息列表
+*接口描述 获取课程文件对象列表列表
 *请求内容
 *响应示例
 <pre>
 {
 "count"：10，
 "items":[
-file对象,...
+COURSE_FILE 课程文件对象,...
 ]
 }
 </pre>
@@ -304,7 +325,7 @@ file对象,...
 *请求内容
 *响应示例
 <pre>
-file对象
+COURSE_FILE 课程文件对象
 </pre>
 ===[POST]/questions 学生提问===
 *请求类型 POST

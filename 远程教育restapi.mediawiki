@@ -135,14 +135,14 @@ Content-Type: application/json
 <pre>
  {
             "questionId": 44,
-            "questionType": "1",
+            "questionType": "1",--消息类型（1-普通，2-公开）
             "questionContent": "a",
             "createBy": "68999efd4a444b1687f814a20d814b05",
             "createDate": "2018-07-12T09:17:03.000+0000",
             "answerBy": "2c90928c647d1acb01647d1acbfd0000",
             "answerDate": "2018-07-12T09:17:16.000+0000",
             "answerContent": "a",
-            "questionState": "1",
+            "questionState": "1",--问题状态(0-未答复，1-已答复，-1撤回，2删除)
             "classroomId": "7984",
             "updateBy": "2c90928c647d1acb01647d1acbfd0000",
             "updateTime": "2018-07-12T09:17:16.000+0000"

@@ -72,6 +72,97 @@ Content-Type: application/json
             "totalCourseTimes": 12
         }
 </pre>
+
+===ORDER 订单对象===
+<pre>
+ {
+            "orderId": "1b58ad4f4e894adfa58a33b260df422a",
+            "customerId": "ff8080815f7598b4015f7598b40e0000",
+            "customerName": "software Lin",
+            "teacherId": "",
+            "teacherName": "",
+            "courseId": "ff8080815f813f2b015f837e13d80001",
+            "courseName": "英语口语进阶课程（初级-中级）三级",
+            "orderNumber": "20180201101804756",
+            "coursePeriod": "周三19:30-20:00,周五19:30-20:00;",
+            "orderReason": "",
+            "payType": "",
+            "payTime": "20180201103146",
+            "orderTime": "2018-02-01 10:18:05",
+            "orderState": "3",
+            "delFlag": "1",
+            "createTime": "2018-02-01 10:18:05",
+            "classId": 213,
+            "updateTime": "",
+            "eduCourse": {
+                "courseId": "ff8080815f813f2b015f837e13d80001",
+                "courseName": "",
+                "englishName": "",
+                "inventory": "",
+                "promotionalPrice": "",
+                "coursePeriod": "",
+                "courseTimes": 20,
+                "belongType": "",
+                "coursePrice": "0.01",
+                "courseType": "",
+                "courseIntroduce": "",
+                "studentsNum": "",
+                "coursePhoto": "../../CEdu-upload/course/1509739598808.jpg",
+                "createBy": "",
+                "createDate": "",
+                "updateBy": "",
+                "updateDate": "",
+                "delFlag": ""
+            },
+            "eduClass": {
+                "classId": 213,
+                "teacherId": "",
+                "courseId": "",
+                "totalCourseTimes": 20,
+                "overCourseTimes": 20,
+                "createBy": "",
+                "createDate": "",
+                "updateBy": "",
+                "updateDate": "",
+                "delFlag": "",
+                "beginDate": "",
+                "endDate": ""
+            }
+        }
+</pre>
+
+===QUESTION 问答对象===
+<pre>
+ {
+            "questionId": 44,
+            "questionType": "1",
+            "questionContent": "a",
+            "createBy": "68999efd4a444b1687f814a20d814b05",
+            "createDate": "2018-07-12T09:17:03.000+0000",
+            "answerBy": "2c90928c647d1acb01647d1acbfd0000",
+            "answerDate": "2018-07-12T09:17:16.000+0000",
+            "answerContent": "a",
+            "questionState": "1",
+            "classroomId": "7984",
+            "updateBy": "2c90928c647d1acb01647d1acbfd0000",
+            "updateTime": "2018-07-12T09:17:16.000+0000"
+        }
+</pre>
+
+===MSG 消息对象===
+<pre>
+{
+    "msgId": 19543,
+    "msgType": "6",
+    "contentType": "1",
+    "msgContent": "ff8080815f813f2b015f84ef6d3a0023",
+    "sendBy": "0",
+    "sendDate": "2018-02-08T02:02:17.000+0000",
+    "sendToUser": "ff8080815f813f2b015f84ef6d3a0023",
+    "sendToGroup": "7628",
+    "delFlag": "0"
+}
+</pre>
 ==/api 接口==
 ===[POST]/users/actions/login 用户登录===
 *请求类型 post

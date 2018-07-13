@@ -69,6 +69,7 @@ Content-Type: application/json
             "teacherName": "zcx",--教师名称
             "studyTime": "2018-07-06 19:30-20:00",--上课时间
             "coursePhoto": "asdqqwq1112",--课程图片
+            "overCourseTimes": 6,--已完结课时
             "totalCourseTimes": 12- -总课时
         }
 </pre>

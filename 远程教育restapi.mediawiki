@@ -134,12 +134,6 @@ user对象
 *请求内容
 *响应代码
 **200 操作成功
-===[GET]/images/{dentry_id} 获取图片===
-*请求类型 GET
-*接口描述 获取图片
-*请求内容
-*响应代码
-**200 操作成功
 ===[GET]/users/{userId}/lesson_details?planStudyTime={planStudyTime} 获取用户的课堂列表===
 *请求类型 GET
 *接口描述 获取用户的课堂列表

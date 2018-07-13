@@ -49,6 +49,29 @@ Content-Type: application/json
     "createTime": 1531190773244
 }
 </pre>
+
+===LESSON_DETAIL 课程详情列表对象===
+<pre>
+ {
+            "flowId": 11973,
+            "classroomId": "7880",
+            "customerId": "ff8080815f7598b4015f7598b40e0000",
+            "customerName": "software Lin",
+            "planStudyTime": "2018-07-04T16:00:00.000+0000",
+            "realStudyTime": "2018-07-05T16:00:00.000+0000",
+            "studyTimeLong": 30,
+            "belongSchedule": "ff8080815f813f2b015f83929c5a0020",
+            "createBy": "1",
+            "createTime": "2018-07-04T09:12:48.000+0000",
+            "courseId": "ff8080815f813f2b015f83929c53001e",
+            "courseName": "日常实用英语 一级",
+            "teacherId": "2c90928d646359350164635935740000",
+            "teacherName": "zcx",
+            "studyTime": "2018-07-06 19:30-20:00",
+            "coursePhoto": "asdqqwq1112",
+            "totalCourseTimes": 12
+        }
+</pre>
 ==/api 接口==
 ===[POST]/users/actions/login 用户登录===
 *请求类型 post

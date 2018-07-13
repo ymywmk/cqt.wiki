@@ -53,80 +53,80 @@ Content-Type: application/json
 ===LESSON_DETAIL 课程详情列表对象===
 <pre>
  {
-            "flowId": 11973,
-            "classroomId": "7880",
-            "customerId": "ff8080815f7598b4015f7598b40e0000",
-            "customerName": "software Lin",
-            "planStudyTime": "2018-07-04T16:00:00.000+0000",
-            "realStudyTime": "2018-07-05T16:00:00.000+0000",
-            "studyTimeLong": 30,
-            "belongSchedule": "ff8080815f813f2b015f83929c5a0020",
-            "createBy": "1",
-            "createTime": "2018-07-04T09:12:48.000+0000",
-            "courseId": "ff8080815f813f2b015f83929c53001e",
-            "courseName": "日常实用英语 一级",
-            "teacherId": "2c90928d646359350164635935740000",
-            "teacherName": "zcx",
-            "studyTime": "2018-07-06 19:30-20:00",
-            "coursePhoto": "asdqqwq1112",
-            "totalCourseTimes": 12
+            "flowId": 11973,--学生课程流水号
+            "classroomId": "7880",--课堂id
+            "customerId": "ff8080815f7598b4015f7598b40e0000",--客户id
+            "customerName": "software Lin",--客户名称
+            "planStudyTime": "2018-07-04T16:00:00.000+0000",--计划上课时间
+            "realStudyTime": "2018-07-05T16:00:00.000+0000",--实际上课时间
+            "studyTimeLong": 30,--上课时长
+            "belongSchedule": "ff8080815f813f2b015f83929c5a0020",--所属周期
+            "createBy": "1",--分配人
+            "createTime": "2018-07-04T09:12:48.000+0000",--分配时间
+            "courseId": "ff8080815f813f2b015f83929c53001e",--课程id
+            "courseName": "日常实用英语 一级",--课程名称
+            "teacherId": "2c90928d646359350164635935740000",--教师id
+            "teacherName": "zcx",--教师名称
+            "studyTime": "2018-07-06 19:30-20:00",--上课时间
+            "coursePhoto": "asdqqwq1112",--课程图片
+            "totalCourseTimes": 12- -总课时
         }
 </pre>
 
 ===ORDER 订单对象===
 <pre>
  {
-            "orderId": "1b58ad4f4e894adfa58a33b260df422a",
-            "customerId": "ff8080815f7598b4015f7598b40e0000",
-            "customerName": "software Lin",
-            "teacherId": "",
-            "teacherName": "",
-            "courseId": "ff8080815f813f2b015f837e13d80001",
-            "courseName": "英语口语进阶课程（初级-中级）三级",
-            "orderNumber": "20180201101804756",
-            "coursePeriod": "周三19:30-20:00,周五19:30-20:00;",
-            "orderReason": "",
-            "payType": "",
-            "payTime": "20180201103146",
-            "orderTime": "2018-02-01 10:18:05",
-            "orderState": "3",
-            "delFlag": "1",
-            "createTime": "2018-02-01 10:18:05",
-            "classId": 213,
-            "updateTime": "",
+            "orderId": "1b58ad4f4e894adfa58a33b260df422a",--id
+            "customerId": "ff8080815f7598b4015f7598b40e0000",--客户id
+            "customerName": "software Lin",--客户名称
+            "teacherId": "",--教师id
+            "teacherName": "",--教师名称
+            "courseId": "ff8080815f813f2b015f837e13d80001",--科目id
+            "courseName": "英语口语进阶课程（初级-中级）三级",--课程名称
+            "orderNumber": "20180201101804756",--订单编号（年月日时分秒+3位随机数）
+            "coursePeriod": "周三19:30-20:00,周五19:30-20:00;",--课程时间
+            "orderReason": "",--取消订单原因
+            "payType": "",--付款路径（微信：wechat、支付宝：alipay）
+            "payTime": "20180201103146",--支付时间
+            "orderTime": "2018-02-01 10:18:05",--下单时间
+            "orderState": "3",--订单状态（1 待付款，2 未分配，3 已分配、6 已完结，7 已取消，8 已关闭）
+            "delFlag": "1",--状态（1启动，0停用）
+            "createTime": "2018-02-01 10:18:05",--订单创建时间
+            "classId": 213,--课程系列id
+            "updateTime": "",--订单修改时间
             "eduCourse": {
-                "courseId": "ff8080815f813f2b015f837e13d80001",
-                "courseName": "",
+                "courseId": "ff8080815f813f2b015f837e13d80001",--课程id
+                "courseName": "",--课程名称
                 "englishName": "",
-                "inventory": "",
+                "inventory": "",--库存
                 "promotionalPrice": "",
-                "coursePeriod": "",
-                "courseTimes": 20,
-                "belongType": "",
-                "coursePrice": "0.01",
-                "courseType": "",
-                "courseIntroduce": "",
-                "studentsNum": "",
-                "coursePhoto": "../../CEdu-upload/course/1509739598808.jpg",
-                "createBy": "",
-                "createDate": "",
-                "updateBy": "",
-                "updateDate": "",
-                "delFlag": ""
+                "coursePeriod": "",--课程时间段
+                "courseTimes": 20,--课时
+                "belongType": "",--所属类别
+                "coursePrice": "0.01",--课程价格
+                "courseType": "",--课程类型(1对1，1对4)
+                "courseIntroduce": "",--课程简介
+                "studentsNum": "",--上课人数
+                "coursePhoto": "",--课程图片
+                "createBy": "",--创建人
+                "createDate": "",--创建时间
+                "updateBy": "",--更新人
+                "updateDate": "",--更新时间
+                "delFlag": ""--状态（1启动，0停用）
             },
             "eduClass": {
-                "classId": 213,
-                "teacherId": "",
-                "courseId": "",
-                "totalCourseTimes": 20,
-                "overCourseTimes": 20,
-                "createBy": "",
-                "createDate": "",
-                "updateBy": "",
-                "updateDate": "",
-                "delFlag": "",
-                "beginDate": "",
-                "endDate": ""
+                "classId": 213,--课堂系列id
+                "teacherId": "",--教师id
+                "courseId": "",--课程id
+                "totalCourseTimes": 20,--总课时
+                "overCourseTimes": 20,--已完结课时
+                "createBy": "",--创建人
+                "createDate": "",--创建时间
+                "updateBy": "",--更新人
+                "updateDate": "",--更新时间
+                "delFlag": "",--状态（1启动，0停用）
+                "beginDate": "",--开课时间
+                "endDate": ""--结课事件
             }
         }
 </pre>
@@ -134,18 +134,18 @@ Content-Type: application/json
 ===QUESTION 问答对象===
 <pre>
  {
-            "questionId": 44,
+            "questionId": 44,--question_id
             "questionType": "1",--消息类型（1-普通，2-公开）
-            "questionContent": "a",
-            "createBy": "68999efd4a444b1687f814a20d814b05",
-            "createDate": "2018-07-12T09:17:03.000+0000",
-            "answerBy": "2c90928c647d1acb01647d1acbfd0000",
-            "answerDate": "2018-07-12T09:17:16.000+0000",
-            "answerContent": "a",
+            "questionContent": "a",--问题内容
+            "createBy": "68999efd4a444b1687f814a20d814b05",--提问者
+            "createDate": "2018-07-12T09:17:03.000+0000",--提问时间
+            "answerBy": "2c90928c647d1acb01647d1acbfd0000",--回答者
+            "answerDate": "2018-07-12T09:17:16.000+0000",--回答时间
+            "answerContent": "a",--问题答案
             "questionState": "1",--问题状态(0-未答复，1-已答复，-1撤回，2删除)
-            "classroomId": "7984",
-            "updateBy": "2c90928c647d1acb01647d1acbfd0000",
-            "updateTime": "2018-07-12T09:17:16.000+0000"
+            "classroomId": "7984",--课堂id
+            "updateBy": "2c90928c647d1acb01647d1acbfd0000",--更新者
+            "updateTime": "2018-07-12T09:17:16.000+0000"--更新时间
         }
 </pre>
 
@@ -153,14 +153,14 @@ Content-Type: application/json
 <pre>
 {
     "msgId": 19543,
-    "msgType": "6",
-    "contentType": "1",
-    "msgContent": "ff8080815f813f2b015f84ef6d3a0023",
-    "sendBy": "0",
-    "sendDate": "2018-02-08T02:02:17.000+0000",
-    "sendToUser": "ff8080815f813f2b015f84ef6d3a0023",
-    "sendToGroup": "7628",
-    "delFlag": "0"
+    "msgType": "6",--消息类型（1-单聊消息，2-群聊消息，3-群公告，4-系统消息，5-系统指令）
+    "contentType": "1",--内容类型（1-文本，2-图文，3音频，4-视频，5-外链）
+    "msgContent": "ff8080815f813f2b015f84ef6d3a0023",--内容
+    "sendBy": "0",--发送者
+    "sendDate": "2018-02-08T02:02:17.000+0000",--发送时间
+    "sendToUser": "ff8080815f813f2b015f84ef6d3a0023",--接受者
+    "sendToGroup": "7628",--接收组
+    "delFlag": "0"--删除标志
 }
 </pre>
 
@@ -168,20 +168,20 @@ Content-Type: application/json
 <pre>
  {
             "fileId": 56,
-            "fileName": "话务条操作手册",
-            "classroomId": 7578,
-            "fileType": "doc",
-            "fileFlag": "1",
-            "fileUrl": "upload/master/1522046964013.doc",
-            "downloadTimes": "",
-            "fileSize": 3077632,
-            "createBy": "",
-            "createDate": "2018-03-26 14:49:24",
-            "fileRemark": "",
-            "overDate": "",
-            "updateBy": "",
-            "updateDate": "2018-03-26 14:49:24",
-            "delFlag": "1"
+            "fileName": "话务条操作手册",--文件名
+            "classroomId": 7578,--课堂id
+            "fileType": "doc",--文件后缀
+            "fileFlag": "1",--文件标识（1-课件，2-预习，3-复习，4-资料）
+            "fileUrl": "upload/master/1522046964013.doc",--文件路径
+            "downloadTimes": "",--下载次数
+            "fileSize": 3077632,--文件大小
+            "createBy": "",--创建人
+            "createDate": "2018-03-26 14:49:24",--创建时间
+            "fileRemark": "",--文件说明
+            "overDate": "",--过期时间
+            "updateBy": "",--更新人
+            "updateDate": "2018-03-26 14:49:24",--更新时间
+            "delFlag": "1"--状态（0启动，1停用，-1销毁）
         }
 </pre>
 ==/api 接口==

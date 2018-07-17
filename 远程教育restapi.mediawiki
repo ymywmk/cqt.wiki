@@ -161,7 +161,7 @@ Content-Type: application/json
     "msgId": 19543,
     "msgType": "6",--消息类型（1-单聊消息，2-群聊消息，3-群公告，4-系统消息，5-系统指令）
     "contentType": "1",--内容类型（1-文本，2-图文，3音频，4-视频，5-外链）
-    "msgContent": "ff8080815f813f2b015f84ef6d3a0023",--内容
+    "msgContent": "标题|内容",--内容
     "sendBy": "0",--发送者
     "sendDate": "2018-02-08T02:02:17.000+0000",--发送时间
     "sendToUser": "ff8080815f813f2b015f84ef6d3a0023",--接受者

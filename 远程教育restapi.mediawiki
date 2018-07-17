@@ -334,6 +334,16 @@ COURSE_FILE 课程文件对象
 *请求类型 POST
 *接口描述 学生提问
 *请求内容
+<pre>
+{
+
+            "questionType": "1",--消息类型（1-普通，2-公开）
+            "questionContent": "a",--问题内容
+            "createBy": "68999efd4a444b1687f814a20d814b05",--提问者
+            "classroomId": "7984"--课堂id
+
+}
+</pre>
 *响应示例
 <pre>
 question对象

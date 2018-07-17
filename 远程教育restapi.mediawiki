@@ -68,6 +68,7 @@ Content-Type: application/json
             "teacherId": "2c90928d646359350164635935740000",--教师id
             "teacherName": "zcx",--教师名称
             "studyTime": "2018-07-06 19:30-20:00",--上课时间
+            "courseType": "",--课程类型(1对1，1对4)
             "coursePhoto": "asdqqwq1112",--课程图片
             "overCourseTimes": 6,--已完结课时
             "totalCourseTimes": 12- -总课时

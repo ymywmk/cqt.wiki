@@ -367,10 +367,11 @@ question对象,...
 <pre>
 question对象
 </pre>
-===[GET]/msgs?officeId={officeId}&limit=10&offset=0&count=true  获取消息（公告）列表===
+===[GET]/msgs?msgType={msgType}&limit=10&offset=0&count=true  获取消息（公告）列表===
 *请求类型 GET
 *接口描述 获取消息（公告）列表
 *请求内容
+**msgType:为3时，为公告
 *响应示例
 <pre>
 msg对象

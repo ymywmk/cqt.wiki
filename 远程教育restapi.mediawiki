@@ -385,21 +385,6 @@ msg对象
 <pre>
 msg对象
 </pre>
-=== [POST]/images 图片上传===
-*请求类型 POST
-*接口描述 图片上传
-*额外请求头部：
-**Content-Type: multipart/form-data;
-**注：Content-Type必须正确
-*请求内容
-<pre>
-"file":"", --二进制文件
-"fileName":"name.zip"  //对象名，包括后缀名 必选 
-</pre>                              
-* 响应内容:
-<pre>
-FILE 对象                                
-</pre>
 === [POST]/files 文件上传===
 *请求类型 POST
 *接口描述 文件上传
@@ -420,7 +405,21 @@ FILE 对象
 *请求参数：dentryId:目录项ID(UUID)
 * 响应内容:
 **对象内容
-
+=== [POST]/images 图片上传===
+*请求类型 POST
+*接口描述 图片上传
+*额外请求头部：
+**Content-Type: multipart/form-data;
+**注：Content-Type必须正确
+*请求内容
+<pre>
+"file":"", --二进制文件
+"fileName":"name.zip"  //对象名，包括后缀名 必选 
+</pre>                              
+* 响应内容:
+<pre>
+FILE 对象                                
+</pre>
 === [GET]/images/{dentryId} 读取图片 ===
 *请求类型 GET
 *请求参数：dentryId:目录项ID(UUID)

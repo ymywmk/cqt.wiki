@@ -48,7 +48,7 @@ Content-Type: application/json
 {
     "dentryId": "bb8184f4efcf4fdfaf6e4145531df603",
     "fileName": "a.png",
-    "filetype": 1,--0:文件 1：图片
+    "fileType": 1,--0:文件 1：图片
     "originalFilename": "QQ图片20180213162856.png",
     "path": "files\\20187\\bb8184f4efcf4fdfaf6e4145531df603.png",
     "createTime": 1531190773244

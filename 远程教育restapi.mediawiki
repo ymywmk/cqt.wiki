@@ -256,6 +256,21 @@ user对象
 <pre>
 user对象
 </pre>
+===[GET]/users/{userId}/classrooms/{classroomId}/iqiyi_info 获取用户爱奇艺信息===
+*请求类型 GET
+*接口描述 获取用户爱奇艺信息
+*请求内容
+*响应代码
+**200 操作成功
+*响应示例
+<pre>
+{
+"meetUid":"",--meetUid
+"meetId":"",--meetId
+"meetPwd":"",--meetPwd
+"clientMeetPwd":""--clientMeetPwd
+}
+</pre>
 ===[PATCH]/users/{userId} 修改用户信息(包括头像)===
 *请求类型 PATCH
 *接口描述 修改用户信息

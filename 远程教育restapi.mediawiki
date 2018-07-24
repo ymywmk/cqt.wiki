@@ -246,6 +246,24 @@ Content-Type: application/json
 <pre>
 user对象
 </pre>
+===[PATCH]/users/password 设置用户密码===
+*请求类型 PATCH
+*接口描述 设置用户密码
+*请求内容
+<pre>
+{
+"telephone":"15980082804", --手机号码
+"mobileCode":"", --客户端收到的手机验证码
+"password":"", --新密码
+"appName": ""  --租户名（多租户隔离）
+}
+</pre>
+*响应代码
+**200 操作成功
+*响应示例
+<pre>
+user对象
+</pre>
 ===[GET]/users/{userId} 获取用户信息===
 *请求类型 GET
 *接口描述 获取用户信息

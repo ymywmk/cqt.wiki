@@ -235,9 +235,9 @@ Content-Type: application/json
 *请求内容
 <pre>
 {
-"15060178537":"15980082804", --手机号码
+"telephone":"15980082804", --手机号码
 "mobileCode":"", --客户端收到的手机验证码
-"telephone":"", --新密码
+"password":"", --新密码
 }
 </pre>
 *响应代码

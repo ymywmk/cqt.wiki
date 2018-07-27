@@ -229,6 +229,21 @@ Content-Type: application/json
 </pre>
 *响应代码
 **201 操作成功
+
+===[POST]/codes/actions/check 验证验证码===
+*请求类型 POST
+*接口描述 验证验证码
+*请求内容
+<pre>
+{
+"mobile":"15980082804", --手机号码
+"opType":"", --业务操作类型，0:用户注册，1：修改密码，2：验证码登陆 
+"code":"", --验证码
+"appName": ""  --租户名（多租户隔离）
+}
+</pre>
+*响应代码
+**200 操作成功
 ===[PUT]/users/password 设置用户密码===
 *请求类型 PATCH
 *接口描述 设置用户密码

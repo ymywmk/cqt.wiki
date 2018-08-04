@@ -215,6 +215,29 @@ Content-Type: application/json
   "meetPwd":""  --爱奇艺server token
 }
 </pre>
+===[POST]/users/actions/code_login 验证码登录===
+*请求类型 post
+*接口描述 验证码登录
+*请求内容
+<pre>
+{
+"mobile": "", 
+"mobileCode": "", --验证码
+"appName": ""  --租户名（多租户隔离）
+}
+</pre>
+*响应代码
+**201 操作成功
+*响应示例
+<pre>
+{
+  "accessToken": "8b463a3a1f874645ae309b69b03cdf65", //sission id
+  "userId": "ff8080815f7598b4015f7598b40e0000",
+  "serverTime": "2018-06-29T10:48:21.121+0800",
+  "clientMeetPwd": "",  --爱奇艺client token
+  "meetPwd":""  --爱奇艺server token
+}
+</pre>
 ===[POST]/codes/actions/send 发送验证码===
 *请求类型 POST
 *接口描述 发送验证码

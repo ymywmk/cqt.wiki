@@ -245,7 +245,7 @@ Content-Type: application/json
 *响应代码
 **200 操作成功
 ===[PUT]/users/password 设置用户密码===
-*请求类型 PATCH
+*请求类型 PUT
 *接口描述 设置用户密码
 *请求内容
 <pre>
@@ -254,6 +254,23 @@ Content-Type: application/json
 "mobileCode":"", --客户端收到的手机验证码
 "password":"", --新密码
 "appName": ""  --租户名（多租户隔离）
+}
+</pre>
+*响应代码
+**200 操作成功
+*响应示例
+<pre>
+user对象
+</pre>
+
+===[PUT]/users/{user_id}/password/actions/modify 密码修改===
+*请求类型 PUT
+*接口描述 根据用户名、原密码，修改新密码
+*请求内容
+<pre>
+{
+"oldPassword":"", --密码
+"newPassword":"", --新密码
 }
 </pre>
 *响应代码

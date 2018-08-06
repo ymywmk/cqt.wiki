@@ -57,6 +57,9 @@ MOBILE_USED_BY_TEACHER 手机号已被老师使用
 MOBILE_UNREGISTER  手机号未注册
 CODE_INVALID_OVER_5 操作过于频繁，请明天再试
 CODE_INVALID_OVER_3 该验证码错误输入yan次数过多，可重新获取
+--20180806
+APP_NOT_EXIST 租户不存在
+ACCOUNT_REGISTER_BY_OTHERS 账号已被注册
 }
 </pre>
 ==数据结构==

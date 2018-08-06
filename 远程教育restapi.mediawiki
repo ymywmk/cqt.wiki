@@ -288,7 +288,7 @@ user对象
 
 ===[PUT]/users/{user_id}/password/actions/modify 密码修改===
 *请求类型 PUT
-*接口描述 根据用户名、原密码，修改新密码
+*接口描述 根据用户id、原密码，修改新密码
 *请求内容
 <pre>
 {

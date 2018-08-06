@@ -418,7 +418,7 @@ lessonDetail对象,...
 *请求类型 POST
 *接口描述 请假
 *请求内容
-===[GET]/course_files?classroomId={classroomId}&fileFlag={fileFlag}&limit=10&offset=0&count=true  获取课程文件对象列表列表===
+===[GET]/course_files?classroomId={classroomId}&fileFlag={fileFlag}&del_flag={delFlag}&limit=10&offset=0&count=true  获取课程文件对象列表列表===
 *请求类型 GET
 *接口描述 获取课程文件对象列表列表
 *请求内容

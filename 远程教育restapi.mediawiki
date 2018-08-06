@@ -22,6 +22,43 @@ Content-Type: application/json
 "server_time":"2015-06-30T14:17:21.275+0800"
 }
 </pre>
+==错误code信息==
+<pre>
+{
+CEDU/
+INVALID_ARGUMENT 参数不正确
+ACCOUNT_IS_NULL 账号不能为空
+ACCOUNT_USED_BY_TEACHER 账号已被老师使用
+ACCOUNT_UNREGISTER 账号未注册
+PASSWORD_INVALID 密码不正确
+LOGIN_EXPIRED  登入过期
+RECORD_NOT_FOUND 记录不存在
+VALIDATECODE_INVALID 验证码不正确
+TELEPHONE_IS_NULL 手机号不为空
+APPNAME_NOT_FOUND 租户名不存在
+CODE_OVER_SUM  您发送验证码已达到今日最大次数，请明天再试
+DIAL_FAIL 拨号失败
+MOBILE_PHONE_INVALID 手机号不正确
+CODE_INVALID 验证码不正确
+SMS_SEND_FAIL 短信发送失败
+FILENAME_INVALID 文件名不正确
+DENTRY_ID_NOT_FOUND 图片不存在
+READ_FILE_FAILURE 文件读取失败
+FILE_NAME_ERROR 文件名错误
+
+CODE_SENDING 短信验证码发送中，请稍后再发
+FILE_MUST_LESS_EQUAL_2M 请上传小于2MB的文件
+
+NEWPASSWORD_INVALID 密码格式错误
+APPNAME_IS_NULL 租户不能为空
+ENGLISH_NAME_INVALID 英文昵称不能为空
+MOBILE_IS_NULL 手机号不能为空
+MOBILE_USED_BY_TEACHER 手机号已被老师使用
+MOBILE_UNREGISTER  手机号未注册
+CODE_INVALID_OVER_5 操作过于频繁，请明天再试
+CODE_INVALID_OVER_3 该验证码错误输入yan次数过多，可重新获取
+}
+</pre>
 ==数据结构==
 
 ===USER 用户信息===

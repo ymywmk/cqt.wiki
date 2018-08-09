@@ -278,6 +278,17 @@ ACCOUNT_REGISTER_BY_OTHERS 账号已被注册
   "meetPwd":""  --爱奇艺server token
 }
 </pre>
+===[GET]/session/actions/keep 用户登录session心跳保持===
+*请求类型 GET
+*接口描述 用户登录session心跳保持
+*请求内容
+*响应代码
+**200 操作成功
+*响应示例
+<pre>
+{
+}
+</pre>
 ===[POST]/codes/actions/send 发送验证码===
 *请求类型 POST
 *接口描述 发送验证码

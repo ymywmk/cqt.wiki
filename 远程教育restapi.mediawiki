@@ -5,9 +5,9 @@
 ====测试环境：http://58.220.51.56/CEdu_new/v0.1====
 ====本地环境环境：http://localhost:xx/v0.1====
 ===web页面===
-*学生端登陆地址:http://58.220.51.56/CEdu_new/f/cust/login?sign=1&appName=cqt
-*教师端登陆地址:http://58.220.51.56/CEdu_new/f/cust/login?sign=0&appName=cqt
-
+*学生端登陆地址:http://58.220.51.56/CEdu_new/f/{appName} 如：http://58.220.51.56/CEdu_new/f/cqt
+*教师端登陆地址:http://58.220.51.56/CEdu_new/f/master/{appName}  如：http://58.220.51.56/CEdu_new/f/master/cqt
+*管理端登陆地址：http://58.220.51.56/CEdu_new/a
 ===异常处理===
 *接口调失败统一返回格式
 <pre>

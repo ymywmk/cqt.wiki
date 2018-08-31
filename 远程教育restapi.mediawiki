@@ -1,9 +1,9 @@
 =远程教育restapi=
 ==用户指引==
 ===请求地址===
-====本地环境环境：http://localhost:xx/v0.1====
+====本地环境：http://localhost:xx/v0.1====
 ====测试环境：http://58.220.51.56/CEdu_new/v0.1====
-====线上环境环境：http://edu.linkcircle.net/CEdu/v0.1====
+====线上环境：http://edu.linkcircle.net/CEdu/v0.1====
 ===web页面===
 *学生端登陆地址:http://58.220.51.56/CEdu_new/f/{appName} 如：http://58.220.51.56/CEdu_new/f/cqt
 *教师端登陆地址:http://58.220.51.56/CEdu_new/f/master/{appName}  如：http://58.220.51.56/CEdu_new/f/master/cqt

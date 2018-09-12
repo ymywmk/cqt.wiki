@@ -437,6 +437,7 @@ lessonDetail对象,...
 {
 "items":[
 {
+"sameRoom":"",--同一课堂
 "orderId":"",
 "teacherId":"",
 "beginTime":"",--开课时间

@@ -429,16 +429,18 @@ lessonDetail对象,...
   order对象
 </pre>
 
-===[POST]/orders/actions/assign 订单指派给老师===
+===[POST]/orders/actions/assign 订单老师指派===
 *请求类型 POST
 *接口描述 订单指派给老师
 *请求内容
 <pre>
 {
+"items":[
+{
 "orderId":"",
-"sameRoom":"",
 "teacherId":"",
 "beginTime":"",--开课时间
+}]
 }
 </pre>
 *响应示例

@@ -533,11 +533,11 @@ msg对象
 *请求内容
 <pre>
 {
-"meetId": "",--iqiyi roomId
-"meetName": "",--iqiyi roomName
+"meetId": "",--iqiyi roomId 字符串 1到32字符
+"meetName": "",--iqiyi roomName  字符串 1到64字符
 "start": 1234444555,--视频开始时间戳 整型
 "end": 1244444555,--视频结束的时间戳 整型
-"url": "" --公网下载地址
+"url": "" --公网下载地址  字符串 1到200字符
 }
 </pre>
 *响应代码

@@ -527,6 +527,29 @@ msg对象
 <pre>
 msg对象
 </pre>
+===[POST]/video_record 提交录制视频信息===
+*请求类型 POST
+*接口描述 提交录制视频信息
+*请求内容
+<pre>
+{
+"meetId": "",--iqiyi roomId
+"meetName": "",--iqiyi roomName
+"start": 1234444555,--视频开始时间戳 整型
+"end": 1244444555,--视频结束的时间戳 整型
+"url": "" --公网下载地址
+}
+</pre>
+*响应示例
+<pre>
+{
+"meetId": "",--iqiyi roomId
+"meetName": "",--iqiyi roomName
+"start": 1234444555,--视频开始时间戳 整型
+"end": 1244444555,--视频结束的时间戳 整型
+"url": "" --公网下载地址
+}
+</pre>
 === [POST]/files 文件上传===
 *请求类型 POST
 *接口描述 文件上传

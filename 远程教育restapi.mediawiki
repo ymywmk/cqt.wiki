@@ -15,7 +15,7 @@ HTTP/1.1 400 BadRequest
 Content-Type: application/json
  
 {
-"code":"WO/REQUIRE_ARGUMENT",
+"code":"EDU/REQUIRE_ARGUMENT",
 "message":"{error message}",
 "request_id":"1234567",
 "host_id":"{server identity}",

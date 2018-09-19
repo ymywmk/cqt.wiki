@@ -231,7 +231,7 @@ ACCOUNT_REGISTER_BY_OTHERS 账号已被注册
             "delFlag": "1"--状态（0启动，1停用，-1销毁）
         }
 </pre>
-===LEAVE_FORM 请假单对象===
+===LEAVE 请假单对象===
 <pre>
  {
   "leave_id" :"请假单ID",
@@ -468,10 +468,6 @@ lessonDetail对象,...
 </pre>
 *响应示例
 
-===<s>[POST]/leaves 请假</s>===
-*请求类型 POST
-*接口描述 请假
-*请求内容
 ===[GET]/course_files?classroomId={classroomId}&fileFlag={fileFlag}&del_flag={delFlag}&limit=10&offset=0&count=true  获取课程文件对象列表列表===
 *请求类型 GET
 *接口描述 获取课程文件对象列表列表
@@ -630,7 +626,7 @@ img.src = 'http://localhost:8090/v0.1/images/{dentryId}';
 <span style="white-space:pre;"> </span>$('#npcImg').attr('src','http://localhost:8090/v0.1/images/{dentryId}');  
 </pre>
 
-===[POST]/leave_forms 请假===
+===[POST]/leaves 请假===
 *请求类型 POST
 *接口描述 请假
 *请求内容
@@ -643,23 +639,23 @@ img.src = 'http://localhost:8090/v0.1/images/{dentryId}';
 **201 操作成功
 *响应示例
 <pre>
-LEAVE_FORM对象
+LEAVE对象
 </pre>
-===[GET]/leave_forms 获取请假列表===
+===[GET]/leaves 获取请假列表===
 *请求类型 GET
 *接口描述 获取请假列表
 *请求内容
 *响应示例
 <pre>
-LEAVE_FORM对象
+LEAVE对象
 </pre>
-===[GET]/leave_form/{leaveId} 获取请假列表详情===
+===[GET]/leaves/{leaveId} 获取请假列表详情===
 *请求类型 GET
 *接口描述 获取请假列表详情
 *请求内容
 *响应示例
 <pre>
-LEAVE_FORM对象
+LEAVE对象
 </pre>
 == IM消息结构体 ==
 ===Protocal对象===

@@ -608,6 +608,37 @@ img.src = 'http://localhost:8090/v0.1/images/{dentryId}';
 <span style="white-space:pre;"> </span>$('#npcImg').attr('src','http://localhost:8090/v0.1/images/{dentryId}');  
 </pre>
 
+===[POST]/leave_forms 请假===
+*请求类型 POST
+*接口描述 请假
+*请求内容
+<pre>
+{
+"classroom_student_id": ""--课堂同学表id
+"customer_id":""--请假用户id
+</pre>
+*响应代码
+**201 操作成功
+*响应示例
+<pre>
+LEAVE_FORM对象
+</pre>
+===[GET]/leave_forms 获取请假列表===
+*请求类型 GET
+*接口描述 获取请假列表
+*请求内容
+*响应示例
+<pre>
+LEAVE_FORM对象
+</pre>
+===[GET]/leave_form/{leaveId} 获取请假列表详情===
+*请求类型 GET
+*接口描述 获取请假列表详情
+*请求内容
+*响应示例
+<pre>
+LEAVE_FORM对象
+</pre>
 == IM消息结构体 ==
 ===Protocal对象===
 <pre>

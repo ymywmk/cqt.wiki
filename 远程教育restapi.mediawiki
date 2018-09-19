@@ -645,7 +645,7 @@ img.src = 'http://localhost:8090/v0.1/images/{dentryId}';
 <pre>
 LEAVE对象
 </pre>
-===[GET]/leaves 获取请假列表===
+===[GET]/leaves?offset={offset}&limit={limit}&count=true&courseName={courseName}&createTimeStart={createTimeStart}&createTimeEnd={createTimeEnd} 获取请假列表===
 *请求类型 GET
 *接口描述 获取请假列表
 *请求内容

@@ -647,7 +647,9 @@ LEAVE对象
 *请求内容
 *响应示例
 <pre>
-LEAVE对象
+{
+"items":[LEAVE对象,...]
+}
 </pre>
 ===[GET]/leaves/{leaveId} 获取请假列表详情===
 *请求类型 GET

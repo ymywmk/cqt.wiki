@@ -637,7 +637,7 @@ img.src = 'http://localhost:8090/v0.1/images/{dentryId}';
 <pre>
 {
 "classroom_student_id": ""--课堂同学表id
-"customer_id":""--请假用户id
+}
 </pre>
 *响应代码
 **201 操作成功

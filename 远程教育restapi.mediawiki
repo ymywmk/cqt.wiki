@@ -238,8 +238,8 @@ ACCOUNT_REGISTER_BY_OTHERS 账号已被注册
 *请求内容
 <pre>
 {
-"loginName": "", 
-"password": "", --用户密码或者验证码登录
+"loginName": "", --支持手机或者邮箱
+"password": "", --用户密码
 "appName": ""  --租户名（多租户隔离）
 }
 </pre>

@@ -231,6 +231,28 @@ ACCOUNT_REGISTER_BY_OTHERS 账号已被注册
             "delFlag": "1"--状态（0启动，1停用，-1销毁）
         }
 </pre>
+===LEAVE_FORM 请假单对象===
+<pre>
+ {
+  "leave_id" :"请假单ID",
+  "classroom_student_id":"edu_classroom_student.flow_id 流水号",
+  "classroom_id":"课堂id",
+  "course_id":"课程id",
+  "customer_id":"客户id",
+  "customer_name":"客户名称",
+  "company_id":"归属公司",
+  "course_name":"课程名称",
+  "course_type":"课程类型(1对1，1对4)",
+  "course_times":"总课时",
+  "leave_times":"请假课时",
+  "belong_type":"所属类别",
+  "study_bg_time":"正常上课时间",
+  "study_ed_time":"正常下课时间",
+  "study_time_long":"考勤正常时长(分钟)",
+  "create_by":"创建人",
+  "create_time":"请假时间"
+}
+</pre>
 ==/api 接口==
 ===[POST]/users/actions/login 用户登录===
 *请求类型 post

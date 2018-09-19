@@ -117,6 +117,10 @@ ACCOUNT_REGISTER_BY_OTHERS 账号已被注册
             "coursePhoto": "asdqqwq1112",--课程图片
             "overCourseTimes": 6,--已完结课时
             "totalCourseTimes": 12- -总课时
+            "study_bg_time":"正常上课时间",
+            "study_ed_time":"正常下课时间",
+            "course_type":"课程类型(1对1，1对4)",
+            "belong_type":"所属类别"
         }
 </pre>
 

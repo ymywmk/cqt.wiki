@@ -636,7 +636,7 @@ img.src = 'http://localhost:8090/v0.1/images/{dentryId}';
 *请求内容
 <pre>
 {
-"classroom_student_id": ""--课堂同学表id
+"classroomStudentId": ""--课堂同学表id
 }
 </pre>
 *响应代码

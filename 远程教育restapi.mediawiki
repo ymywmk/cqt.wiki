@@ -61,6 +61,8 @@ CODE_INVALID_OVER_3 该验证码错误输入yan次数过多，可重新获取
 APP_NOT_EXIST 租户不存在
 ACCOUNT_REGISTER_BY_OTHERS 账号已被注册
 RECORD_EXISTED 记录已存在
+TEACHER_TIME_CONFLICT 老师时间冲突
+BEGIN_TIME_ERROR 开始时间错误
 }
 </pre>
 ==数据结构==

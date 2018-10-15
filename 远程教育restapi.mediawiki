@@ -666,6 +666,18 @@ LEAVE对象
 <pre>
 LEAVE对象
 </pre>
+===[GET]/dicts/{type} 获取字典列表===
+*请求类型 GET
+*接口描述 获取字典列表
+*请求内容
+*响应示例
+<pre>
+{
+"value":"",  --数据值
+"label":"" ,  --标签名
+"type":""   --类型
+}
+</pre>
 == IM消息结构体 ==
 ===Protocal对象===
 <pre>

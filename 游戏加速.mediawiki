@@ -101,7 +101,7 @@ BEGIN_TIME_ERROR 开始时间错误
 **clientType:户端类型，0-PC，1-Android，2-IOS
 **version:版本号
 **language:语言 
-**md5
+**md5：  softwareId+clientType+version+language的md5值
 *响应代码
 **200 操作成功
 *响应示例

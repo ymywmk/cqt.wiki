@@ -112,7 +112,6 @@ BEGIN_TIME_ERROR 开始时间错误
 "md5":"fdce075d3a6c7aaa2f98c0d8f9f56848",
 "updateTime":"fdce075d3a6c7aaa2f98c0d8f9f56848":"",
 "fileList":["http://download.moboplay.com/packages/MobileAssistant/moboplay/pcexe/channel/setup3.0.6.339.zip",""],
-"remark":"",
-"downloadCount":""
+"remark":""
 }
 </pre>

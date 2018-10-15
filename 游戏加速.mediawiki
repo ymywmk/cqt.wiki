@@ -93,14 +93,26 @@ BEGIN_TIME_ERROR 开始时间错误
 }
 </pre>
 ==/api 接口==
-===[GET]/session/actions/keep 用户登录session心跳保持===
+===[GET]/softwareInfo?softwareId={softwareId}&clientType=1&version=1.0.0.1&language=1&md5=42498f3708f6ace94ef739bf4aff97ae 获取软件更新信息===
 *请求类型 GET
-*接口描述 用户登录session心跳保持
+*接口描述 获取软件更新信息
 *请求内容
+**softwareId
+**clientType
+**version
+**language
+**md5
 *响应代码
 **200 操作成功
 *响应示例
 <pre>
 {
+"version":"",
+"updateTime":"",
+"md5":"fdce075d3a6c7aaa2f98c0d8f9f56848",
+"updateTime":"fdce075d3a6c7aaa2f98c0d8f9f56848":"",
+"filelist":["http://download.moboplay.com/packages/MobileAssistant/moboplay/pcexe/channel/setup3.0.6.339.zip",""],
+"remark":"",
+"downloadCount":""
 }
 </pre>

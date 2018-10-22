@@ -104,8 +104,8 @@ BEGIN_TIME_ERROR 开始时间错误
                 "owner": "admin", 								
                 "creator": "admin", --创建者
                 "creatortime": "2018-10-19 15:30:14", 	--创建时间
-                "lastmodifyer": null, 								
-                "modifytime": null, 								
+                "lastmodifyer": "", 								
+                "modifytime": "", 								
                 "memo": "", 	--备忘录
                 "iflock": "0", 								
                 "company_code": "100088", --所属企业,如果这里为system，表示为系统级的

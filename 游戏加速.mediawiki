@@ -100,6 +100,7 @@ BEGIN_TIME_ERROR 开始时间错误
 **softwareId:软件ID
 **clientType:户端类型，0-PC，1-Android，2-IOS
 **version:版本号
+**upgradableVersion:可升级版本号
 **language:语言 
 **md5：  softwareId+clientType+version+language的md5值
 *响应代码

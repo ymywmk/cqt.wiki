@@ -289,7 +289,7 @@ ACCOUNT_USED_BY_STUDENT 账号已被学生注册
   "meetPwd":""  --爱奇艺server token
 }
 </pre>
-===[POST]/users/actions/regist用户登录===
+===[POST]/users/actions/regist用户注册===
 *请求类型 post
 *接口描述 用户注册*请求内容
 <pre>

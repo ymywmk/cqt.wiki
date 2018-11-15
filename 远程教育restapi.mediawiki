@@ -63,6 +63,11 @@ ACCOUNT_REGISTER_BY_OTHERS 账号已被注册
 RECORD_EXISTED 记录已存在
 TEACHER_TIME_CONFLICT 老师时间冲突
 BEGIN_TIME_ERROR 开始时间错误
+--20181115
+EMAIL_IS_EXIST 邮箱已存在
+PASSWORD_NOT_MATCH 密码不一致
+ICODE_NOT_EXIST 注册码不存在
+ACCOUNT_USED_BY_STUDENT 账号已被学生注册
 }
 </pre>
 ==数据结构==
@@ -284,6 +289,33 @@ BEGIN_TIME_ERROR 开始时间错误
   "meetPwd":""  --爱奇艺server token
 }
 </pre>
+===[POST]/users/actions/regist用户登录===
+*请求类型 post
+*接口描述 用户注册*请求内容
+<pre>
+{
+"telephone": "", --支持手机
+"password": "", --用户密码
+"confirmpwd": "", --确认密码
+"email": "", --邮箱
+"englishName": "", --英语昵称
+"icode": "", --注册码
+"appName": ""  --租户名（多租户隔离）
+}
+</pre>
+*响应代码
+**201 操作成功
+*响应示例
+<pre>
+{
+  "accessToken": "8b463a3a1f874645ae309b69b03cdf65", //sission id
+  "userId": "ff8080815f7598b4015f7598b40e0000",
+  "serverTime": "2018-06-29T10:48:21.121+0800",
+  "clientMeetPwd": "",  --爱奇艺client token
+  "meetPwd":""  --爱奇艺server token
+}
+</pre>
+
 ===[POST]/users/actions/code_login 验证码登录===
 *请求类型 post
 *接口描述 验证码登录

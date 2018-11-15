@@ -93,7 +93,7 @@ BEGIN_TIME_ERROR 开始时间错误
 }
 </pre>
 ==/api 接口==
-===[GET]/software?softwareId={softwareId}&clientType=1&version=1.0.0.1&upgradableVersion=1.0.0.2&language=1&md5=42498f3708f6ace94ef739bf4aff97ae 获取软件更新信息===
+===[GET]/software?softwareId={softwareId}&clientType=1&version=1.0.0.1&language=1&md5=42498f3708f6ace94ef739bf4aff97ae 获取软件更新信息===
 *请求类型 GET
 *接口描述 获取软件更新信息
 *请求内容

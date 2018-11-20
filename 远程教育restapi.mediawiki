@@ -543,7 +543,7 @@ COURSE_FILE 课程文件对象
 <pre>
 question对象
 </pre>
-===[GET]/questions?createBy={userId}&questionType={questionType}&questionState={questionState}&limit=10&offset=0&count=true  获取提问列表===
+===[GET]/questions?createBy={userId}&questionType={questionType}&questionState={questionState}&limit=10&offset=0&count=true&classroomId={classroomId}获取提问列表===
 *请求类型 GET
 *接口描述 获取提问列表
 *请求内容

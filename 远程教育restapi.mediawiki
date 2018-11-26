@@ -68,6 +68,7 @@ EMAIL_IS_EXIST 邮箱已存在
 PASSWORD_NOT_MATCH 密码不一致
 ICODE_NOT_EXIST 注册码不存在
 ACCOUNT_USED_BY_STUDENT 账号已被学生注册
+NO_LEAVE_TIME 无请假次数
 }
 </pre>
 ==数据结构==

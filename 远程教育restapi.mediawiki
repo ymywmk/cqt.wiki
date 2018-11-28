@@ -462,7 +462,7 @@ user对象
 <pre>
 {
 "items":[
-lessonDetail对象,...
+LESSON_DETAIL对象,...
 ]
 }
 </pre>

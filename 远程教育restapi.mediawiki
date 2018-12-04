@@ -720,8 +720,9 @@ LEAVE对象
 {
 "userId": "",--用户ID 必填
 "expected_time": "2018-03-26 14:49:24",--期望上课时间 必填
-"expected_study": "PC",--期望提升重点 必填
-"equipment": 1244444555--选择可用的上课设备 PC:电脑  IPAD：IPAD OTHERS：其他 必填
+"expected_study": "",--期望提升重点 必填
+"equipment":"PC",--选择可用的上课设备 PC:电脑  IPAD：IPAD OTHERS：其他 必填
+
 }
 </pre>
 *响应代码
@@ -731,8 +732,9 @@ LEAVE对象
 {
 "userId": "",--用户ID 必填
 "expectedTime": "2018-03-26 14:49:24",--期望上课时间 必填
-"expectedStudy": "PC",--期望提升重点 必填
-"equipment": "电脑"--选择可用的上课设备 PC:电脑  IPAD：IPAD OTHERS：其他 必填
+"expectedStudy": "",--期望提升重点 必填
+"equipment": "电脑",--选择可用的上课设备 PC:电脑  IPAD：IPAD OTHERS：其他 必填
+"orderId":""
 }
 </pre>
 
@@ -764,7 +766,7 @@ LEAVE对象
 "planStudyTime":""--上课时间
 }
 </pre>
-====[POST]/special_courses/actions/assian 特殊课程分配====
+====[POST]/special_classroom_students/actions/assian 特殊课程分配====
 *请求类型 POST
 *接口描述 特殊课程分配
 *url参数
@@ -788,9 +790,9 @@ LEAVE对象
 }
 </pre>
 
-====[GET]/special_courses/infos?type={type}&courseName={courseName} 特殊课程老师分配信息====
+====[GET]/special_classroom_students/teachers?type={type}&courseName={courseName} 特殊课程老师分配信息====
 *请求类型 GET
-*接口描述 特殊课程分配详情
+*接口描述 特殊课程老师分配信息
 *url参数
 **type：课程类别
 **courseName:课程名称
@@ -832,7 +834,7 @@ LEAVE对象
 }
 </pre>
 
-====[GET]/special_courses/{classroom_id}/students 获取特殊课程课堂的学生分配信息====
+====[GET]/special_classroom_students/{classroom_id}/students 获取特殊课程课堂的学生分配信息====
 *请求类型 GET
 *接口描述 获取特殊课程课堂的学生分配信息
 *url参数
@@ -865,6 +867,23 @@ LEAVE对象
   "teacherName":"老师名称"--新字段
   },...
   ]
+}
+</pre>
+====[DELETE]/special_classroom_students/{flowId}/actions/assian 取消特殊课程分配====
+*请求类型 DELETE
+*接口描述 取消特殊课程分配
+*url参数
+*flowId：flowId
+*请求内容
+
+*响应代码
+**200 操作成功
+*响应示例
+<pre>
+{
+"userId": "",--用户ID 必填
+"studyTime": "2018-03-26 14:49:24",--上课时间 必填
+"teacherId": "PC"--老师 必填
 }
 </pre>
 == IM消息结构体 ==

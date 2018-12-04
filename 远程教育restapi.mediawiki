@@ -712,7 +712,7 @@ LEAVE对象
 }
 </pre>
 ===试听模块===
-====[POST]/try_course/actions/order 领取试听课====
+====[POST]/try_courses/actions/order 领取试听课====
 *请求类型 POST
 *接口描述 领取试听课
 *请求内容
@@ -735,7 +735,9 @@ LEAVE对象
 "equipment": "电脑"--选择可用的上课设备 PC:电脑  IPAD：IPAD OTHERS：其他 必填
 }
 </pre>
-====[GET]/try_course/users?assignStatus={assignStatus}&status={status}&englishName={englishName}&createTime={createTime}&expectedTime={expectedTime}&expectedStudy={expectedStudy} 获取试听课的用户列表====
+
+
+====[GET]/try_courses/users?assignStatus={assignStatus}&status={status}&englishName={englishName}&createTime={createTime}&expectedTime={expectedTime}&expectedStudy={expectedStudy} 获取试听课的用户列表====
 *请求类型 GET
 *接口描述 获取试听课的用户列表
 *请求内容
@@ -759,6 +761,70 @@ LEAVE对象
 "teacherId":"", --老师ID
 "teacherName":"",--老师名称
 "planStudyTime":""--上课时间
+}
+</pre>
+====[POST]/special_courses/actions/assian 特殊课程分配====
+*请求类型 POST
+*接口描述 特殊课程分配
+*url参数
+*type：课程类别
+*请求内容
+<pre>
+{
+"userId": "",--用户ID 必填
+"studyTime": "2018-03-26 14:49:24",--上课时间 必填
+"teacherId": "PC"--老师 必填
+}
+</pre>
+*响应代码
+**201 操作成功
+*响应示例
+<pre>
+{
+"userId": "",--用户ID 必填
+"studyTime": "2018-03-26 14:49:24",--上课时间 必填
+"teacherId": "PC"--老师 必填
+}
+</pre>
+
+====[GET]/special_courses/infos?type={type}&courseName={courseName} 特殊课程老师分配信息====
+*请求类型 GET
+*接口描述 特殊课程分配详情
+*url参数
+**type：课程类别
+**courseName:课程名称
+*请求内容
+*响应代码
+**200 操作成功
+*响应示例
+<pre>
+{
+  "type":"课堂id",
+  "classroomId":"课堂id",
+  "companyId":"归属公司",
+  "classId":"课堂系列id",
+  "teacherId":"教师id",
+  "teacherName":"教师名称",
+  "courseId":"科目id",
+  "courseName":"课程名称",
+  "sortNum":"课程序号",
+  "studyTime":"上课时间",
+  "studyBgTime":"正常上课时间",
+  "studyEdTime":"正常下课时间",
+  "studyTimeLong":"考勤正常时长(分钟)",
+  "realTimeLong":"考勤实践时长(分钟)",
+  "belongSchedule":"所属周期",
+  "studentsNum":"上课人数",
+  "assignStudentsNum":"新增指派人数",
+  "realBgTime":"实际上课时间",
+  "realEdTime":"实际下课时间",
+  "attendanceState":"考勤状态（0未开课，1正常，10迟到，20早退，30矿工）",
+  "createTime":"开课时间",
+  "createBy":"创建人",
+  "updateTime":"更新时间",
+  "updateBy":"更新人",
+  "inClassroomTime":"教师进入课堂时间",
+  "outClassroomTime":"教师退出课堂时间"
 }
 </pre>
 == IM消息结构体 ==

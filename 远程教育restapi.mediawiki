@@ -712,7 +712,7 @@ LEAVE对象
 }
 </pre>
 ===试听模块===
-====[POST]/try_courses/actions/order 领取试听课====
+====[POST]/experience_courses/actions/order 领取试听课====
 *请求类型 POST
 *接口描述 领取试听课
 *请求内容
@@ -739,7 +739,7 @@ LEAVE对象
 </pre>
 
 
-====[GET]/try_courses/users?assignStatus={assignStatus}&status={status}&englishName={englishName}&createTime={createTime}&expectedTime={expectedTime}&expectedStudy={expectedStudy}&userIdIn={userIdIn} 获取试听课的用户列表====
+====[GET]/experience_courses/users?assignStatus={assignStatus}&status={status}&englishName={englishName}&createTime={createTime}&expectedTime={expectedTime}&expectedStudy={expectedStudy}&userIdIn={userIdIn} 获取试听课的用户列表====
 *请求类型 GET
 *接口描述 获取试听课的用户列表
 *请求内容

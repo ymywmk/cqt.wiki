@@ -737,10 +737,11 @@ LEAVE对象
 </pre>
 
 
-====[GET]/try_courses/users?assignStatus={assignStatus}&status={status}&englishName={englishName}&createTime={createTime}&expectedTime={expectedTime}&expectedStudy={expectedStudy} 获取试听课的用户列表====
+====[GET]/try_courses/users?assignStatus={assignStatus}&status={status}&englishName={englishName}&createTime={createTime}&expectedTime={expectedTime}&expectedStudy={expectedStudy}&userIdIn={userIdIn} 获取试听课的用户列表====
 *请求类型 GET
 *接口描述 获取试听课的用户列表
 *请求内容
+**userIdIn:用户ID列表 格式如 123,1234，...
 *响应代码
 **200 操作成功
 *响应示例
@@ -826,6 +827,42 @@ LEAVE对象
   "updateBy":"更新人",
   "inClassroomTime":"教师进入课堂时间",
   "outClassroomTime":"教师退出课堂时间"
+  },...
+  ]
+}
+</pre>
+
+====[GET]/special_courses/{classroom_id}/students 获取特殊课程课堂的学生分配信息====
+*请求类型 GET
+*接口描述 获取特殊课程课堂的学生分配信息
+*url参数
+**classroom_id：classroom_id
+
+*请求内容
+*响应代码
+**200 操作成功
+*响应示例
+<pre>
+{"count":10,
+"items":[{
+  "flowId":"流水号",
+  "classroomId":"课堂id",
+  "customerId":"客户id",
+  "customerName":"客户名称",
+  "planStudyTime":"计划上课时间",
+  "realStudyTime":"实际上课时间",
+  "studyTimeLong":"上课时长",
+  "belongSchedule":"所属周期",
+  "attendanceState":"考勤状态（0未开课，1正常，10迟到，20早退，30矿工，40请假））",
+  "createBy":"分配人",
+  "createTime":"分配时间",
+  "companyId":"归属公司",
+  "studyBgTime":"正常上课时间",
+  "studyEdTime":"正常下课时间",
+  "courseType":"课程类型(1对1，1对4)",
+  "belongType":"所属类别",
+  "teacherId":"老师ID",--新字段
+  "teacherName":"老师名称"--新字段
   },...
   ]
 }

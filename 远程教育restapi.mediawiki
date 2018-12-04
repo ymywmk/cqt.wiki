@@ -565,7 +565,7 @@ question对象,...
 <pre>
 question对象
 </pre>
-===[GET]/msgs?msgType={msgType}&sendToGroup={sendToGroup}&limit=10&offset=0&count=true  获取消息（公告）列表===
+===[GET]/msgs?msgType={msgType}&sendToGroup={sendToGroup}&sendToUser={sendToUser}&limit=10&offset=0&count=true  获取消息（公告）列表===
 *请求类型 GET
 *接口描述 获取消息（公告）列表
 *请求内容

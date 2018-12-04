@@ -798,7 +798,8 @@ LEAVE对象
 **200 操作成功
 *响应示例
 <pre>
-{
+{"count":10,
+"items":[{
   "type":"课堂id",
   "classroomId":"课堂id",
   "companyId":"归属公司",
@@ -825,6 +826,8 @@ LEAVE对象
   "updateBy":"更新人",
   "inClassroomTime":"教师进入课堂时间",
   "outClassroomTime":"教师退出课堂时间"
+  },...
+  ]
 }
 </pre>
 == IM消息结构体 ==

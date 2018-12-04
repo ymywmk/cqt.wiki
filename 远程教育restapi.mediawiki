@@ -711,6 +711,30 @@ LEAVE对象
 ]
 }
 </pre>
+
+===[POST]/try_course/actions/order 领取试听课===
+*请求类型 POST
+*接口描述 领取试听课
+*请求内容
+<pre>
+{
+"userId": "",--用户ID 必填
+"expected_time": "2018-03-26 14:49:24",--期望上课时间 必填
+"expected_study": "PC",--期望提升重点 必填
+"equipment": 1244444555--选择可用的上课设备 PC:电脑  IPAD：IPAD OTHERS：其他 必填
+}
+</pre>
+*响应代码
+**201 操作成功
+*响应示例
+<pre>
+{
+"userId": "",--用户ID 必填
+"expected_time": "2018-03-26 14:49:24",--期望上课时间 必填
+"expected_study": "PC",--期望提升重点 必填
+"equipment": 1244444555--选择可用的上课设备 PC:电脑  IPAD：IPAD OTHERS：其他 必填
+}
+</pre>
 == IM消息结构体 ==
 ===Protocal对象===
 <pre>

@@ -719,10 +719,10 @@ LEAVE对象
 <pre>
 {
 "userId": "",--用户ID 必填
-"expected_time": "2018-03-26 14:49:24",--期望上课时间 必填
-"expected_study": "",--期望提升重点 必填
-"equipment":"PC",--选择可用的上课设备 PC:电脑  IPAD：IPAD OTHERS：其他 必填
-
+"expectedStartTime": "2018-03-26 14:00:00",--期望上课开始时间 必填
+"expectedEndTime": "2018-03-26 15:30:00",--期望上课结束时间 必填
+"expectedStudy": "",--期望提升重点 必填
+"equipment": "PC",--选择可用的上课设备 PC:电脑  IPAD：IPAD OTHERS：其他 必填
 }
 </pre>
 *响应代码
@@ -731,15 +731,16 @@ LEAVE对象
 <pre>
 {
 "userId": "",--用户ID 必填
-"expectedTime": "2018-03-26 14:49:24",--期望上课时间 必填
+"expectedStartTime": "2018-03-26 14:00:00",--期望上课开始时间 必填
+"expectedEndTime": "2018-03-26 15:30:00",--期望上课结束时间 必填
 "expectedStudy": "",--期望提升重点 必填
-"equipment": "电脑",--选择可用的上课设备 PC:电脑  IPAD：IPAD OTHERS：其他 必填
+"equipment": "PC",--选择可用的上课设备 PC:电脑  IPAD：IPAD OTHERS：其他 必填
 "orderId":""
 }
 </pre>
 
 
-====[GET]/experience_courses/users?assignStatus={assignStatus}&status={status}&englishName={englishName}&createTime={createTime}&expectedTime={expectedTime}&expectedStudy={expectedStudy}&userIdIn={userIdIn} 获取试听课的用户列表====
+====[GET]/experience_courses/users?assignStatus={assignStatus}&status={status}&englishName={englishName}&createTime={createTime}&expectedStartTime={expectedStartTime}&expectedStudy={expectedStudy}&userIdIn={userIdIn} 获取试听课的用户列表====
 *请求类型 GET
 *接口描述 获取试听课的用户列表
 *请求内容
@@ -750,7 +751,8 @@ LEAVE对象
 <pre>
 {
 "count":10,
-"items":[{
+"items":[
+{
 "orderId":"",--订单ID
 "userId": "",--用户ID 
 "companyId":"归属公司",
@@ -766,6 +768,9 @@ LEAVE对象
 "teacherId":"", --老师ID
 "teacherName":"",--老师名称
 "planStudyTime":""--上课时间
+"assignUserId":"",--分配人员用户id
+"assignTime":"", --分配时间
+"update_time":""--更新时间
 }，...]
 }
 </pre>

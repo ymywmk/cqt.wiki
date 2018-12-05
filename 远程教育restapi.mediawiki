@@ -811,7 +811,7 @@ LEAVE对象
 <pre>
 {"count":10,
 "items":[{
-  "type":"课堂id",
+  "type":"课程类别",  --试听课,补课
   "classroomId":"课堂id",
   "companyId":"归属公司",
   "classId":"课堂系列id",

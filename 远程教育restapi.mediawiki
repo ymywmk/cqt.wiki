@@ -752,8 +752,9 @@ LEAVE对象
 "count":10,
 "items":[{
 "orderId":"",--订单ID
-"userId": "",--用户ID 必填
-"expectedTime": "2018-03-26 14:49:24",--期望上课时间 必填
+"userId": "",--用户ID 
+"companyId":"归属公司",
+"expectedTime": "2018-03-26 14:49:24",--期望上课时间 
 "expectedStudy": "PC",--期望提升重点 必填
 "equipment": ""--选择可用的上课设备 PC:电脑  IPAD：IPAD OTHERS：其他 必填
 "englishName":"",--英文昵称

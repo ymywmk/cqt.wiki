@@ -719,8 +719,8 @@ LEAVE对象
 <pre>
 {
 "userId": "",--用户ID 必填
-"expectedStartTime": "2018-03-26 14:00:00",--期望上课开始时间 必填
-"expectedEndTime": "2018-03-26 15:30:00",--期望上课结束时间 必填
+"expectedStartTime": "2018-3-26T14:00:00.275+0800",--期望上课开始时间 必填
+"expectedEndTime": "2018-3-26T15:00:00.275+0800",--期望上课结束时间 必填
 "expectedStudy": "",--期望提升重点 必填
 "equipment": "PC",--选择可用的上课设备 PC:电脑  IPAD：IPAD OTHERS：其他 必填
 }
@@ -731,8 +731,8 @@ LEAVE对象
 <pre>
 {
 "userId": "",--用户ID 必填
-"expectedStartTime": "2018-03-26 14:00:00",--期望上课开始时间 必填
-"expectedEndTime": "2018-03-26 15:30:00",--期望上课结束时间 必填
+"expectedStartTime": "2018-3-26T14:00:00.275+0800",--期望上课开始时间 必填
+"expectedEndTime": "2018-3-26T15:00:00.275+0800",--期望上课结束时间 必填
 "expectedStudy": "",--期望提升重点 spoken:口语 pronunciation:发音 hearing:听力 reading:阅读 必填
 "equipment": "PC",--选择可用的上课设备 PC:电脑:  IPAD：IPAD OTHERS：其他 必填
 "orderId":"
@@ -756,8 +756,8 @@ LEAVE对象
 "orderId":"",--订单ID
 "userId": "",--用户ID 
 "companyId":"归属公司",
-"expectedStartTime": "2018-03-26 14:49:24",--期望上课开始时间 
-"expectedEndTime": "2018-03-26 14:49:24",--期望上课结束时间 
+"expectedStartTime": "2018-3-26T14:00:00.275+0800",--期望上课开始时间 必填
+"expectedEndTime": "2018-3-26T15:00:00.275+0800",--期望上课结束时间 必填
 "expectedStudy": "PC",--期望提升重点 必填
 "equipment": ""--选择可用的上课设备 PC:电脑  IPAD：IPAD OTHERS：其他 必填
 "englishName":"",--英文昵称
@@ -785,7 +785,7 @@ LEAVE对象
 <pre>
 {
 "studentId": "",--学生ID 必填
-"studyTime": "2018-03-26",--开课时间 必填
+"studyDay": "2018-03-26",--开课时间 必填
 "teacherId": "1221"--老师ID 必填
 }
 </pre>
@@ -795,7 +795,7 @@ LEAVE对象
 <pre>
 {
 "studentId": "",--用户ID 必填
-"studyTime": "2018-03-26",--开课时间 必填
+"studyDay": "2018-03-26",--开课时间 必填
 "teacherId": "1221"--老师ID 必填
 }
 </pre>
@@ -892,7 +892,7 @@ LEAVE对象
 <pre>
 {
 "userId": "",--用户ID 必填
-"studyTime": "2018-03-26 14:49:24",--上课时间 必填
+"studyTime": "2018-03-26",--上课时间 必填
 "teacherId": "PC"--老师 必填
 }
 </pre>

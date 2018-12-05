@@ -733,9 +733,9 @@ LEAVE对象
 "userId": "",--用户ID 必填
 "expectedStartTime": "2018-03-26 14:00:00",--期望上课开始时间 必填
 "expectedEndTime": "2018-03-26 15:30:00",--期望上课结束时间 必填
-"expectedStudy": "",--期望提升重点 必填
-"equipment": "PC",--选择可用的上课设备 PC:电脑  IPAD：IPAD OTHERS：其他 必填
-"orderId":""
+"expectedStudy": "",--期望提升重点 spoken:口语 pronunciation:发音 hearing:听力 reading:阅读 必填
+"equipment": "PC",--选择可用的上课设备 PC:电脑:  IPAD：IPAD OTHERS：其他 必填
+"orderId":"
 }
 </pre>
 
@@ -774,7 +774,7 @@ LEAVE对象
 }，...]
 }
 </pre>
-====[POST]/special_classroom_students/actions/assian 特殊课程分配====
+====[POST]/special_classroom_students/actions/assign 特殊课程分配====
 *请求类型 POST
 *接口描述 特殊课程分配
 *url参数

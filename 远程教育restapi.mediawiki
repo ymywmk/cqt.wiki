@@ -749,6 +749,8 @@ LEAVE对象
 *响应示例
 <pre>
 {
+"count":10,
+"items":[{
 "orderId":"",--订单ID
 "userId": "",--用户ID 必填
 "expectedTime": "2018-03-26 14:49:24",--期望上课时间 必填
@@ -763,6 +765,7 @@ LEAVE对象
 "teacherId":"", --老师ID
 "teacherName":"",--老师名称
 "planStudyTime":""--上课时间
+}，...]
 }
 </pre>
 ====[POST]/special_classroom_students/actions/assian 特殊课程分配====
@@ -773,7 +776,7 @@ LEAVE对象
 *请求内容
 <pre>
 {
-"userId": "",--用户ID 必填
+"studentId": "",--学生ID 必填
 "studyTime": "2018-03-26 14:49:24",--上课时间 必填
 "teacherId": "PC"--老师 必填
 }
@@ -783,7 +786,7 @@ LEAVE对象
 *响应示例
 <pre>
 {
-"userId": "",--用户ID 必填
+"studentId": "",--用户ID 必填
 "studyTime": "2018-03-26 14:49:24",--上课时间 必填
 "teacherId": "PC"--老师 必填
 }

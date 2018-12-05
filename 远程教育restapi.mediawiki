@@ -718,7 +718,6 @@ LEAVE对象
 *请求内容
 <pre>
 {
-"userId": "",--用户ID 必填
 "expectedStartTime": "2018-3-26T14:00:00.275+0800",--期望上课开始时间 必填
 "expectedEndTime": "2018-3-26T15:00:00.275+0800",--期望上课结束时间 必填
 "expectedStudy": "",--期望提升重点 必填

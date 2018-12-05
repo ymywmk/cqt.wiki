@@ -756,7 +756,8 @@ LEAVE对象
 "orderId":"",--订单ID
 "userId": "",--用户ID 
 "companyId":"归属公司",
-"expectedTime": "2018-03-26 14:49:24",--期望上课时间 
+"expectedStartTime": "2018-03-26 14:49:24",--期望上课开始时间 
+"expectedEndTime": "2018-03-26 14:49:24",--期望上课结束时间 
 "expectedStudy": "PC",--期望提升重点 必填
 "equipment": ""--选择可用的上课设备 PC:电脑  IPAD：IPAD OTHERS：其他 必填
 "englishName":"",--英文昵称
@@ -767,7 +768,8 @@ LEAVE对象
 "status":"",--课程状态  --1、学生未上课，状态为未开课 2、学生正常上课结束，状态为已完成 3、学生未参加课程，状态为已取消
 "teacherId":"", --老师ID
 "teacherName":"",--老师名称
-"planStudyTime":""--上课时间
+"planStartTime":""--分配上课开始时间
+"planEndTime":""--分配上课结束时间
 "assignUserId":"",--分配人员用户id
 "assignTime":"", --分配时间
 "update_time":""--更新时间

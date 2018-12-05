@@ -783,8 +783,8 @@ LEAVE对象
 <pre>
 {
 "studentId": "",--学生ID 必填
-"studyTime": "2018-03-26 14:49:24",--上课时间 必填
-"teacherId": "PC"--老师 必填
+"studyTime": "2018-03-26",--开课时间 必填
+"teacherId": "1221"--老师ID 必填
 }
 </pre>
 *响应代码
@@ -793,8 +793,8 @@ LEAVE对象
 <pre>
 {
 "studentId": "",--用户ID 必填
-"studyTime": "2018-03-26 14:49:24",--上课时间 必填
-"teacherId": "PC"--老师 必填
+"studyTime": "2018-03-26",--开课时间 必填
+"teacherId": "1221"--老师ID 必填
 }
 </pre>
 

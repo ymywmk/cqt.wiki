@@ -798,7 +798,7 @@ LEAVE对象
 }
 </pre>
 
-====[GET]/special_classroom_students/teachers?type={type}&courseName={courseName} 特殊课程老师分配信息====
+====[GET]/classroom/teachers?type={type}&courseName={courseName} 特殊课程老师分配信息====
 *请求类型 GET
 *接口描述 特殊课程老师分配信息
 *url参数
@@ -842,7 +842,7 @@ LEAVE对象
 }
 </pre>
 
-====[GET]/special_classroom_students/{classroom_id}/students 获取特殊课程课堂的学生分配信息====
+====[GET]/classroom/{classroom_id}/students 获取特殊课程课堂的学生分配信息====
 *请求类型 GET
 *接口描述 获取特殊课程课堂的学生分配信息
 *url参数

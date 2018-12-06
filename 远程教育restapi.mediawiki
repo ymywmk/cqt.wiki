@@ -1016,11 +1016,11 @@ LEAVE对象
 }
 </pre>
 
-====[DELETE]/order_refund/{orderId} 撤销退款====
+====[DELETE]/order_refund?refundId=20181206195426400&orderId=9e96521d02fe42fe8b62fea02539c3a0 撤销退款====
 *请求类型 DELETE
 *接口描述 撤销退款
 *请求内容
-</pre>
+
 *响应代码
 **200 操作成功
 *响应示例

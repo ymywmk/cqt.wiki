@@ -777,7 +777,6 @@ LEAVE对象
 *请求类型 GET
 *接口描述 获取试听课资格
 *请求内容
-
 *响应代码
 **200 操作成功
 *响应示例
@@ -785,6 +784,7 @@ LEAVE对象
 {
 "status":1 --0:无资格 1：有资格
 }
+</pre>
 ====[POST]/special_classrooms/actions/assign 特殊课堂分配====
 *请求类型 POST
 *接口描述 特殊课堂分配

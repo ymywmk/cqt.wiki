@@ -906,7 +906,7 @@ LEAVE对象
 "teacherId": "PC"--老师 必填
 }
 </pre>
-===课程列表模块===
+===课程订单模块===
 ====[GET]/courses?courseName={courseName} 获取课程列表 ====
 *请求类型 GET
 *接口描述 特殊课程老师分配信息
@@ -942,6 +942,90 @@ LEAVE对象
   "del_flag":"状态（1启动，0停用）"
   },...
   ]
+}
+</pre>
+====[POST]/orders 创建订单====
+*请求类型 POST
+*接口描述 创建订单
+*请求内容
+<pre>
+{
+ "courseId": "2c9092a9677e75b401677e75b4fe0000",
+ "coursePeriod": "周五21:01-21:05,周五19:01-20:05",
+ "icode": "",
+ "icodeHide": "",
+ "realPrice": 0.01
+}
+
+</pre>
+*响应代码
+**201 操作成功
+*响应示例
+<pre>
+{
+ "orderId": "2c9092a9677e75b401677e75b4fe0000",
+ "courseId": "2c9092a9677e75b401677e75b4fe0000",
+ "coursePeriod": "周五21:01-21:05,周五19:01-20:05",
+ "icode": "",
+ "icodeHide": "",
+ "realPrice": 0.01
+}
+</pre>
+
+====[DELETE]/orders/{orderId} 删除订单====
+*请求类型 DELETE
+*接口描述 删除订单
+*请求内容
+
+
+</pre>
+*响应代码
+**200 操作成功
+*响应示例
+<pre>
+{
+}
+</pre>
+
+====[POST]/order_refund 创建退款====
+*请求类型 POST
+*接口描述 创建订单
+*请求内容
+<pre>
+{
+"orderId": "9e96521d02fe42fe8b62fea02539c3a0"，
+"refundId": ""，
+"refundState": "1"，
+"refundReason": "1"，
+"refundRemark": "test"，
+"refundMoney":"1"
+}
+
+</pre>
+*响应代码
+**201 操作成功
+*响应示例
+<pre>
+{
+"orderId": "9e96521d02fe42fe8b62fea02539c3a0"，
+"refundId": ""，
+"refundState": "1"，
+"refundReason": "1"，
+"refundRemark": "test"，
+"refundMoney":"1"
+}
+</pre>
+
+====[DELETE]/order_refund/{orderId} 撤销退款====
+*请求类型 DELETE
+*接口描述 撤销退款
+*请求内容
+</pre>
+*响应代码
+**200 操作成功
+*响应示例
+<pre>
+{
 }
 </pre>
 == IM消息结构体 ==

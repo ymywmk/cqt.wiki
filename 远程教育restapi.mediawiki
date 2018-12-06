@@ -906,6 +906,44 @@ LEAVE对象
 "teacherId": "PC"--老师 必填
 }
 </pre>
+===课程列表模块===
+====[GET]/courses?courseName={courseName} 获取课程列表 ====
+*请求类型 GET
+*接口描述 特殊课程老师分配信息
+*url参数
+**courseName:课程名称
+*请求内容
+*响应代码
+**200 操作成功
+*响应示例
+<pre>
+{"count":10,
+"items":[{
+   "course_id":"课程id",
+  "company_id":"归属公司",
+  "course_name":"课程名称",
+  "type":默认，10 试听课,20 补课",
+  "english_name":"",
+  "teacher_num":"教师授课数",
+  "inventory"："库存",
+  "promotional_price"："",
+  "course_period":"课程时间段",
+  "course_times":"课时",
+  "belong_type":"所属类别",
+  "course_price":"课程价格",
+  "course_type":"课程类型(1对1，1对4)",
+  "course_introduce":"课程简介",
+  "students_num":"上课人数",
+  "course_photo":"课程图片",
+  "create_by":"创建人",
+  "create_date":"创建时间",
+  "update_by":"更新人",
+  "update_date":"更新时间",
+  "del_flag":"状态（1启动，0停用）"
+  },...
+  ]
+}
+</pre>
 == IM消息结构体 ==
 ===Protocal对象===
 <pre>

@@ -737,7 +737,6 @@ LEAVE对象
 }
 </pre>
 
-
 ====[GET]/experience_courses/users?assignStatus={assignStatus}&status={status}&englishName={englishName}&createTimeGt={createTime}&createTimeLt={createTime}&expectedStartTimeGt={expectedStartTime}&expectedStartTimelt={expectedStartTime}&assignStartTimeGt={assignStartTime}&assignStartTimelt={assignStartTime}&expectedStudy={expectedStudy}&userIdIn={userIdIn} 获取试听课的用户列表====
 *请求类型 GET
 *接口描述 获取试听课的用户列表
@@ -774,6 +773,17 @@ LEAVE对象
 }，...]
 }
 </pre>
+====[GET]/experience_courses/permit 获取试听课资格====
+*请求类型 GET
+*接口描述 获取试听课的用户列表
+*请求内容
+**userIdIn:用户ID列表 格式如 123,1234，...
+*响应代码
+**200 操作成功
+*响应示例
+<pre>
+{
+}
 ====[POST]/special_classrooms/actions/assign 特殊课堂分配====
 *请求类型 POST
 *接口描述 特殊课堂分配
@@ -799,7 +809,7 @@ LEAVE对象
 }
 </pre>
 
-====[GET]/classroom/teachers?type={type}&courseName={courseName} 特殊课堂老师分配信息====
+====[GET]/classrooms/teachers?type={type}&courseName={courseName} 特殊课堂老师分配信息====
 *请求类型 GET
 *接口描述 特殊课程老师分配信息
 *url参数
@@ -843,7 +853,7 @@ LEAVE对象
 }
 </pre>
 
-====[GET]/classroom/{classroom_id}/students 获取特殊课程课堂的学生分配信息====
+====[GET]/classrooms/{classroom_id}/students 获取特殊课程课堂的学生分配信息====
 *请求类型 GET
 *接口描述 获取特殊课程课堂的学生分配信息
 *url参数
@@ -878,7 +888,7 @@ LEAVE对象
   ]
 }
 </pre>
-====[DELETE]/special_classroom_students/{flowId}/actions/assian 取消特殊课程分配====
+====[DELETE]/special_classrooms/{flowId}/actions/assian 取消特殊课程分配====
 *请求类型 DELETE
 *接口描述 取消特殊课程分配
 *url参数

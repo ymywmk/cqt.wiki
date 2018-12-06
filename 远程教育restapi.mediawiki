@@ -774,17 +774,19 @@ LEAVE对象
 }，...]
 }
 </pre>
-====[POST]/special_classroom_students/actions/assign 特殊课程分配====
+====[POST]/special_classrooms/actions/assign 特殊课堂分配====
 *请求类型 POST
-*接口描述 特殊课程分配
-*url参数
-*type：课程类别
+*接口描述 特殊课堂分配
+
 *请求内容
 <pre>
+
+
 {
-"studentId": "",--学生ID 必填
-"studyDay": "2018-03-26",--开课时间 必填
-"teacherId": "1221"--老师ID 必填
+"expectedStartTime": "2018-3-26T14:00:00.275+0800",--期望上课开始时间 必填
+"expectedEndTime": "2018-3-26T15:00:00.275+0800",--期望上课结束时间 必填
+"teacherId": "2c90928c6656cd1d016656cfbd770003",--期望上课结束时间 必填
+"items":[userId,..]--期望上课结束时间 必填
 }
 </pre>
 *响应代码
@@ -798,7 +800,7 @@ LEAVE对象
 }
 </pre>
 
-====[GET]/classroom/teachers?type={type}&courseName={courseName} 特殊课程老师分配信息====
+====[GET]/classroom/teachers?type={type}&courseName={courseName} 特殊课堂老师分配信息====
 *请求类型 GET
 *接口描述 特殊课程老师分配信息
 *url参数

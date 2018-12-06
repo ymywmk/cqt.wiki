@@ -773,16 +773,17 @@ LEAVE对象
 }，...]
 }
 </pre>
-====[GET]/experience_courses/permit 获取试听课资格====
+====[GET]/experience_courses/user/{userId}/permit 获取试听课资格====
 *请求类型 GET
-*接口描述 获取试听课的用户列表
+*接口描述 获取试听课资格
 *请求内容
-**userIdIn:用户ID列表 格式如 123,1234，...
+
 *响应代码
 **200 操作成功
 *响应示例
 <pre>
 {
+"status":1 --0:无资格 1：有资格
 }
 ====[POST]/special_classrooms/actions/assign 特殊课堂分配====
 *请求类型 POST

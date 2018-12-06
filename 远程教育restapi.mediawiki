@@ -720,7 +720,7 @@ LEAVE对象
 {
 "expectedStartTime": "2018-3-26T14:00:00.275+0800",--期望上课开始时间 必填
 "expectedEndTime": "2018-3-26T15:00:00.275+0800",--期望上课结束时间 必填
-"expectedStudy": "",--期望提升重点 必填
+"expectedStudy": "",--期望提升重点 必填--期望提升重点 speek:口语 pronunciation:发音 hearing:听力 reading:阅读 必填
 "equipment": "PC",--选择可用的上课设备 PC:电脑  IPAD：IPAD OTHERS：其他 必填
 }
 </pre>
@@ -731,8 +731,8 @@ LEAVE对象
 {
 "expectedStartTime": "2018-3-26T14:00:00.275+0800",--期望上课开始时间 必填
 "expectedEndTime": "2018-3-26T15:00:00.275+0800",--期望上课结束时间 必填
-"expectedStudy": "",--期望提升重点 spoken:口语 pronunciation:发音 hearing:听力 reading:阅读 必填
-"equipment": "PC",--选择可用的上课设备 PC:电脑:  IPAD：IPAD OTHERS：其他 必填
+"expectedStudy": "",--期望提升重点 speek:口语 pronunciation:发音 hearing:听力 reading:阅读 必填
+"equipment": "",--选择可用的上课设备 PC:电脑:  IPAD：IPAD OTHERS：其他 必填
 "orderId":"
 }
 </pre>

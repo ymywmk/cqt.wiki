@@ -810,7 +810,7 @@ LEAVE对象
 }
 </pre>
 
-====[GET]/classrooms/teachers?type={type}&courseName={courseName}&limit=10&offset=0&count=true  特殊课堂老师分配信息====
+====[GET]/classrooms?type={type}&courseName={courseName}&limit=10&offset=0&count=true  特殊课堂老师分配信息====
 *请求类型 GET
 *接口描述 特殊课程老师分配信息
 *url参数

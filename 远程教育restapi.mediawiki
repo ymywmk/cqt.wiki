@@ -889,21 +889,22 @@ LEAVE对象
   ]
 }
 </pre>
-====[DELETE]/special_classrooms/{flowId}/actions/assian 取消特殊课程分配====
-*请求类型 DELETE
+====[PUT]/special_classrooms/{classroom_id}/actions/delete 修改特殊课程分配====
+*请求类型 PUT
 *接口描述 取消特殊课程分配
 *url参数
-*flowId：flowId
+*classroom_id：classroom_id
 *请求内容
 
-*响应代码
+*响应代码PUT
 **200 操作成功
 *响应示例
 <pre>
 {
-"userId": "",--用户ID 必填
-"studyTime": "2018-03-26",--上课时间 必填
-"teacherId": "PC"--老师 必填
+"expectedStartTime": "2018-3-26T14:00:00.275+0800",--期望上课开始时间 必填
+"expectedEndTime": "2018-3-26T15:00:00.275+0800",--期望上课结束时间 必填
+"teacherId": "2c90928c6656cd1d016656cfbd770003",--期望上课结束时间 必填
+"items":[userId,..]--期望上课结束时间 必填
 }
 </pre>
 ===课程订单模块===

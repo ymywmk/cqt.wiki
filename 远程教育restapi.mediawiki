@@ -895,12 +895,14 @@ LEAVE对象
 *url参数
 *classroom_id：classroom_id
 *请求内容
+<pre>
 {
 "expectedStartTime": "2018-3-26T14:00:00.275+0800",--期望上课开始时间 必填
 "expectedEndTime": "2018-3-26T15:00:00.275+0800",--期望上课结束时间 必填
 "teacherId": "2c90928c6656cd1d016656cfbd770003",--期望上课结束时间 必填
 "items":[userId,..]--期望上课结束时间 必填
 }
+</pre>
 *响应代码
 **200 操作成功
 *响应示例

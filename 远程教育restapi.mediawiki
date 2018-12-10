@@ -69,6 +69,8 @@ PASSWORD_NOT_MATCH 密码不一致
 ICODE_NOT_EXIST 注册码不存在
 ACCOUNT_USED_BY_STUDENT 账号已被学生注册
 NO_LEAVE_TIME 无请假次数
+--20181210
+NO_PERMIT_ORDER 无资格领取
 }
 </pre>
 ==数据结构==

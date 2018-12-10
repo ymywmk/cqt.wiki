@@ -737,7 +737,7 @@ LEAVE对象
 }
 </pre>
 
-====[GET]/experience_courses/users?assignStatus={assignStatus}&status={status}&englishName={englishName}&createTimeGt={createTime}&createTimeLt={createTime}&expectedStartTimeGt={expectedStartTime}&expectedStartTimelt={expectedStartTime}&assignStartTimeGt={assignStartTime}&assignStartTimeLt={assignStartTime}&expectedStudy={expectedStudy}&userIdIn={userIdIn}&limit=10&offset=0&count=true  获取试听课的用户列表====
+====[GET]/experience_courses/users?assignStatus={assignStatus}&status={status}&englishName={englishName}&createTimeGt={createTime}&createTimeLt={createTime}&expectedStartTimeGt={expectedStartTime}&expectedStartTimeLt={expectedStartTime}&assignStartTimeGt={assignStartTime}&assignStartTimeLt={assignStartTime}&expectedStudy={expectedStudy}&userIdIn={userIdIn}&limit=10&offset=0&count=true  获取试听课的用户列表====
 *请求类型 GET
 *接口描述 获取试听课的用户列表
 *请求内容

@@ -175,7 +175,7 @@ NO_PERMIT_ORDER 无资格领取
                 "updateBy": "",--更新人
                 "updateDate": "",--更新时间
                 "delFlag": ""，--状态（1启动，0停用）
-                "type": 10  --课程类别
+                "type": 10  --课程类别 10 试听课,20 补课 课程
             },
             "eduClass": {
                 "classId": 213,--课堂系列id

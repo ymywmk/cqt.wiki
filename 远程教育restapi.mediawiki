@@ -174,7 +174,8 @@ NO_PERMIT_ORDER 无资格领取
                 "createDate": "",--创建时间
                 "updateBy": "",--更新人
                 "updateDate": "",--更新时间
-                "delFlag": ""--状态（1启动，0停用）
+                "delFlag": ""，--状态（1启动，0停用）
+                "type": 10  --课程类别
             },
             "eduClass": {
                 "classId": 213,--课堂系列id

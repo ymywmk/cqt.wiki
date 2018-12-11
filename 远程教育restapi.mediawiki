@@ -901,8 +901,8 @@ LEAVE对象
 {
 "expectedStartTime": "2018-3-26T14:00:00.275+0800",--期望上课开始时间 必填
 "expectedEndTime": "2018-3-26T15:00:00.275+0800",--期望上课结束时间 必填
-"teacherId": "2c90928c6656cd1d016656cfbd770003",--期望上课结束时间 必填
-"items":[userId,..]--期望上课结束时间 必填
+"teacherId": "2c90928c6656cd1d016656cfbd770003",--老师id 必填
+"items":[userId,..]--用户id列表  必填
 }
 </pre>
 *响应代码
@@ -912,8 +912,8 @@ LEAVE对象
 {
 "expectedStartTime": "2018-3-26T14:00:00.275+0800",--期望上课开始时间 必填
 "expectedEndTime": "2018-3-26T15:00:00.275+0800",--期望上课结束时间 必填
-"teacherId": "2c90928c6656cd1d016656cfbd770003",--期望上课结束时间 必填
-"items":[userId,..]--期望上课结束时间 必填
+"teacherId": "2c90928c6656cd1d016656cfbd770003",--老师id 必填
+"items":[userId,..]--用户id列表  必填
 }
 </pre>
 ===课程订单模块===

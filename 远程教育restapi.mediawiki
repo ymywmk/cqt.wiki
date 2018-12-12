@@ -846,7 +846,7 @@ LEAVE对象
   "realBgTime":"实际上课时间",
   "realEdTime":"实际下课时间",
   "attendanceState":"考勤状态（0未开课，1正常，10迟到，20早退，30矿工）",
-  "createTime":"开课时间",
+  "createTime":"创建时间",
   "createBy":"创建人",
   "updateTime":"更新时间",
   "updateBy":"更新人",

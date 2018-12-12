@@ -933,7 +933,7 @@ LEAVE对象
    "course_id":"课程id",
   "company_id":"归属公司",
   "course_name":"课程名称",
-  "type":默认，10 试听课,20 补课",
+  "type":0 默认，10 试听课,20 补课",
   "english_name":"",
   "teacher_num":"教师授课数",
   "inventory"："库存",

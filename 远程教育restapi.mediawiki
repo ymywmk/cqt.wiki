@@ -161,7 +161,7 @@ NO_PERMIT_ORDER 无资格领取
                 "courseName": "",--课程名称
                 "englishName": "",
                 "inventory": "",--库存
-                "promotionalPrice": "",
+                "promotionalPrice": "", --促销价
                 "coursePeriod": "",--课程时间段
                 "courseTimes": 20,--课时
                 "belongType": "",--所属类别

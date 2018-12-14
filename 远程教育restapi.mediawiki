@@ -842,6 +842,7 @@ LEAVE对象
   "realTimeLong":"考勤实践时长(分钟)",
   "belongSchedule":"所属周期",
   "studentsNum":"上课人数",
+  "userNum":"实际上课人数",
   "assignStudentsNum":"新增指派人数",
   "realBgTime":"实际上课时间",
   "realEdTime":"实际下课时间",

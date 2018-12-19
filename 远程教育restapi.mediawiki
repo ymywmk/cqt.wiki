@@ -593,8 +593,8 @@ msg对象
 *请求内容
 <pre>
 {
-"meetId": "",--iqiyi roomId 字符串 1到32字符 必填
-"meetName": "",--iqiyi roomName  字符串 1到64字符 必填
+"roomId": "",--iqiyi roomId 字符串 1到32字符 必填
+"roomName": "",--iqiyi roomName  字符串 1到64字符 必填
 "start": 1234444555,--视频开始时间戳 整型 必填
 "end": 1244444555,--视频结束的时间戳 整型 必填
 "url": "" --公网下载地址  字符串 1到200字符 必填
@@ -605,8 +605,8 @@ msg对象
 *响应示例
 <pre>
 {
-"meetId": "",--iqiyi roomId
-"meetName": "",--iqiyi roomName
+"roomId": "",--iqiyi roomId
+"roomName": "",--iqiyi roomName
 "start": 1234444555,--视频开始时间戳 整型
 "end": 1244444555,--视频结束的时间戳 整型
 "url": "", --公网下载地址

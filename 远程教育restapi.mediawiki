@@ -271,6 +271,34 @@ USER_IDS_TOO MUCH  USER_ID数量太多
   "create_time":"请假时间"
 }
 </pre>
+==/ 回调接口==
+===[POST]/video_record 提交录制视频信息===
+*请求类型 POST
+*接口描述 提交录制视频信息
+*请求内容
+<pre>
+{
+"roomId": "",--iqiyi roomId 字符串 1到32字符 必填
+"roomName": "",--iqiyi roomName  字符串 1到64字符 必填
+"start": 1234444555,--视频开始时间戳 整型 必填
+"end": 1244444555,--视频结束的时间戳 整型 必填
+"url": "" --公网下载地址  字符串 1到200字符 必填
+}
+</pre>
+*响应代码
+**201 操作成功
+*响应示例
+<pre>
+{
+"roomId": "",--iqiyi roomId
+"roomName": "",--iqiyi roomName
+"start": 1234444555,--视频开始时间戳 整型
+"end": 1244444555,--视频结束的时间戳 整型
+"url": "", --公网下载地址
+"code": "200", --200 成功
+"message": "" --提示
+}
+</pre>
 ==/api 接口==
 ===[POST]/users/actions/login 用户登录===
 *请求类型 post
@@ -587,33 +615,7 @@ msg对象
 <pre>
 msg对象
 </pre>
-===[POST]/video_record 提交录制视频信息===
-*请求类型 POST
-*接口描述 提交录制视频信息
-*请求内容
-<pre>
-{
-"roomId": "",--iqiyi roomId 字符串 1到32字符 必填
-"roomName": "",--iqiyi roomName  字符串 1到64字符 必填
-"start": 1234444555,--视频开始时间戳 整型 必填
-"end": 1244444555,--视频结束的时间戳 整型 必填
-"url": "" --公网下载地址  字符串 1到200字符 必填
-}
-</pre>
-*响应代码
-**201 操作成功
-*响应示例
-<pre>
-{
-"roomId": "",--iqiyi roomId
-"roomName": "",--iqiyi roomName
-"start": 1234444555,--视频开始时间戳 整型
-"end": 1244444555,--视频结束的时间戳 整型
-"url": "", --公网下载地址
-"code": "200", --200 成功
-"message": "" --提示
-}
-</pre>
+
 === [POST]/files 文件上传===
 *请求类型 POST
 *接口描述 文件上传

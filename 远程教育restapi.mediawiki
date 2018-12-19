@@ -986,10 +986,13 @@ LEAVE对象
 }
 </pre>
 
-====[DELETE]/orders/{orderId} 删除订单====
-*请求类型 DELETE
-*接口描述 删除订单
+====[PATCH]/orders/{orderId}/actions/cancel 取消订单====
+*请求类型 PATCH
+*接口描述 取消订单
 *请求内容
+{
+"orderReason": "我不想买了"  --原因
+}
 
 
 </pre>

@@ -271,7 +271,7 @@ USER_IDS_TOO MUCH  USER_ID数量太多
   "create_time":"请假时间"
 }
 </pre>
-==/ 回调接口==
+==/api 回调接口==
 ===[POST]/video_record 提交录制视频信息===
 *请求类型 POST
 *接口描述 提交录制视频信息

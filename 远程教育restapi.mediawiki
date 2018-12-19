@@ -965,10 +965,7 @@ LEAVE对象
 <pre>
 {
  "courseId": "2c9092a9677e75b401677e75b4fe0000",
- "coursePeriod": "周五21:01-21:05,周五19:01-20:05",
- "icode": "",
- "icodeHide": "",
- "realPrice": 0.01
+ "icode": ""   --注册码
 }
 
 </pre>
@@ -977,12 +974,7 @@ LEAVE对象
 *响应示例
 <pre>
 {
- "orderId": "2c9092a9677e75b401677e75b4fe0000",
- "courseId": "2c9092a9677e75b401677e75b4fe0000",
- "coursePeriod": "周五21:01-21:05,周五19:01-20:05",
- "icode": "",
- "icodeHide": "",
- "realPrice": 0.01
+ "orderId": "2c9092a9677e75b401677e75b4fe0000"
 }
 </pre>
 

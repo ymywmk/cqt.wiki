@@ -923,7 +923,7 @@ LEAVE对象
 }
 </pre>
 ===课程订单模块===
-====[GET]/courses?courseName={courseName} 获取课程列表 ====
+====[GET]/courses?courseName={courseName}&courseType={courseType} 获取课程列表 ====
 *请求类型 GET
 *接口描述 特殊课程老师分配信息
 *url参数
@@ -935,27 +935,27 @@ LEAVE对象
 <pre>
 {"count":10,
 "items":[{
-   "course_id":"课程id",
-  "company_id":"归属公司",
-  "course_name":"课程名称",
+  "courseId":"课程id",
+  "companyId":"归属公司",
+  "courseName":"课程名称",
   "type":0 默认，10 试听课,20 补课",
-  "english_name":"",
-  "teacher_num":"教师授课数",
+  "englishName":"",
+  "teacherNum":"教师授课数",
   "inventory"："库存",
-  "promotional_price"："",
-  "course_period":"课程时间段",
-  "course_times":"课时",
-  "belong_type":"所属类别",
-  "course_price":"课程价格",
-  "course_type":"课程类型(1对1，1对4)",
-  "course_introduce":"课程简介",
-  "students_num":"上课人数",
-  "course_photo":"课程图片",
-  "create_by":"创建人",
-  "create_date":"创建时间",
-  "update_by":"更新人",
-  "update_date":"更新时间",
-  "del_flag":"状态（1启动，0停用）"
+  "promotionalPrice"："",
+  "coursePeriod":"课程时间段",
+  "courseTimes":"课时",
+  "belongType":"所属类别",
+  "coursePrice":"课程价格",
+  "courseType":"课程类型(1对1，1对4)",
+  "courseIntroduce":"课程简介",
+  "studentsNum":"上课人数",
+  "coursePhoto":"课程图片",
+  "createBy":"创建人",
+  "createDate":"创建时间",
+  "updateBy":"更新人",
+  "updateDate":"更新时间",
+  "delFlag":"状态（1启动，0停用）"
   },...
   ]
 }

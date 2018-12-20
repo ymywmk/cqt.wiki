@@ -1049,22 +1049,17 @@ LEAVE对象
 *响应示例
 <pre>
 {
-
-}
-</pre>
-
-====[GET]/weixinpays 获取微信支付信息====
-*请求类型 GET
-*接口描述 获取微信支付信息
-*请求内容
-<pre>
-{
     "oid": "",
     "price": "",
     "name": "",
     "body": "alipay_sdk=alipay-sdk-java-dynamicVersionNo&app_id=2018010901720105&biz_content=%7B%22body%22%3A%22%E5%A4%9A%E4%BA%BA%E8%AF%BE%E7%A8%8Bemm%22%2C%22out_trade_no%22%3A%22005af4db57da42e28d7b97e8605a2723%22%2C%22product_code%22%3A%22QUICK_MSECURITY_PAY%22%2C%22subject%22%3A%22%E5%A4%9A%E4%BA%BA%E8%AF%BE%E7%A8%8Bemm%22%2C%22timeout_express%22%3A%225m%22%2C%22total_amount%22%3A%220.01%22%7D&charset=utf-8&format=json&method=alipay.trade.app.pay&notify_url=http%3A%2F%2F58.220.51.56%2FCEdu_new%2Ff%2Falipay%2FnotifyUrl&sign=X9iQLdssYVpCslrkmSPtH7UD0i26cZbHPqZxmkG1%2B5lYBOtYU1qVjsomtrg%2F%2BN%2B9%2FIWr4K%2FQ8YtqgmmCBIncN6LIo6sMr7DEIAAsuJMD%2B01yhEPs4mfwMj1NByd2Q8V9MYM%2F1UT38Mg26gxVExmFzzHWjUjCEP5hubbnLgiNKudMnPhvusOjnwK1c372GWFw3mjiSLONrDcEzEm7GaL2N%2B4ly49RO5Vpws3ThZ9zMrf5g8VjweRKN5qiH0X%2FY9Ft0ti4aHaNlv7UxSRDJJkcerdXQSc7ATR0ZLpki722yTyg%2Fhx6kWomwjLc%2FCtbqF2NkRjqALGIYCfAK8r4CJOp2Q%3D%3D&sign_type=RSA2&timestamp=2018-12-20+13%3A53%3A33&version=1.0"
 }
 </pre>
+====[GET]/weixinpays 获取微信支付信息====
+*请求类型 GET
+*接口描述 获取微信支付信息
+*请求内容
+
 *响应代码
 **200 操作成功
 *响应示例

@@ -998,7 +998,7 @@ LEAVE对象
 }
 </pre>
 
-====[POST]/order_refund 创建退款====
+====[POST]/order_refunds 创建退款====
 *请求类型 POST
 *接口描述 创建订单
 *请求内容
@@ -1024,7 +1024,7 @@ LEAVE对象
 }
 </pre>
 
-====[DELETE]/order_refund?refundId=20181206195426400&orderId=9e96521d02fe42fe8b62fea02539c3a0 撤销退款====
+====[DELETE]/order_refunds?refundId=20181206195426400&orderId=9e96521d02fe42fe8b62fea02539c3a0 撤销退款====
 *请求类型 DELETE
 *接口描述 撤销退款
 *请求内容

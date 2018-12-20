@@ -1005,11 +1005,8 @@ LEAVE对象
 <pre>
 {
 "orderId": "9e96521d02fe42fe8b62fea02539c3a0"，
-"refundId": ""，
-"refundState": "1"，
-"refundReason": "1"，
-"refundRemark": "test"，
-"refundMoney":"1"
+"refundReason": "1"，-- 0 时间安排不过来 1 时间段选错了 2 不想买了
+"refundRemark": "test" --退款说明
 }
 
 </pre>

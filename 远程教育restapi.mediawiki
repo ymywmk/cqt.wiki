@@ -960,7 +960,7 @@ LEAVE对象
   ]
 }
 </pre>
-====[GET]/courses?courseName={courseName}&courseType={courseType}&companyId={companyId}&limit=10&offset=0&count=true 获取课程列表 ====
+====[GET]/courses?courseName={courseName}&courseType={courseType}&courseTimes={courseTimes}&companyId={companyId}&limit=10&offset=0&count=true 获取课程列表 ====
 *请求类型 GET
 *接口描述 特殊课程老师分配信息
 *url参数

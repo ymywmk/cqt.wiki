@@ -945,7 +945,7 @@ LEAVE对象
   "promotionalPrice"："",
   "coursePeriod":"课程时间段",
   "courseTimes":"课时",
-  "belongType":"所属类别",
+  "belongType":"所属类别", --exam 应试类 speak 口语类 business 商务类
   "coursePrice":"课程价格",
   "courseType":"课程类型(1对1，1对4)",
   "courseIntroduce":"课程简介",

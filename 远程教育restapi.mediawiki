@@ -1076,11 +1076,11 @@ LEAVE对象
 }
 </pre>
 
-====[GET]/order_refunds?courseName={courseName}&companyId={companyId}&limit=10&offset=0&count=true 获取课程列表 获取退款列表====
+====[GET]/order_refunds?refundStateIn={refundStateIn}&customerId={customerId}&courseName={courseName}&companyId={companyId}&limit=10&offset=0&count=true 获取课程列表 获取退款列表====
 *请求类型 GET
 *接口描述 获取退款列表
 *请求内容
-
+**refundStateIn:退款状态列表 格式为 90,100,110，...  退款状态（90 退款中 ，100 已退款，110 退款失败 ，120 撤销退款 ）
 *响应代码
 **200 操作成功
 *响应示例

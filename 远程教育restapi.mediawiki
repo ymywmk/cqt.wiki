@@ -1075,6 +1075,100 @@ LEAVE对象
 {
 }
 </pre>
+
+====[GET]/order_refunds?courseName={courseName}&companyId={companyId}&limit=10&offset=0&count=true 获取课程列表 获取退款列表====
+*请求类型 GET
+*接口描述 获取退款列表
+*请求内容
+
+*响应代码
+**200 操作成功
+*响应示例
+<pre>
+{
+"count":10
+"items":[
+{
+            "refundId": "20181224161530614",
+            "orderId": "20f680e281ee4ad6a66f035915074b85",
+            "refundState": "90",
+            "orderState": "3",
+            "refundReason": "1",
+            "delFlag": "1",
+            "refundMoney": 3,
+            "refundRemark": "微信支付，12.25（周二开课），周二周三2节课请假，顺延到周六，退款时剩余2个课时，退款到账金额应为￥0.02",
+            "refundImg": "",
+            "checkReason": "",
+            "createBy": "ecb6ca136c81472693bd09a803c9e37c",
+            "createDate": "2018-12-24T08:15:30.000+0000",
+            "updateBy": "ecb6ca136c81472693bd09a803c9e37c",
+            "updateDate": "",
+            "overDate": "2018-12-27T08:15:30.000+0000",
+            "companyId": "",
+            "eduCourse": {
+                "courseId": "ff80808167d036990167df4241160029",
+                "courseName": "",
+                "englishName": "",
+                "inventory": "",
+                "promotionalPrice": "0.03",
+                "coursePeriod": "",
+                "courseTimes": 3,
+                "belongType": "",
+                "coursePrice": "12.00",
+                "courseType": "",
+                "courseIntroduce": "",
+                "studentsNum": "",
+                "coursePhoto": "5bce9678b53c4ccd8c569b914abb83d7",
+                "createBy": "",
+                "createDate": "",
+                "updateBy": "",
+                "updateDate": "",
+                "delFlag": "",
+                "type": 0,
+                "companyId": ""
+            },
+            "eduClass": {
+                "classId": 713,
+                "teacherId": "",
+                "courseId": "",
+                "totalCourseTimes": 3,
+                "overCourseTimes": 0,
+                "createBy": "",
+                "createDate": "",
+                "updateBy": "",
+                "updateDate": "",
+                "delFlag": "",
+                "beginDate": "",
+                "endDate": ""
+            },
+            "eduOrder": {
+                "orderId": "20f680e281ee4ad6a66f035915074b85",
+                "customerId": "ecb6ca136c81472693bd09a803c9e37c",
+                "customerName": "HMzymaa   a",
+                "teacherId": "ff80808167d036990167df2fbdfb0020",
+                "teacherName": "HMtestTeacherAa",
+                "courseId": "ff80808167d036990167df4241160029",
+                "courseName": "瀚渺云课堂-退款测试1",
+                "orderNumber": "20181224161000788",
+                "coursePeriod": "周二00:03-01:02,周二22:10-22:20,周三01:00-01:15,周六00:05-02:06,周六02:09-02:20",
+                "orderReason": "时间段选错了",
+                "payType": "wechat",
+                "payTime": "2018-12-24 16:10:30",
+                "orderTime": "2018-12-24 16:10:00",
+                "orderState": "3",
+                "delFlag": "1",
+                "createTime": "2018-12-24 16:12:33",
+                "classId": 713,
+                "updateTime": "2018-12-24 16:15:30",
+                "realPrice": "",
+                "companyId": "",
+                "icode": "",
+                "eduCourse": "",
+                "eduClass": ""
+            }
+        },...]
+}
+</pre>
 ====[GET]/app_pay/alipays/{orderId} 获取支付宝支付信息====
 *请求类型 GET
 *接口描述 获取支付宝支付信息

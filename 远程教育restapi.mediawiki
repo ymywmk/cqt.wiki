@@ -1017,8 +1017,30 @@ LEAVE对象
 *响应示例
 <pre>
 {
- "orderId": "2c9092a9677e75b401677e75b4fe0000"
-}
+                "orderId": "20f680e281ee4ad6a66f035915074b85",
+                "customerId": "ecb6ca136c81472693bd09a803c9e37c",
+                "customerName": "HMzymaa   a",
+                "teacherId": "ff80808167d036990167df2fbdfb0020",
+                "teacherName": "HMtestTeacherAa",
+                "courseId": "ff80808167d036990167df4241160029",
+                "courseName": "瀚渺云课堂-退款测试1",
+                "orderNumber": "20181224161000788",
+                "coursePeriod": "周二00:03-01:02,周二22:10-22:20,周三01:00-01:15,周六00:05-02:06,周六02:09-02:20",
+                "orderReason": "时间段选错了",
+                "payType": "wechat",
+                "payTime": "2018-12-24 16:10:30",
+                "orderTime": "2018-12-24 16:10:00",
+                "orderState": "3",
+                "delFlag": "1",
+                "createTime": "2018-12-24 16:12:33",
+                "classId": 713,
+                "updateTime": "2018-12-24 16:15:30",
+                "realPrice": "",
+                "companyId": "",
+                "icode": "",
+                "eduCourse": "",
+                "eduClass": ""
+            }
 </pre>
 
 ====[PATCH]/orders/{orderId}/actions/cancel 取消订单====

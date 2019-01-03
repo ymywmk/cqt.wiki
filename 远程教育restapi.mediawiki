@@ -1099,7 +1099,30 @@ LEAVE对象
 {
 }
 </pre>
-
+====修改申请退款[PATCH]/order_refunds/refundUpdate
+* 请求类型：PATCH
+* 接口描述：修改申请退款
+* 请求内容：
+** refundId：退款id，orderId：订单id，refundReason：退款原因，refundRemark：退款说明
+*响应代码
+**200 操作成功
+*响应示例
+<pre>
+{
+	"refundId":"20181225112307267",
+	"orderId":"15730adaf9fd452b98860dbe6da6f109",
+	"refundReason":"1",
+	"refundRemark":"回复回复后"
+}
+</pre>
+* 错误返回
+** LOGIN_EXPIRED,RECORD_NOT_FOUND,ORDER_RECORD_NOT_FOUND(查看上面的错误码)
+* 正确返回
+<pre>
+{
+    "status": "success"
+}
+</pre>
 ====[GET]/order_refunds?refundStateIn={refundStateIn}&customerId={customerId}&courseName={courseName}&companyId={companyId}&limit=10&offset=0&count=true 获取课程列表 获取退款列表====
 *请求类型 GET
 *接口描述 获取退款列表

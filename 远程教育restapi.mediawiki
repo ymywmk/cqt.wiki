@@ -1099,7 +1099,7 @@ LEAVE对象
 {
 }
 </pre>
-====修改申请退款[PATCH]/order_refunds/refundUpdate
+====[PATCH]/order_refunds/refundUpdate
 * 请求类型：PATCH
 * 接口描述：修改申请退款
 * 请求内容：

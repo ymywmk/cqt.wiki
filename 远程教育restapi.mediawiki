@@ -1367,3 +1367,29 @@ LEAVE对象
     "success": "/CEdu_new"
 }
 </pre>
+**操作失败如用户登录过期如下
+*响应示例
+<pre>
+{
+    "host_id": "localhost",
+    "request_id": "2fa2acd3-c8e5-4d6f-b426-c692d415eccb",
+    "server_time": "2019-01-14T02:29:06.029+0000",
+    "code": "CEDU/LOGIN_EXPIRED",
+    "message": "LOGIN_EXPIRED",
+    "detail": null,
+    "cause": null
+}
+</pre>
+**操作失败如保存用户路径redis中过期如下
+*响应示例
+<pre>
+{
+    "host_id": "localhost",
+    "request_id": "2fa2acd3-c8e5-4d6f-b426-c692d415eccb",
+    "server_time": "2019-01-14T02:29:06.029+0000",
+    "code": "CEDU/PATH_EXPIRED",
+    "message": "PATH_EXPIRED",
+    "detail": null,
+    "cause": null
+}
+</pre>

@@ -1355,7 +1355,7 @@ LEAVE对象
 "msgTime":null  --消息的发出时间，本字段目前用于聊天消息记录时，可为空
 }
 </pre>
-===[GET]/api/users/tenant/{userId} 获取redis中的用户路径===
+==[GET]/api/users/tenant/{userId} 获取redis中的用户路径==
 *请求类型 GET
 *接口描述 获取redis中的用户路径
 

@@ -78,6 +78,8 @@ ORDER_RECORD_NOT_FOUND 订单记录不存在
 STUDYING_AND_NOT_MODIFY 已进入学习，无法修改
 --20190107
 REPEAT_REFUND 重复退款
+--20190114
+PATH_EXPIRED 路径过期
 }
 </pre>
 ==数据结构==
@@ -1351,5 +1353,17 @@ LEAVE对象
 "to":"0",--消息接收者uid
 "typeu":"-1", --应用层专用字段——用于应用层存放聊天、推送等场景下的消息类型。注意：此值为-1时表示未定义。MobileIMSDK_Web框架中，本字段为保留字段，不参与框架的核心算法，专留用应用层自行定义和使用。
 "msgTime":null  --消息的发出时间，本字段目前用于聊天消息记录时，可为空
+}
+</pre>
+====[GET]/api/users/tenant/{userId} 获取支付宝支付信息====
+*请求类型 GET
+*接口描述 获取redis中的用户路径
+
+*响应代码
+**200 操作成功
+*响应示例
+<pre>
+{
+    "success": "/CEdu_new"
 }
 </pre>

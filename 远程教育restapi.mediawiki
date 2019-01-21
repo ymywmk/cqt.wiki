@@ -1398,3 +1398,6 @@ LEAVE对象
 "msgTime":null  --消息的发出时间，本字段目前用于聊天消息记录时，可为空
 }
 </pre>
+== redis key ==
+===VIRTUALPATH:{userId}：STRING 用户的站点虚拟路径===
+*存储用户的站点虚拟路径 例如值为/CEdu_new

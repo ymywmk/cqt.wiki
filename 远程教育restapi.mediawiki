@@ -1399,5 +1399,5 @@ LEAVE对象
 }
 </pre>
 == redis key ==
-===VIRTUALPATH:{userId}：STRING 用户的站点虚拟路径===
+===VIRTUALPATH:{userId}:STRING 用户的站点虚拟路径===
 *存储用户的站点虚拟路径 例如值为/CEdu_new

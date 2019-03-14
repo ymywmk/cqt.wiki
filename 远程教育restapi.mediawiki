@@ -1341,9 +1341,13 @@ LEAVE对象
 *响应示例
 <pre>
 {
-   "companyId":"机构id",
+   "companyId":"机构id",  //banner图信息  (json格式)  banner:保存dentry_id  disabled true：启用 false：关闭
    "logo":"",//logo图  dentry_id
-   "banners":"[{"banner":"","disabled":true}]",//banner图信息  (json格式)  banner:保存dentry_id  disabled true：启用 false：关闭
+   "banners":"[
+   {"banner":"dentry_id1","disabled":true}，
+   {"banner":"dentry_id2","disabled":true}，
+   ...
+   ]",
    "androidDownloadUrl":"",//android app下载地址
    "iosDownloadUrl":"",//ios app下载地址
    "adminUrl":"",//管理后台链接地址

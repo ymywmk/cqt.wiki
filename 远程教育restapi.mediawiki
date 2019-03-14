@@ -1341,9 +1341,9 @@ LEAVE对象
 *响应示例
 <pre>
 {
-   "companyId":"机构id",  //banner图信息  (json格式)  banner:保存dentry_id  disabled true：启用 false：关闭
+   "companyId":"机构id", 
    "logo":"",//logo图  dentry_id
-   "banners":"[
+   "banners":"[   //banner图信息  (json格式)  banner:保存dentry_id  disabled true：启用 false：关闭
    {"banner":"dentry_id1","disabled":true}，
    {"banner":"dentry_id2","disabled":true}，
    ...

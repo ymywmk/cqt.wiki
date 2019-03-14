@@ -1311,7 +1311,7 @@ LEAVE对象
 }
 </pre>
 ===机构配置===
-====[PATCH]/company_config/{company_id} 修改机构配置信息====
+====[PATCH]/company_configs/{company_id} 修改机构配置信息====
 *请求类型 PATCH
 *接口描述 修改机构配置信息
 *响应代码
@@ -1333,7 +1333,7 @@ LEAVE对象
    "studentPcDmp":"",//学生PC端dmp文件下载地址
 }
 </pre>
-====[GET]/company_config/{company_id} 获取机构配置信息====
+====[GET]/company_configs/{company_id} 获取机构配置信息====
 *请求类型 GET
 *接口描述 获取机构配置信息
 *响应代码

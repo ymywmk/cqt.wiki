@@ -1311,6 +1311,28 @@ LEAVE对象
 }
 </pre>
 ===机构配置===
+====[PATCH]/company_config/{company_id} 修改机构配置信息====
+*请求类型 PATCH
+*接口描述 修改机构配置信息
+*响应代码
+**200 操作成功
+*响应示例
+<pre>
+{
+   "logo":"",//logo图  dentry_id
+   "banners":"",//banner图信息  (json格式)
+   "androidDownloadUrl":"",//android app下载地址
+   "iosDownloadUrl":"",//ios app下载地址
+   "adminUrl":"",//管理后台链接地址
+   "teacherUrl":"",//教师端下载地址
+   "studentUrl":"",//学生端下载地址
+   "teacherPcExe":"",//教师PC端exe文件下载地址
+   "teacherPcDmp":"",//教师PC端dmp文件下载地址
+   "teacherPcEnExe":"",//教师PC端英文版exe文件下载地址
+   "studentPcExe":"",//学生PC端exe文件下载地址
+   "studentPcDmp":"",//学生PC端dmp文件下载地址
+}
+</pre>
 ====[GET]/company_config/{company_id} 获取机构配置信息====
 *请求类型 GET
 *接口描述 获取机构配置信息
@@ -1321,7 +1343,7 @@ LEAVE对象
 {
    "companyId":"机构id",
    "logo":"",//logo图  dentry_id
-   "banners":"",//banner图信息  (json格式)
+   "banners":"[{"banner":"","disabled":true}]",//banner图信息  (json格式)  banner:保存dentry_id  disabled true：启用 false：关闭
    "androidDownloadUrl":"",//android app下载地址
    "iosDownloadUrl":"",//ios app下载地址
    "adminUrl":"",//管理后台链接地址

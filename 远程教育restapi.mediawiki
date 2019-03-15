@@ -1365,6 +1365,7 @@ LEAVE对象
 <pre>
 {
    "logo":"",//logo图  dentry_id
+   "mobileLogo": "075f9435a66146a58f5cbe542e79b643",// 移动端logo图  dentry_id
    "banners":"",//banner图信息  (json格式)
    "androidDownloadUrl":"",//android app下载地址
    "iosDownloadUrl":"",//ios app下载地址
@@ -1388,6 +1389,7 @@ LEAVE对象
 {
    "companyId":"机构id", 
    "logo":"",//logo图  dentry_id
+   "mobileLogo": "075f9435a66146a58f5cbe542e79b643",// 移动端logo图  dentry_id
    "banners":"[   //banner图信息  (json格式)  banner:保存dentry_id  disabled true：启用 false：关闭
    {"banner":"dentry_id1","disabled":true}，
    {"banner":"dentry_id2","disabled":true}，

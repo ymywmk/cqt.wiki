@@ -1460,7 +1460,7 @@ LEAVE对象
    
 }
 </pre>
-====[GET]/company_applys 机构入驻申请单列表====
+====[GET]/company_applys?limit=10&offset=0&count=true 机构入驻申请单列表====
 *请求类型 GET
 *接口描述 机构入驻申请单列表
 *请求参数

@@ -1359,6 +1359,24 @@ LEAVE对象
 ====[PATCH]/company_configs/{company_id} 修改机构配置信息====
 *请求类型 PATCH
 *接口描述 修改机构配置信息
+*请求参数
+<pre>
+{
+   "logo":"",//logo图  dentry_id
+   "mobileLogo": "075f9435a66146a58f5cbe542e79b643",// 移动端logo图  dentry_id
+   "banners":"",//banner图信息  (json格式)
+   "androidDownloadUrl":"",//android app下载地址
+   "iosDownloadUrl":"",//ios app下载地址
+   "adminUrl":"",//管理后台链接地址
+   "teacherUrl":"",//教师端下载地址
+   "studentUrl":"",//学生端下载地址
+   "teacherPcExe":"",//教师PC端exe文件下载地址
+   "teacherPcDmp":"",//教师PC端dmp文件下载地址
+   "teacherPcEnExe":"",//教师PC端英文版exe文件下载地址
+   "studentPcExe":"",//学生PC端exe文件下载地址
+   "studentPcDmp":"",//学生PC端dmp文件下载地址
+}
+</pre>
 *响应代码
 **200 操作成功
 *响应示例
@@ -1408,6 +1426,38 @@ LEAVE对象
    "createTime":"",//创建时间
    "updateTime":"",//更新时间
    "createUserId":""//创建者id
+}
+</pre>
+
+===机构入驻===
+====[POST]/company/adtions/apply 机构入驻申请====
+*请求类型 POST
+*接口描述 机构入驻申请
+*请求参数
+<pre>
+{
+   "logo":"",//logo图  dentry_id
+   "mobileLogo": "075f9435a66146a58f5cbe542e79b643",// 移动端logo图  dentry_id
+   "banners":"",//banner图信息  (json格式)
+   "phone":"",//联系人电话
+   "company":"",//要申请的机构名
+   "applyName":"",//申请人姓名
+   "remark":""//备注
+}
+</pre>
+*响应代码
+**201 操作成功
+*响应示例
+<pre>
+{
+   "logo":"",//logo图  dentry_id
+   "mobileLogo": "075f9435a66146a58f5cbe542e79b643",// 移动端logo图  dentry_id
+   "banners":"",//banner图信息  (json格式)
+   "phone":"",//联系人电话
+   "company":"",//要申请的机构名
+   "applyName":"",//申请人姓名
+   "remark":"",//备注
+   
 }
 </pre>
 == IM消息结构体 ==

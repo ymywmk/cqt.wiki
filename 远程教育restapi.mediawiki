@@ -1460,11 +1460,45 @@ LEAVE对象
    
 }
 </pre>
-
 ====[GET]/company_applys 机构入驻申请单列表====
 *请求类型 GET
 *接口描述 机构入驻申请单列表
 *请求参数
+*响应代码
+**200 操作成功
+*响应示例
+<pre>
+[
+{
+   ”companyApplyId":"",
+   "logo":"",//logo图  dentry_id
+   "mobileLogo": "075f9435a66146a58f5cbe542e79b643",// 移动端logo图  dentry_id
+   "banners":"",//banner图信息  (json格式)
+   "phone":"",//联系人电话
+   "company":"",//要申请的机构名
+   "applyName":"",//申请人姓名
+   "remark":""//备注
+   "status":0 ，//0 待审核  1 已审核  2 驳回
+   "approverId", //审核人
+   "approve_remark":""//审核备注
+   "approver", //审核人名字
+   "createTime":"",//创建时间
+   "updateTime":"",//更新时间
+
+},...
+]
+</pre>
+
+====[PATCH]/company_applys/{companyApplyId} 机构入驻申请单审核====
+*请求类型 PATCH
+*接口描述 机构入驻申请单审核
+*请求参数
+<pre>
+{
+   "approve_remark":""//审核备注
+   "status":1 ，//1 已审核  2 驳回
+}
+</pre>
 *响应代码
 **200 操作成功
 *响应示例
@@ -1487,16 +1521,17 @@ LEAVE对象
 }
 </pre>
 
-====[PATCH]/company_applys/{companyApplyId} 机构入驻申请单审核====
-*请求类型 PATCH
-*接口描述 机构入驻申请单审核
+====[GET]/company_applys/{companyApplyId} 获取机构入驻申请单详情====
+*请求类型 GET
+*接口描述 获取机构入驻申请单详情
 *请求参数
+
 *响应代码
 **200 操作成功
 *响应示例
 <pre>
 {
-   ”id":"",
+   ”companyApplyId":"",
    "logo":"",//logo图  dentry_id
    "mobileLogo": "075f9435a66146a58f5cbe542e79b643",// 移动端logo图  dentry_id
    "banners":"",//banner图信息  (json格式)
@@ -1505,6 +1540,7 @@ LEAVE对象
    "applyName":"",//申请人姓名
    "remark":""//备注
    "status":0 ，//0 待审核  1 已审核  2 驳回
+   "approve_remark":""//审核备注
    "approverId", //审核人
    "approver", //审核人名字
    "createTime":"",//创建时间

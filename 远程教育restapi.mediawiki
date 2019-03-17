@@ -1430,9 +1430,9 @@ LEAVE对象
 </pre>
 
 ===机构入驻===
-====[POST]/company/adtions/apply 机构入驻申请====
+====[POST]/company_applys 机构入驻申请单====
 *请求类型 POST
-*接口描述 机构入驻申请
+*接口描述 机构入驻申请单
 *请求参数
 <pre>
 {
@@ -1460,6 +1460,58 @@ LEAVE对象
    
 }
 </pre>
+
+====[GET]/company_applys 机构入驻申请单列表====
+*请求类型 GET
+*接口描述 机构入驻申请单列表
+*请求参数
+*响应代码
+**200 操作成功
+*响应示例
+<pre>
+{
+   ”id":"",
+   "logo":"",//logo图  dentry_id
+   "mobileLogo": "075f9435a66146a58f5cbe542e79b643",// 移动端logo图  dentry_id
+   "banners":"",//banner图信息  (json格式)
+   "phone":"",//联系人电话
+   "company":"",//要申请的机构名
+   "applyName":"",//申请人姓名
+   "remark":""//备注
+   "status":0 ，//0 待审核  1 已审核  2 驳回
+   "approverId", //审核人
+   "approver", //审核人名字
+   "createTime":"",//创建时间
+   "updateTime":"",//更新时间
+
+}
+</pre>
+
+====[PATCH]/company_applys/{companyApplyId} 机构入驻申请单审核====
+*请求类型 PATCH
+*接口描述 机构入驻申请单审核
+*请求参数
+*响应代码
+**200 操作成功
+*响应示例
+<pre>
+{
+   ”id":"",
+   "logo":"",//logo图  dentry_id
+   "mobileLogo": "075f9435a66146a58f5cbe542e79b643",// 移动端logo图  dentry_id
+   "banners":"",//banner图信息  (json格式)
+   "phone":"",//联系人电话
+   "company":"",//要申请的机构名
+   "applyName":"",//申请人姓名
+   "remark":""//备注
+   "status":0 ，//0 待审核  1 已审核  2 驳回
+   "approverId", //审核人
+   "approver", //审核人名字
+   "createTime":"",//创建时间
+   "updateTime":"",//更新时间
+
+}
+</pre>
 == IM消息结构体 ==
 ===Protocal对象===
 <pre>
@@ -1471,7 +1523,7 @@ LEAVE对象
 "fp":"", --20160921后启动uuid生成， uuid对象由uuid.js文件中代码定义，uuid生成可兼容IE7及以上浏览器（IE6未测试过）
 "typeu":"", --应用层专用字段——用于应用层存放聊天、推送等场景下的消息类型。注意：此值为-1时表示未定义。MobileIMSDK_Web框架中，本字段为保留字段，不参与框架的核心算法，专留用应用层自行定义和使用。
 "msgTime":""  --消息的发出时间，本字段目前用于聊天消息记录时，可为空
-}
+}=
 </pre>
 
 ===消息内容对象===

@@ -1480,7 +1480,7 @@ LEAVE对象
    "remark":""//备注
    "status":0 ，//0 待审核  1 已审核  2 驳回
    "approverId", //审核人
-   "approve_remark":""//审核备注
+   "approveRemark":""//审核备注
    "approver", //审核人名字
    "createTime":"",//创建时间
    "updateTime":"",//更新时间
@@ -1495,7 +1495,7 @@ LEAVE对象
 *请求参数
 <pre>
 {
-   "approve_remark":""//审核备注
+   "approveRemark":""//审核备注
    "status":1 ，//1 已审核  2 驳回
 }
 </pre>
@@ -1540,7 +1540,7 @@ LEAVE对象
    "applyName":"",//申请人姓名
    "remark":""//备注
    "status":0 ，//0 待审核  1 已审核  2 驳回
-   "approve_remark":""//审核备注
+   "approveRemark":""//审核备注
    "approverId", //审核人
    "approver", //审核人名字
    "createTime":"",//创建时间

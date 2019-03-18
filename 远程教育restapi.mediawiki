@@ -1489,7 +1489,7 @@ LEAVE对象
 ]
 </pre>
 
-====[PATCH]/company_applys/{companyApplyId} 机构入驻申请单审核====
+====[PATCH]/company_applys/{companyApplyId}/actions/approve 机构入驻申请单审核====
 *请求类型 PATCH
 *接口描述 机构入驻申请单审核
 *请求参数

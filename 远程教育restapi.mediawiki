@@ -1468,6 +1468,9 @@ LEAVE对象
 **200 操作成功
 *响应示例
 <pre>
+{
+"count":10
+"items":
 [
 {
    ”companyApplyId":"",
@@ -1487,6 +1490,7 @@ LEAVE对象
 
 },...
 ]
+}
 </pre>
 
 ====[PATCH]/company_applys/{companyApplyId}/actions/approve 机构入驻申请单审核====

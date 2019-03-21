@@ -1311,11 +1311,12 @@ LEAVE对象
 }
 </pre>
 ===机构模块===
-====[GET]/compnays?limit=10&offset=0&count=true&phone=15659134888 获取机构列表====
+====[GET]/compnays?limit=10&offset=0&count=true&phone=15659134888&usrType=1 获取机构列表====
 *请求类型 GET
 *接口描述 获取机构列表
 *请求内容
 **phone:按手机号过滤
+**usrType:用户类型 1:学生 2：老师 3：后台用户
 *响应代码
 **200 操作成功
 *响应示例

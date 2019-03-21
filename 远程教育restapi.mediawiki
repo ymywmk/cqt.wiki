@@ -1315,8 +1315,8 @@ LEAVE对象
 *请求类型 GET
 *接口描述 获取机构列表
 *请求内容
-**phone:按手机号过滤
-**userType:用户类型 1:学生 2：老师 3：后台用户
+**phone:按手机号过滤 查询phone时，userType必填
+**userType:用户类型 1:学生 2：老师 3：后台用户 查询userType时，phone必填
 *响应代码
 **200 操作成功
 *响应示例

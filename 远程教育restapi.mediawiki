@@ -1311,7 +1311,7 @@ LEAVE对象
 }
 </pre>
 ===机构模块===
-====[GET]/compnays?limit=10&offset=0&count=true&phone=15659134888&usrType=1 获取机构列表====
+====[GET]/companys?limit=10&offset=0&count=true&phone=15659134888&usrType=1 获取机构列表====
 *请求类型 GET
 *接口描述 获取机构列表
 *请求内容

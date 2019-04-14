@@ -1553,6 +1553,52 @@ LEAVE对象
 
 }
 </pre>
+===课程管理模块===
+====[GET]/base_course_bases?courseName={courseName}&courseType={courseType}&companyId={companyId}&limit=10&offset=0&count=true 获取课程基础信息列表 ====
+*请求类型 GET
+*接口描述 特殊课程老师分配信息
+*url参数
+**courseName:课程名称
+*请求内容
+*响应代码
+**200 操作成功
+*响应示例
+<pre>
+{"count":10,
+"items":[{
+  "course_id":  "课程id",
+  "company_id": "归属公司",
+  "course_name" : "课程名称",
+  "english_name" : "课程英文名称",
+  "type" : "课程类别 0  默认，10 试听课,20 补课",
+  "belong_type": "课程类型",
+  "course_type" : "课程类别(1对1，1对4)",
+  "course_times":"课时",
+  "total_inventory": "剩余总库存",
+  "total_teacher_num": "剩余教师授课数",
+  "course_photo": "课程图片",
+  "course_introduce":"课程简介",
+  "students_num": "上课人数",
+  "course_price":"课程价格",
+  "promotional_price":"促销价格",
+  "course_mode": "开课模式(0自营，1共享)",
+  "show_mode" :"课程展示模式(0公开展示，1指定展示)",
+  "proxy_mode": "课程代理模式(0共同代理，1买断代理)",
+  "buyout_proxy_price" : "买断代理模式-买断代理价格",
+  "platform_percentage": "平台分配比例",
+  "share_percentage" :"分享者比例",
+  "proxy_percentage":"代理者比例",
+  "audit_status" : "审核状态(0审核中，1审核通过，-1审核不通过)",
+  "audit_remark": "审核批注",
+  "create_by":"创建人",
+  "create_date":"创建时间",
+  "update_by":"更新人",
+  "update_date":"更新时间",
+  "del_flag":"状态（1启动，0停用）"
+  },...
+  ]
+}
+</pre>
 == IM消息结构体 ==
 ===Protocal对象===
 <pre>

@@ -994,43 +994,7 @@ LEAVE对象
   ]
 }
 </pre>
-====[GET]/courses?courseName={courseName}&courseType={courseType}&courseTimes={courseTimes}&companyId={companyId}&limit=10&offset=0&count=true 获取课程列表 ====
-*请求类型 GET
-*接口描述 特殊课程老师分配信息
-*url参数
-**courseName:课程名称
-*请求内容
-*响应代码
-**200 操作成功
-*响应示例
-<pre>
-{"count":10,
-"items":[{
-  "courseId":"课程id",
-  "companyId":"归属公司",
-  "courseName":"课程名称",
-  "type":0 默认，10 试听课,20 补课",
-  "englishName":"",
-  "teacherNum":"教师授课数",
-  "inventory"："库存",
-  "promotionalPrice"："",
-  "coursePeriod":"课程时间段",
-  "courseTimes":"课时",
-  "belongType":"所属类别", --exam 应试类 speak 口语类 business 商务类
-  "coursePrice":"课程价格",
-  "courseType":"课程类型(1对1，1对4)",
-  "courseIntroduce":"课程简介",
-  "studentsNum":"上课人数",
-  "coursePhoto":"课程图片",
-  "createBy":"创建人",
-  "createDate":"创建时间",
-  "updateBy":"更新人",
-  "updateDate":"更新时间",
-  "delFlag":"状态（1启动，0停用）"
-  },...
-  ]
-}
-</pre>
+
 ====[POST]/orders 创建订单====
 *请求类型 POST
 *接口描述 创建订单
@@ -1793,6 +1757,44 @@ LEAVE对象
   "updateBy":"更新人",
   "updateDate":"更新时间",
   "delFlag":"状态（1启动，0停用）"   
+}
+</pre>
+
+====[GET]/courses?courseName={courseName}&courseType={courseType}&courseTimes={courseTimes}&companyId={companyId}&limit=10&offset=0&count=true 获取课程方案列表 ====
+*请求类型 GET
+*接口描述 获取课程方案列表
+*url参数
+**courseName:课程名称
+*请求内容
+*响应代码
+**200 操作成功
+*响应示例
+<pre>
+{"count":10,
+"items":[{
+  "courseId":"课程id",
+  "companyId":"归属公司",
+  "courseName":"课程名称",
+  "type":0 默认，10 试听课,20 补课",
+  "englishName":"",
+  "teacherNum":"教师授课数",
+  "inventory"："库存",
+  "promotionalPrice"："",
+  "coursePeriod":"课程时间段",
+  "courseTimes":"课时",
+  "belongType":"所属类别", --exam 应试类 speak 口语类 business 商务类
+  "coursePrice":"课程价格",
+  "courseType":"课程类型(1对1，1对4)",
+  "courseIntroduce":"课程简介",
+  "studentsNum":"上课人数",
+  "coursePhoto":"课程图片",
+  "createBy":"创建人",
+  "createDate":"创建时间",
+  "updateBy":"更新人",
+  "updateDate":"更新时间",
+  "delFlag":"状态（1启动，0停用）"
+  },...
+  ]
 }
 </pre>
 == IM消息结构体 ==

@@ -1975,7 +1975,7 @@ LEAVE对象
   }
 </pre>
 
-====[POST]/courses/{courseId}/actions/buy 课程代理 ====
+====[POST]/courses/{courseId}/proxys 课程代理 ====
 *请求类型 POST
 *接口描述 课程代理
 *请求内容
@@ -1995,7 +1995,7 @@ LEAVE对象
   }
 </pre>
 *响应代码
-**200 操作成功
+**201 操作成功
 *响应示例
 <pre>
 {
@@ -2012,6 +2012,27 @@ LEAVE对象
  "platform_percentage`:"平台分配比例"
 }
 
+====[DELETE]/courses/{courseId}/proxys 课程代理 ====
+*请求类型 POST
+*接口描述 课程代理
+*请求内容
+*响应代码
+**200 操作成功
+*响应示例
+<pre>
+{
+ "course_id`:"课程id",
+ "company_id`:"归属公司",
+ "proxy_company_id`:"代理机构ID",
+ "proxy_mode`:"代理模式(1共同代理，2买断代理)",
+ "publish_status:"代理状态(1已发布，0下架)",
+ "buyout_course_price`:"买断销售价格",
+ "buyout_promotional_price`:"买断促销价格",
+ "cost_price:"成本价",
+ "proxy_percentage`:"代理者比例",
+ "share_percentage`:"分享者比例",
+ "platform_percentage`:"平台分配比例"
+}
 </pre>
 == IM消息结构体 ==
 ===Protocal对象===

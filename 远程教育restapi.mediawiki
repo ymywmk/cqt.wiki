@@ -1811,11 +1811,11 @@ LEAVE对象
 *请求类型 GET
 *接口描述 获取课程方案列表
 *url参数
-**courseId=课程id
+**courseId:课程id
 **courseName:课程名称(废弃)
-**courseType=课程类型(废弃)
-**courseTimes=课时(废弃)
-**companyId=归属公司
+**courseType:课程类型(废弃)
+**courseTimes:课时(废弃)
+**companyId:归属公司
 *请求内容
 *响应代码
 **200 操作成功
@@ -1980,17 +1980,18 @@ LEAVE对象
 *请求内容
 <pre>
 {
- "course_id`:"课程id",
- "company_id`:"归属公司",
- "proxy_company_id`:"代理机构ID",
- "proxy_mode`:"代理模式(1共同代理，2买断代理)",
- "publish_status:"代理状态(1已发布，0下架)",
- "buyout_course_price`:"买断销售价格",
- "buyout_promotional_price`:"买断促销价格",
- "cost_price:"成本价",
- "proxy_percentage`:"代理者比例",
- "share_percentage`:"分享者比例",
- "platform_percentage`:"平台分配比例"
+ "proxyCourseId":"课程代理流水号",
+ "courseId`:"课程id",
+ "companyId`:"归属公司",
+ "proxyCompanyId`:"代理机构ID",
+ "proxyMode`:"代理模式(1共同代理，2买断代理)",
+ "publishStatus:"代理状态(1已发布，0下架)",
+ "buyoutCourse_price`:"买断销售价格",
+ "buyoutPromotional_price`:"买断促销价格",
+ "costPrice:"成本价",
+ "proxyPercentage`:"代理者比例",
+ "sharePercentage`:"分享者比例",
+ "platformPercentage`:"平台分配比例"
   }
 </pre>
 *响应代码
@@ -1998,17 +1999,18 @@ LEAVE对象
 *响应示例
 <pre>
 {
- "course_id`:"课程id",
- "company_id`:"归属公司",
- "proxy_company_id`:"代理机构ID",
- "proxy_mode`:"代理模式(1共同代理，2买断代理)",
- "publish_status:"代理状态(1已发布，0下架)",
- "buyout_course_price`:"买断销售价格",
- "buyout_promotional_price`:"买断促销价格",
- "cost_price:"成本价",
- "proxy_percentage`:"代理者比例",
- "share_percentage`:"分享者比例",
- "platform_percentage`:"平台分配比例"
+ "proxyCourseId":"课程代理流水号",
+ "courseId`:"课程id",
+ "companyId`:"归属公司",
+ "proxyCompanyId`:"代理机构ID",
+ "proxyMode`:"代理模式(1共同代理，2买断代理)",
+ "publishStatus:"代理状态(1已发布，0下架)",
+ "buyoutCourse_price`:"买断销售价格",
+ "buyoutPromotional_price`:"买断促销价格",
+ "costPrice:"成本价",
+ "proxyPercentage`:"代理者比例",
+ "sharePercentage`:"分享者比例",
+ "platformPercentage`:"平台分配比例"
 }
 </pre>
 ====[DELETE]/courses/{courseId}/proxys 取消课程代理 ====
@@ -2020,17 +2022,18 @@ LEAVE对象
 *响应示例
 <pre>
 {
- "course_id`:"课程id",
- "company_id`:"归属公司",
- "proxy_company_id`:"代理机构ID",
- "proxy_mode`:"代理模式(1共同代理，2买断代理)",
- "publish_status:"代理状态(1已发布，0下架)",
- "buyout_course_price`:"买断销售价格",
- "buyout_promotional_price`:"买断促销价格",
- "cost_price:"成本价",
- "proxy_percentage`:"代理者比例",
- "share_percentage`:"分享者比例",
- "platform_percentage`:"平台分配比例"
+ "proxyCourseId":"课程代理流水号",
+ "courseId`:"课程id",
+ "companyId`:"归属公司",
+ "proxyCompanyId`:"代理机构ID",
+ "proxyMode`:"代理模式(1共同代理，2买断代理)",
+ "publishStatus:"代理状态(1已发布，0下架)",
+ "buyoutCourse_price`:"买断销售价格",
+ "buyoutPromotional_price`:"买断促销价格",
+ "costPrice:"成本价",
+ "proxyPercentage`:"代理者比例",
+ "sharePercentage`:"分享者比例",
+ "platformPercentage`:"平台分配比例"
 }
 </pre>
 
@@ -2047,14 +2050,14 @@ LEAVE对象
  "courseId`:"课程id",
  "companyId`:"归属公司",
  "proxyCompanyId`:"代理机构ID",
- "proxy_mode`:"代理模式(1共同代理，2买断代理)",
- "publish_status:"代理状态(1已发布，0下架)",
- "buyout_course_price`:"买断销售价格",
- "buyout_promotional_price`:"买断促销价格",
- "cost_price:"成本价",
- "proxy_percentage`:"代理者比例",
- "share_percentage`:"分享者比例",
- "platform_percentage`:"平台分配比例"
+ "proxyMode`:"代理模式(1共同代理，2买断代理)",
+ "publishStatus:"代理状态(1已发布，0下架)",
+ "buyoutCourse_price`:"买断销售价格",
+ "buyoutPromotional_price`:"买断促销价格",
+ "costPrice:"成本价",
+ "proxyPercentage`:"代理者比例",
+ "sharePercentage`:"分享者比例",
+ "platformPercentage`:"平台分配比例"
 }
 </pre>
 
@@ -2064,18 +2067,15 @@ LEAVE对象
 *请求内容
 <pre>
 {
- "proxyCourseId":"课程代理流水号",
- "courseId`:"课程id",
- "companyId`:"归属公司",
  "proxyCompanyId`:"代理机构ID",
- "proxy_mode`:"代理模式(1共同代理，2买断代理)",
- "publish_status:"代理状态(1已发布，0下架)",
- "buyout_course_price`:"买断销售价格",
- "buyout_promotional_price`:"买断促销价格",
- "cost_price:"成本价",
- "proxy_percentage`:"代理者比例",
- "share_percentage`:"分享者比例",
- "platform_percentage`:"平台分配比例"
+ "proxyMode`:"代理模式(1共同代理，2买断代理)",
+ "publishStatus:"代理状态(1已发布，0下架)",
+ "buyoutCourse_price`:"买断销售价格",
+ "buyoutPromotional_price`:"买断促销价格",
+ "costPrice:"成本价",
+ "proxyPercentage`:"代理者比例",
+ "sharePercentage`:"分享者比例",
+ "platformPercentage`:"平台分配比例"
 }
 </pre>
 *响应代码
@@ -2087,14 +2087,14 @@ LEAVE对象
  "courseId`:"课程id",
  "companyId`:"归属公司",
  "proxyCompanyId`:"代理机构ID",
- "proxy_mode`:"代理模式(1共同代理，2买断代理)",
- "publish_status:"代理状态(1已发布，0下架)",
- "buyout_course_price`:"买断销售价格",
- "buyout_promotional_price`:"买断促销价格",
- "cost_price:"成本价",
- "proxy_percentage`:"代理者比例",
- "share_percentage`:"分享者比例",
- "platform_percentage`:"平台分配比例"
+ "proxyMode`:"代理模式(1共同代理，2买断代理)",
+ "publishStatus:"代理状态(1已发布，0下架)",
+ "buyoutCourse_price`:"买断销售价格",
+ "buyoutPromotional_price`:"买断促销价格",
+ "costPrice:"成本价",
+ "proxyPercentage`:"代理者比例",
+ "sharePercentage`:"分享者比例",
+ "platformPercentage`:"平台分配比例"
 }
 </pre>
 == IM消息结构体 ==

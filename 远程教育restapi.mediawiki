@@ -1760,11 +1760,15 @@ LEAVE对象
 }
 </pre>
 
-====[GET]/courses?courseName={courseName}&courseType={courseType}&courseTimes={courseTimes}&companyId={companyId}&limit=10&offset=0&count=true 获取课程方案列表 ====
+====[GET]/courses?courseId={courseId}&courseName={courseName}&courseType={courseType}&courseTimes={courseTimes}&companyId={companyId}&limit=10&offset=0&count=true 获取课程方案列表 ====
 *请求类型 GET
 *接口描述 获取课程方案列表
 *url参数
-**courseName:课程名称
+**courseId=课程id
+**courseName:课程名称(废弃)
+**courseType=课程类型(废弃)
+**courseTimes=课时(废弃)
+**companyId=归属公司
 *请求内容
 *响应代码
 **200 操作成功
@@ -1772,22 +1776,14 @@ LEAVE对象
 <pre>
 {"count":10,
 "items":[{
-  "courseId":"课程id",
-  "companyId":"归属公司",
-  "courseName":"课程名称",
-  "type":0 默认，10 试听课,20 补课",
-  "englishName":"",
-  "teacherNum":"教师授课数",
-  "inventory"："库存",
-  "promotionalPrice"："",
+  "planId" : "方案id",
+  "courseId" : "课程id",
+  "companyId" :"归属公司",
+  "teacherNum" :"教师授课数",
+  "inventory" : "库存",
+  "promotionalPrice":NULL,
   "coursePeriod":"课程时间段",
-  "courseTimes":"课时",
-  "belongType":"所属类别", --exam 应试类 speak 口语类 business 商务类
-  "coursePrice":"课程价格",
-  "courseType":"课程类型(1对1，1对4)",
-  "courseIntroduce":"课程简介",
-  "studentsNum":"上课人数",
-  "coursePhoto":"课程图片",
+  "coursePrice": "课程价格",
   "createBy":"创建人",
   "createDate":"创建时间",
   "updateBy":"更新人",
@@ -1796,6 +1792,139 @@ LEAVE对象
   },...
   ]
 }
+</pre>
+
+====[POST]/courses 创建课程方案列表 ====
+*请求类型 POST
+*接口描述 创建课程方案列表
+*url参数
+*请求内容
+<pre>
+{
+  "courseId" : "课程id",
+  "companyId" :"归属公司",
+  "teacherNum" :"教师授课数",
+  "inventory" : "库存",
+  "promotionalPrice":NULL,
+  "coursePeriod":"课程时间段",
+  "coursePrice": "课程价格",
+  "createBy":"创建人",
+  "createDate":"创建时间",
+  "updateBy":"更新人",
+  "updateDate":"更新时间"
+  }
+</pre>
+*响应代码
+**201 操作成功
+*响应示例
+<pre>
+{
+  "planId" : "方案id",
+  "courseId" : "课程id",
+  "companyId" :"归属公司",
+  "teacherNum" :"教师授课数",
+  "inventory" : "库存",
+  "promotionalPrice":NULL,
+  "coursePeriod":"课程时间段",
+  "coursePrice": "课程价格",
+  "createBy":"创建人",
+  "createDate":"创建时间",
+  "updateBy":"更新人",
+  "updateDate":"更新时间",
+  "delFlag":"状态（1启动，0停用）"
+  }
+</pre>
+
+====[PATCH]/courses/{planId} 修改课程方案列表 ====
+*请求类型 PATCH
+*接口描述 修改课程方案列表
+*url参数
+*请求内容
+<pre>
+{
+  "teacherNum" :"教师授课数",
+  "inventory" : "库存",
+  "promotionalPrice":"促销价格",
+  "coursePeriod":"课程时间段",
+  "coursePrice": "课程价格",
+  "createBy":"创建人",
+  "createDate":"创建时间",
+  "updateBy":"更新人",
+  "updateDate":"更新时间",
+  "delFlag":"状态（1启动，0停用）"
+  }
+</pre>
+*响应代码
+**200 操作成功
+*响应示例
+<pre>
+{
+  "planId" : "方案id",
+  "courseId" : "课程id",
+  "companyId" :"归属公司",
+  "teacherNum" :"教师授课数",
+  "inventory" : "库存",
+  "promotionalPrice":NULL,
+  "coursePeriod":"课程时间段",
+  "coursePrice": "课程价格",
+  "createBy":"创建人",
+  "createDate":"创建时间",
+  "updateBy":"更新人",
+  "updateDate":"更新时间",
+  "delFlag":"状态（1启动，0停用）"
+  }
+</pre>
+
+====[DELETE]/courses/{planId} 删除课程方案 ====
+*请求类型 DELETE
+*接口描述 删除课程方案
+*url参数
+*请求内容
+*响应代码
+**200 操作成功
+*响应示例
+<pre>
+{
+  "planId" : "方案id",
+  "courseId" : "课程id",
+  "companyId" :"归属公司",
+  "teacherNum" :"教师授课数",
+  "inventory" : "库存",
+  "promotionalPrice":NULL,
+  "coursePeriod":"课程时间段",
+  "coursePrice": "课程价格",
+  "createBy":"创建人",
+  "createDate":"创建时间",
+  "updateBy":"更新人",
+  "updateDate":"更新时间",
+  "delFlag":"状态（1启动，0停用）"
+  }
+</pre>
+
+====[GET]/courses/{planId} 获取课程方案详情 ====
+*请求类型 GET
+*接口描述 获取课程方案详情
+*url参数
+*请求内容
+*响应代码
+**200 操作成功
+*响应示例
+<pre>
+{
+  "planId" : "方案id",
+  "courseId" : "课程id",
+  "companyId" :"归属公司",
+  "teacherNum" :"教师授课数",
+  "inventory" : "库存",
+  "promotionalPrice":NULL,
+  "coursePeriod":"课程时间段",
+  "coursePrice": "课程价格",
+  "createBy":"创建人",
+  "createDate":"创建时间",
+  "updateBy":"更新人",
+  "updateDate":"更新时间",
+  "delFlag":"状态（1启动，0停用）"
+  }
 </pre>
 == IM消息结构体 ==
 ===Protocal对象===

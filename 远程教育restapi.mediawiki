@@ -1518,7 +1518,7 @@ LEAVE对象
 }
 </pre>
 ===课程管理模块===
-====[GET]/course_bases?courseName={courseName}&courseType={courseType}&companyId={companyId}&limit=10&offset=0&count=true&auditStatus={auditStatus}&courseMode={courseMode}&showMode={showMode}&belongType={belongType}&proxyMode={proxyMode} 获取课程基础信息列表 ====
+====[GET]/course_bases?courseName={courseName}&courseType={courseType}&companyId={companyId}&limit=10&offset=0&count=true&auditStatus={auditStatus}&courseMode={courseMode}&showMode={showMode}&belongType={belongType}&proxyMode={proxyMode}&proxyCompanyId={proxyCompanyId} 获取课程基础信息列表 ====
 *请求类型 GET
 *接口描述 特殊课程老师分配信息
 *url参数

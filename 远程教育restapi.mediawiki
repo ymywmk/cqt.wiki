@@ -1559,16 +1559,16 @@ LEAVE对象
 *接口描述 特殊课程老师分配信息
 *url参数
 **courseName:课程名称
-**courseType=课程类别(1对1，1对4)
-**companyId=归属公司
-**limit=10
-**offset=0
-**count=true
-**auditStatus=审核状态(0审核中，1审核通过，-1审核不通过)
-**courseMode=开课模式(0自营，1共享)
-**showMode=课程展示模式(0公开展示，1指定展示)
-**belongType=课程类型
-**proxyMode=课程代理模式(0共同代理，1买断代理)
+**courseType:课程类别(1对1，1对4)
+**companyId:归属公司
+**limit:10
+**offset:0
+**count:true
+**auditStatus:审核状态(0审核中，1审核通过，-1审核不通过)
+**courseMode:开课模式(0自营，1共享)
+**showMode:课程展示模式(0公开展示，1指定展示)
+**belongType:课程类型
+**proxyMode:课程代理模式(0共同代理，1买断代理)
 *请求内容
 *响应代码
 **200 操作成功

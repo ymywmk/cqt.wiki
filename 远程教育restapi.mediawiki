@@ -1607,7 +1607,13 @@ LEAVE对象
   "createDate":"创建时间",
   "updateBy":"更新人",
   "updateDate":"更新时间",
-  "delFlag":"状态（1启动，0停用）"
+  "delFlag":"状态（1启动，0停用）"，
+  "items":[{
+    "planId" : "方案id",
+    "teacherNum" :"教师授课数",
+    "coursePeriod":"课程时间段"
+  },...
+  ]
 }
 </pre>
 *响应代码

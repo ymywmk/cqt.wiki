@@ -1610,6 +1610,150 @@ LEAVE对象
   ]
 }
 </pre>
+====[POST]/course_bases 创建课程基础信息====
+*请求类型 POST
+*接口描述 创建课程基础信息
+*请求参数
+<pre>
+{
+  "companyId": "归属公司",
+  "courseName" : "课程名称",
+  "englishName" : "课程英文名称",
+  "type" : "课程类别 0  默认，10 试听课,20 补课",
+  "belongType": "课程类型",
+  "courseType" : "课程类别(1对1，1对4)",
+  "courseTimes":"课时",
+  "totalInventory": "剩余总库存",
+  "totalTeacherNum": "剩余教师授课数",
+  "coursePhoto": "课程图片",
+  "courseIntroduce":"课程简介",
+  "studentsNum": "上课人数",
+  "coursePrice":"课程价格",
+  "promotionalPrice":"促销价格",
+  "courseMode": "开课模式(0自营，1共享)",
+  "showMode" :"课程展示模式(0公开展示，1指定展示)",
+  "proxyMode": "课程代理模式(0共同代理，1买断代理)",
+  "buyoutProxyPrice" : "买断代理模式-买断代理价格",
+  "platformPercentage": "平台分配比例",
+  "sharePercentage" :"分享者比例",
+  "proxyPercentage":"代理者比例",
+  "auditStatus" : "审核状态(0审核中，1审核通过，-1审核不通过)",
+  "auditRemark": "审核批注",
+  "createBy":"创建人",
+  "createDate":"创建时间",
+  "updateBy":"更新人",
+  "updateDate":"更新时间",
+  "delFlag":"状态（1启动，0停用）"
+}
+</pre>
+*响应代码
+**201 操作成功
+*响应示例
+<pre>
+{
+  "courseId":  "课程id",
+  "companyId": "归属公司",
+  "courseName" : "课程名称",
+  "englishName" : "课程英文名称",
+  "type" : "课程类别 0  默认，10 试听课,20 补课",
+  "belongType": "课程类型",
+  "courseType" : "课程类别(1对1，1对4)",
+  "courseTimes":"课时",
+  "totalInventory": "剩余总库存",
+  "totalTeacherNum": "剩余教师授课数",
+  "coursePhoto": "课程图片",
+  "courseIntroduce":"课程简介",
+  "studentsNum": "上课人数",
+  "coursePrice":"课程价格",
+  "promotionalPrice":"促销价格",
+  "courseMode": "开课模式(0自营，1共享)",
+  "showMode" :"课程展示模式(0公开展示，1指定展示)",
+  "proxyMode": "课程代理模式(0共同代理，1买断代理)",
+  "buyoutProxyPrice" : "买断代理模式-买断代理价格",
+  "platformPercentage": "平台分配比例",
+  "sharePercentage" :"分享者比例",
+  "proxyPercentage":"代理者比例",
+  "auditStatus" : "审核状态(0审核中，1审核通过，-1审核不通过)",
+  "auditRemark": "审核批注",
+  "createBy":"创建人",
+  "createDate":"创建时间",
+  "updateBy":"更新人",
+  "updateDate":"更新时间",
+  "delFlag":"状态（1启动，0停用）"   
+}
+</pre>
+====[PATCH]/course_bases 修改课程基础信息====
+*请求类型 PATCH
+*接口描述 修改课程基础信息
+*请求参数
+<pre>
+{
+  "companyId": "归属公司",
+  "courseName" : "课程名称",
+  "englishName" : "课程英文名称",
+  "type" : "课程类别 0  默认，10 试听课,20 补课",
+  "belongType": "课程类型",
+  "courseType" : "课程类别(1对1，1对4)",
+  "courseTimes":"课时",
+  "totalInventory": "剩余总库存",
+  "totalTeacherNum": "剩余教师授课数",
+  "coursePhoto": "课程图片",
+  "courseIntroduce":"课程简介",
+  "studentsNum": "上课人数",
+  "coursePrice":"课程价格",
+  "promotionalPrice":"促销价格",
+  "courseMode": "开课模式(0自营，1共享)",
+  "showMode" :"课程展示模式(0公开展示，1指定展示)",
+  "proxyMode": "课程代理模式(0共同代理，1买断代理)",
+  "buyoutProxyPrice" : "买断代理模式-买断代理价格",
+  "platformPercentage": "平台分配比例",
+  "sharePercentage" :"分享者比例",
+  "proxyPercentage":"代理者比例",
+  "auditStatus" : "审核状态(0审核中，1审核通过，-1审核不通过)",
+  "auditRemark": "审核批注",
+  "createBy":"创建人",
+  "createDate":"创建时间",
+  "updateBy":"更新人",
+  "updateDate":"更新时间",
+  "delFlag":"状态（1启动，0停用）"
+}
+</pre>
+*响应代码
+**200 操作成功
+*响应示例
+<pre>
+{
+  "courseId":  "课程id",
+  "companyId": "归属公司",
+  "courseName" : "课程名称",
+  "englishName" : "课程英文名称",
+  "type" : "课程类别 0  默认，10 试听课,20 补课",
+  "belongType": "课程类型",
+  "courseType" : "课程类别(1对1，1对4)",
+  "courseTimes":"课时",
+  "totalInventory": "剩余总库存",
+  "totalTeacherNum": "剩余教师授课数",
+  "coursePhoto": "课程图片",
+  "courseIntroduce":"课程简介",
+  "studentsNum": "上课人数",
+  "coursePrice":"课程价格",
+  "promotionalPrice":"促销价格",
+  "courseMode": "开课模式(0自营，1共享)",
+  "showMode" :"课程展示模式(0公开展示，1指定展示)",
+  "proxyMode": "课程代理模式(0共同代理，1买断代理)",
+  "buyoutProxyPrice" : "买断代理模式-买断代理价格",
+  "platformPercentage": "平台分配比例",
+  "sharePercentage" :"分享者比例",
+  "proxyPercentage":"代理者比例",
+  "auditStatus" : "审核状态(0审核中，1审核通过，-1审核不通过)",
+  "auditRemark": "审核批注",
+  "createBy":"创建人",
+  "createDate":"创建时间",
+  "updateBy":"更新人",
+  "updateDate":"更新时间",
+  "delFlag":"状态（1启动，0停用）"   
+}
+</pre>
 == IM消息结构体 ==
 ===Protocal对象===
 <pre>

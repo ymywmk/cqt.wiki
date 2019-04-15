@@ -2058,6 +2058,46 @@ LEAVE对象
  "platform_percentage`:"平台分配比例"
 }
 </pre>
+
+====[PATCH]/courses/{courseId}/proxys/{proxyCourseId} 修改课程的代理 ====
+*请求类型 PATCH
+*接口描述 修改课程的代理
+*请求内容
+<pre>
+{
+ "proxyCourseId":"课程代理流水号",
+ "courseId`:"课程id",
+ "companyId`:"归属公司",
+ "proxyCompanyId`:"代理机构ID",
+ "proxy_mode`:"代理模式(1共同代理，2买断代理)",
+ "publish_status:"代理状态(1已发布，0下架)",
+ "buyout_course_price`:"买断销售价格",
+ "buyout_promotional_price`:"买断促销价格",
+ "cost_price:"成本价",
+ "proxy_percentage`:"代理者比例",
+ "share_percentage`:"分享者比例",
+ "platform_percentage`:"平台分配比例"
+}
+</pre>
+*响应代码
+**200 操作成功
+*响应示例
+<pre>
+{
+ "proxyCourseId":"课程代理流水号",
+ "courseId`:"课程id",
+ "companyId`:"归属公司",
+ "proxyCompanyId`:"代理机构ID",
+ "proxy_mode`:"代理模式(1共同代理，2买断代理)",
+ "publish_status:"代理状态(1已发布，0下架)",
+ "buyout_course_price`:"买断销售价格",
+ "buyout_promotional_price`:"买断促销价格",
+ "cost_price:"成本价",
+ "proxy_percentage`:"代理者比例",
+ "share_percentage`:"分享者比例",
+ "platform_percentage`:"平台分配比例"
+}
+</pre>
 == IM消息结构体 ==
 ===Protocal对象===
 <pre>

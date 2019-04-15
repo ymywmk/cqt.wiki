@@ -1807,7 +1807,6 @@ LEAVE对象
   "delFlag":"状态（1启动，0停用）"   
 }
 </pre>
-
 ====[GET]/courses?courseId={courseId}&courseName={courseName}&courseType={courseType}&courseTimes={courseTimes}&companyId={companyId}&limit=10&offset=0&count=true 获取课程方案列表 ====
 *请求类型 GET
 *接口描述 获取课程方案列表
@@ -2011,7 +2010,7 @@ LEAVE对象
  "share_percentage`:"分享者比例",
  "platform_percentage`:"平台分配比例"
 }
-
+</pre>
 ====[DELETE]/courses/{courseId}/proxys 取消课程代理 ====
 *请求类型 DELETE
 *接口描述 取消课程代理

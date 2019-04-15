@@ -2012,9 +2012,9 @@ LEAVE对象
  "platform_percentage`:"平台分配比例"
 }
 
-====[DELETE]/courses/{courseId}/proxys 课程代理 ====
-*请求类型 POST
-*接口描述 课程代理
+====[DELETE]/courses/{courseId}/proxys 取消课程代理 ====
+*请求类型 DELETE
+*接口描述 取消课程代理
 *请求内容
 *响应代码
 **200 操作成功
@@ -2024,6 +2024,30 @@ LEAVE对象
  "course_id`:"课程id",
  "company_id`:"归属公司",
  "proxy_company_id`:"代理机构ID",
+ "proxy_mode`:"代理模式(1共同代理，2买断代理)",
+ "publish_status:"代理状态(1已发布，0下架)",
+ "buyout_course_price`:"买断销售价格",
+ "buyout_promotional_price`:"买断促销价格",
+ "cost_price:"成本价",
+ "proxy_percentage`:"代理者比例",
+ "share_percentage`:"分享者比例",
+ "platform_percentage`:"平台分配比例"
+}
+</pre>
+
+====[GET]/courses/{courseId}/proxys 获取课程的代理 ====
+*请求类型 GET
+*接口描述 获取课程的代理
+*请求内容
+*响应代码
+**200 操作成功
+*响应示例
+<pre>
+{
+ "proxyCourseId":"课程代理流水号",
+ "courseId`:"课程id",
+ "companyId`:"归属公司",
+ "proxyCompanyId`:"代理机构ID",
  "proxy_mode`:"代理模式(1共同代理，2买断代理)",
  "publish_status:"代理状态(1已发布，0下架)",
  "buyout_course_price`:"买断销售价格",

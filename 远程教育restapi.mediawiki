@@ -2031,7 +2031,7 @@ LEAVE对象
 }
 </pre>
 
-====[GET]/proxys/{proxyCompanyId}/courses 获取代理课程列表 ====
+====[GET]/proxys/courses?proxyCompanyId={proxyCompanyId} 获取代理课程列表 ====
 *请求类型 GET
 *接口描述 获取课程的代理
 *请求内容

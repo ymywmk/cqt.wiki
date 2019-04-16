@@ -1841,7 +1841,7 @@ LEAVE对象
 }
 </pre>
 
-====[POST]/courses 创建课程方案列表 ====
+====[POST]/courses 创建课程方案====
 *请求类型 POST
 *接口描述 创建课程方案列表
 *url参数
@@ -1882,7 +1882,7 @@ LEAVE对象
   }
 </pre>
 
-====[PATCH]/courses/{planId} 修改课程方案列表 ====
+====[PATCH]/courses/{planId} 修改课程方案 ====
 *请求类型 PATCH
 *接口描述 修改课程方案列表
 *url参数
@@ -1974,24 +1974,18 @@ LEAVE对象
   }
 </pre>
 
-====[POST]/courses/{courseId}/proxys 课程代理 ====
+====[POST]proxys/courses 课程代理 ====
 *请求类型 POST
 *接口描述 课程代理
 *请求内容
 <pre>
 {
- "proxyCourseId":"课程代理流水号",
  "courseId`:"课程id",
- "companyId`:"归属公司",
  "proxyCompanyId`:"代理机构ID",
  "proxyMode`:"代理模式(1共同代理，2买断代理)",
- "publishStatus:"代理状态(1已发布，0下架)",
  "buyoutCourse_price`:"买断销售价格",
  "buyoutPromotional_price`:"买断促销价格",
- "costPrice:"成本价",
- "proxyPercentage`:"代理者比例",
- "sharePercentage`:"分享者比例",
- "platformPercentage`:"平台分配比例"
+ "costPrice:"成本价"
   }
 </pre>
 *响应代码
@@ -2013,7 +2007,7 @@ LEAVE对象
  "platformPercentage`:"平台分配比例"
 }
 </pre>
-====[DELETE]/courses/{courseId}/proxys 取消课程代理 ====
+====[DELETE]/proxys/courses/{courseId} 取消课程代理 ====
 *请求类型 DELETE
 *接口描述 取消课程代理
 *请求内容
@@ -2037,7 +2031,7 @@ LEAVE对象
 }
 </pre>
 
-====[GET]/courses/{courseId}/proxys 获取课程的代理 ====
+====[GET]/proxys/{proxyCompanyId}/courses 获取代理课程列表 ====
 *请求类型 GET
 *接口描述 获取课程的代理
 *请求内容
@@ -2061,7 +2055,30 @@ LEAVE对象
 }
 </pre>
 
-====[PATCH]/courses/{courseId}/proxys/{proxyCourseId} 修改课程的代理 ====
+====[GET]/proxys/courses/{proxyCourseId} 获取代理课程详情 ====
+*请求类型 GET
+*接口描述 获取课程的代理
+*请求内容
+*响应代码
+**200 操作成功
+*响应示例
+<pre>
+{
+ "proxyCourseId":"课程代理流水号",
+ "courseId`:"课程id",
+ "companyId`:"归属公司",
+ "proxyCompanyId`:"代理机构ID",
+ "proxyMode`:"代理模式(1共同代理，2买断代理)",
+ "publishStatus:"代理状态(1已发布，0下架)",
+ "buyoutCourse_price`:"买断销售价格",
+ "buyoutPromotional_price`:"买断促销价格",
+ "costPrice:"成本价",
+ "proxyPercentage`:"代理者比例",
+ "sharePercentage`:"分享者比例",
+ "platformPercentage`:"平台分配比例"
+}
+</pre>
+====[PATCH]/proxys/courses/{proxyCourseId} 修改课程的代理 ====
 *请求类型 PATCH
 *接口描述 修改课程的代理
 *请求内容

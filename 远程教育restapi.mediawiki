@@ -1974,7 +1974,7 @@ LEAVE对象
   }
 </pre>
 ===课程代理模块===
-====[POST]proxys/courses 课程代理 ====
+====[POST]proxy_courses 课程代理 ====
 *请求类型 POST
 *接口描述 课程代理
 *请求内容
@@ -2031,7 +2031,7 @@ LEAVE对象
 }
 </pre>
 
-====[GET]/proxys/courses?proxyCompanyId={proxyCompanyId} 获取代理课程列表 ====
+====[GET]/proxy_courses?proxyCompanyId={proxyCompanyId} 获取代理课程列表 ====
 *请求类型 GET
 *接口描述 获取课程的代理
 *请求内容
@@ -2055,7 +2055,7 @@ LEAVE对象
 }
 </pre>
 
-====[GET]/proxys/courses/{proxyCourseId} 获取代理课程详情 ====
+====[GET]/proxy_courses/{proxyCourseId} 获取代理课程详情 ====
 *请求类型 GET
 *接口描述 获取课程的代理
 *请求内容
@@ -2078,7 +2078,7 @@ LEAVE对象
  "platformPercentage`:"平台分配比例"
 }
 </pre>
-====[PATCH]/proxys/courses/{proxyCourseId} 修改课程的代理 ====
+====[PATCH]/proxy_courses/{proxyCourseId} 修改课程的代理 ====
 *请求类型 PATCH
 *接口描述 修改课程的代理
 *请求内容

@@ -2078,7 +2078,7 @@ LEAVE对象
  "platformPercentage`:"平台分配比例"
 }
 </pre>
-====[PATCH]/proxy_courses/{proxyCourseId} 修改课程的代理 ====
+====<s>[PATCH]/proxy_courses/{proxyCourseId} 修改课程的代理</s> ====
 *请求类型 PATCH
 *接口描述 修改课程的代理
 *请求内容

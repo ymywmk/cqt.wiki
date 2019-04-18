@@ -2007,7 +2007,7 @@ LEAVE对象
  "platformPercentage":"平台分配比例"
 }
 </pre>
-====[DELETE]/proxy_courses/proxyCourseId 取消课程代理 ====
+====[DELETE]/proxy_courses/{proxyCourseId} 取消课程代理 ====
 *请求类型 DELETE
 *接口描述 取消课程代理
 *请求内容

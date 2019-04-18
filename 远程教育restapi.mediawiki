@@ -1980,13 +1980,13 @@ LEAVE对象
 *请求内容
 <pre>
 {
- "courseId`:"课程id",
- "proxyCompanyId`:"代理机构ID",
- "proxyMode`:"代理模式(1共同代理，2买断代理)",
- "buyoutCourse_price`:"买断销售价格",
- "buyoutPromotional_price`:"买断促销价格",
- "costPrice:"成本价"
-  }
+ "courseId":"课程id",
+ "proxyCompanyId":"代理机构ID",
+ "proxyMode":"代理模式(1共同代理，2买断代理)",
+ "buyoutCoursePrice":"买断销售价格",
+ "buyoutPromotionalPrice":"买断促销价格",
+ "costPrice":"成本价"
+}
 </pre>
 *响应代码
 **201 操作成功
@@ -1994,17 +1994,17 @@ LEAVE对象
 <pre>
 {
  "proxyCourseId":"课程代理流水号",
- "courseId`:"课程id",
- "companyId`:"归属公司",
- "proxyCompanyId`:"代理机构ID",
- "proxyMode`:"代理模式(1共同代理，2买断代理)",
- "publishStatus:"代理状态(1已发布，0下架)",
- "buyoutCourse_price`:"买断销售价格",
- "buyoutPromotional_price`:"买断促销价格",
- "costPrice:"成本价",
- "proxyPercentage`:"代理者比例",
- "sharePercentage`:"分享者比例",
- "platformPercentage`:"平台分配比例"
+ "courseId":"课程id",
+ "companyId":"归属公司",
+ "proxyCompanyId":"代理机构ID",
+ "proxyMode":"代理模式(1共同代理，2买断代理)",
+ "publishStatus":"代理状态(1已发布，0下架)",
+ "buyoutCoursePrice":"买断销售价格",
+ "buyoutPromotionalPrice":"买断促销价格",
+ "costPrice":"成本价",
+ "proxyPercentage":"代理者比例",
+ "sharePercentage":"分享者比例",
+ "platformPercentage":"平台分配比例"
 }
 </pre>
 ====[DELETE]/proxys/courses/{courseId} 取消课程代理 ====
@@ -2017,17 +2017,17 @@ LEAVE对象
 <pre>
 {
  "proxyCourseId":"课程代理流水号",
- "courseId`:"课程id",
- "companyId`:"归属公司",
- "proxyCompanyId`:"代理机构ID",
- "proxyMode`:"代理模式(1共同代理，2买断代理)",
- "publishStatus:"代理状态(1已发布，0下架)",
- "buyoutCourse_price`:"买断销售价格",
- "buyoutPromotional_price`:"买断促销价格",
- "costPrice:"成本价",
- "proxyPercentage`:"代理者比例",
- "sharePercentage`:"分享者比例",
- "platformPercentage`:"平台分配比例"
+ "courseId":"课程id",
+ "companyId":"归属公司",
+ "proxyCompanyId":"代理机构ID",
+ "proxyMode":"代理模式(1共同代理，2买断代理)",
+ "publishStatus":"代理状态(1已发布，0下架)",
+ "buyoutCoursePrice":"买断销售价格",
+ "buyoutPromotionalPrice":"买断促销价格",
+ "costPrice":"成本价",
+ "proxyPercentage":"代理者比例",
+ "sharePercentage":"分享者比例",
+ "platformPercentage":"平台分配比例"
 }
 </pre>
 
@@ -2046,8 +2046,8 @@ LEAVE对象
  "proxyCompanyId`:"代理机构ID",
  "proxyMode`:"代理模式(1共同代理，2买断代理)",
  "publishStatus:"代理状态(1已发布，0下架)",
- "buyoutCourse_price`:"买断销售价格",
- "buyoutPromotional_price`:"买断促销价格",
+ "buyoutCoursePrice`:"买断销售价格",
+ "buyoutPromotionalPrice`:"买断促销价格",
  "costPrice:"成本价",
  "proxyPercentage`:"代理者比例",
  "sharePercentage`:"分享者比例",
@@ -2070,8 +2070,8 @@ LEAVE对象
  "proxyCompanyId`:"代理机构ID",
  "proxyMode`:"代理模式(1共同代理，2买断代理)",
  "publishStatus:"代理状态(1已发布，0下架)",
- "buyoutCourse_price`:"买断销售价格",
- "buyoutPromotional_price`:"买断促销价格",
+ "buyoutCoursePrice`:"买断销售价格",
+ "buyoutPromotionalPrice`:"买断促销价格",
  "costPrice:"成本价",
  "proxyPercentage`:"代理者比例",
  "sharePercentage`:"分享者比例",

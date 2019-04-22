@@ -1984,8 +1984,7 @@ LEAVE对象
  "proxyCompanyId":"代理机构ID",
  "proxyMode":"代理模式(1共同代理，2买断代理)",
  "buyoutCoursePrice":"买断销售价格",
- "buyoutPromotionalPrice":"买断促销价格",
- "costPrice":"成本价"
+ "buyoutPromotionalPrice":"买断促销价格"
 }
 </pre>
 *响应代码

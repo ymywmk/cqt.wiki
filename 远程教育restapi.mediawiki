@@ -1438,6 +1438,171 @@ LEAVE对象
         },...]
 }
 </pre>
+====[GET]/order_refunds?refundStateIn={refundStateIn}&customerId={customerId}&courseName={courseName}&companyId={companyId}&limit=10&offset=0&count=true 获取退款列表(v2.2.0版本调整)====
+*请求类型 GET
+*接口描述 获取退款列表
+*请求内容
+**refundStateIn:退款状态列表 格式为 90,100,110，...  退款状态（90 退款中 ，100 已退款，110 退款失败 ，120 撤销退款 ）
+*响应代码
+**200 操作成功
+*响应示例
+<pre>
+{
+"count":10
+"items":[
+{
+		"refundId": "20190430144254695",
+		"orderId": "b37c2cf1b8b246c8bfdd1e903c20c154",
+		"refundState": "90",
+		"orderState": "2",
+		"refundReason": "1",
+		"delFlag": "1",
+		"refundMoney": "1",
+		"refundRemark": "",
+		"refundImg": "",
+		"checkReason": "",
+		"createBy": "a565f6ab7f8c4c8390df05818cf17031",
+		"createDate": "2019-04-30T06:42:54.000+0000",
+		"updateBy": "a565f6ab7f8c4c8390df05818cf17031",
+		"updateDate": "2019-04-30T06:43:00.000+0000",
+		"overDate": "2019-05-03 14:42:53.0",
+		"companyId": "d434b0cffa35491bb6b1b59d9b1de1df",
+		"eduCourseBase": {
+			"courseId": "31fd401f5d1b11e9aad90200032434a8",
+			"companyId": "",
+			"courseName": "",
+			"englishName": "",
+			"type": 0,
+			"belongType": "",
+			"courseType": "",
+			"courseTimes": 1,
+			"totalInventory": "",
+			"coursePhoto": "6e3f2b7838f94391962be301902c0628",
+			"courseIntroduce": "",
+			"studentsNum": "",
+			"coursePrice": "0.01",
+			"promotionalPrice": "",
+			"courseMode": "",
+			"showMode": "",
+			"proxyMode": "",
+			"buyoutProxyPrice": "",
+			"platformPercentage": "",
+			"sharePercentage": "",
+			"proxyPercentage": "",
+			"auditStatus": "",
+			"auditRemark": "",
+			"create_By": "",
+			"createDate": "",
+			"updateBy": "",
+			"updateDate": "",
+			"delFlag": "",
+			"publishStatus": "",
+			"totalTeacherNum": "",
+			"items": "",
+			"companyName": "",
+			"classType": ""
+		},
+		"eduCourse": {
+			"planId": "ff80808169e1d0970169e253d9eb0014",
+			"courseId": "31fd401f5d1b11e9aad90200032434a8",
+			"companyId": "",
+			"teacherNum": "",
+			"inventory": "",
+			"promotionalPrice": "",
+			"coursePeriod": "",
+			"coursePrice": "0.01",
+			"createBy": "",
+			"createDate": "",
+			"updateBy": "",
+			"updateDate": "",
+			"delFlag": ""
+		},
+		"eduClass": {
+			"classId": "",
+			"teacherId": "",
+			"courseId": "",
+			"totalCourseTimes": "",
+			"overCourseTimes": "",
+			"createBy": "",
+			"createDate": "",
+			"updateBy": "",
+			"updateDate": "",
+			"delFlag": "",
+			"beginDate": "",
+			"endDate": ""
+		},
+		"eduOrder": {
+			"orderId": "b37c2cf1b8b246c8bfdd1e903c20c154",
+			"customerId": "a565f6ab7f8c4c8390df05818cf17031",
+			"customerName": "gakki",
+			"teacherId": "",
+			"teacherName": "",
+			"planId": "",
+			"courseName": "cscdc",
+			"orderNumber": "20190408160924241",
+			"coursePeriod": "周一16:31-17:31",
+			"orderReason": "时间段选错了",
+			"payType": "alipay",
+			"payTime": "2019-04-08 16:09:46",
+			"orderTime": "2019-04-08 16:09:24",
+			"orderState": "2",
+			"delFlag": "1",
+			"createTime": "2019-04-08 16:09:24",
+			"classId": 0,
+			"updateTime": "2019-04-30 14:43:05",
+			"purchaseCompanyId": "",
+			"purchaseRealPrice": "",
+			"companyPrice": "",
+			"platformPrice": "",
+			"belongType": "",
+			"courseType": "",
+			"courseTimes": "",
+			"type": "",
+			"courseEnglishName": "",
+			"coursePhoto": "",
+			"courseId": "31fd401f5d1b11e9aad90200032434a8",
+			"realPrice": "",
+			"companyId": "",
+			"icode": "",
+			"coursePrice": "",
+			"promotionalPrice": "",
+			"eduCourseBase": "",
+			"eduCourse": {
+				"planId": "",
+				"courseId": "",
+				"companyId": "",
+				"teacherNum": "",
+				"inventory": "",
+				"promotionalPrice": "",
+				"coursePeriod": "",
+				"coursePrice": "",
+				"createBy": "",
+				"createDate": "",
+				"updateBy": "",
+				"updateDate": "",
+				"delFlag": ""
+			},
+			"eduClass": {
+				"classId": "",
+				"teacherId": "",
+				"courseId": "",
+				"totalCourseTimes": "",
+				"overCourseTimes": "",
+				"createBy": "",
+				"createDate": "",
+				"updateBy": "",
+				"updateDate": "",
+				"delFlag": "",
+				"beginDate": "",
+				"endDate": ""
+			},
+			"pageCount": 0,
+			"eduOrderRefund": "",
+			"flag": 0
+		}
+	},...]
+}
+</pre>
 ====[GET]/app_pay/alipays/{orderId} 获取支付宝支付信息====
 *请求类型 GET
 *接口描述 获取支付宝支付信息

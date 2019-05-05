@@ -533,7 +533,7 @@ LESSON_DETAIL对象,...
 ]
 }
 </pre>
-===[GET]/orders?courseName={courseName}&customerId={userId}&orderStateNe={orderState}&orderState={orderState}&orderStateIn={orderStateIn}&count=true&limit=2&offset=0 获取订单列表===
+===[GET]/orders?courseName={courseName}&customerId={userId}&orderStateNe={orderState}&orderState={orderState}&orderStateIn={orderStateIn}&count=true&limit=2&offset=0 获取订单列表(v2.2.0版本调整)===
 *请求类型 GET
 *接口描述 获取订单列表
 *请求内容

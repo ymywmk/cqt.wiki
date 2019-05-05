@@ -149,7 +149,7 @@ PATH_EXPIRED 路径过期
         }
 </pre>
 
-===ORDER 订单对象===
+===ORDER 订单对象(旧的)===
 <pre>
  {
             "orderId": "1b58ad4f4e894adfa58a33b260df422a",--id
@@ -207,7 +207,112 @@ PATH_EXPIRED 路径过期
             }
         }
 </pre>
-
+===ORDER 订单对象(新的)===
+<pre>
+{
+		"orderId": "701179e617484ae592c03f524b936b39",
+		"customerId": "e9c0d5ebef8d4a68acf1d2b026668f6a",
+		"customerName": "test",
+		"teacherId": "",
+		"teacherName": "",
+		"planId": "ff808081677d758201677dd0d3a2000f",
+		"courseName": "新生体验课",
+		"orderNumber": "20190430203401948",
+		"coursePeriod": "周一06:00-08:00",
+		"orderReason": "",
+		"payType": "",
+		"payTime": "",
+		"orderTime": "2019-04-30 20:34:01",
+		"orderState": "2",
+		"delFlag": "1",
+		"createTime": "2019-04-30 20:34:01",
+		"classId": 0,
+		"updateTime": "",
+		"purchaseCompanyId": "",
+		"purchaseRealPrice": "",
+		"companyPrice": "",
+		"platformPrice": "",
+		"belongType": "",
+		"courseType": "",
+		"courseTimes": "",
+		"type": "",
+		"courseEnglishName": "",
+		"coursePhoto": "",
+		"courseId": "",
+		"realPrice": "",
+		"companyId": "",
+		"icode": "",
+		"coursePrice": "",
+		"promotionalPrice": "",
+		"eduCourseBase": {
+			"courseId": "",
+			"companyId": "",
+			"courseName": "新生体验课",
+			"englishName": "",
+			"type": 10,
+			"belongType": "",
+			"courseType": "104",
+			"courseTimes": 1,
+			"totalInventory": "",
+			"coursePhoto": "78089463c5ce4a63be12d0a0b4aa3d78",
+			"courseIntroduce": "",
+			"studentsNum": "",
+			"coursePrice": "1.00",
+			"promotionalPrice": "0",
+			"courseMode": "",
+			"showMode": "",
+			"proxyMode": "",
+			"buyoutProxyPrice": "",
+			"platformPercentage": "",
+			"sharePercentage": "",
+			"proxyPercentage": "",
+			"auditStatus": "",
+			"auditRemark": "",
+			"create_By": "",
+			"createDate": "",
+			"updateBy": "",
+			"updateDate": "",
+			"delFlag": "",
+			"publishStatus": "",
+			"totalTeacherNum": "",
+			"items": "",
+			"companyName": "",
+			"classType": ""
+		},
+		"eduCourse": {
+			"planId": "ff808081677d758201677dd0d3a2000f",
+			"courseId": "320043c55d1b11e9aad90200032434a8",
+			"companyId": "",
+			"teacherNum": "",
+			"inventory": "",
+			"promotionalPrice": "0",
+			"coursePeriod": "",
+			"coursePrice": "1.00",
+			"createBy": "",
+			"createDate": "",
+			"updateBy": "",
+			"updateDate": "",
+			"delFlag": ""
+		},
+		"eduClass": {
+			"classId": 0,
+			"teacherId": "",
+			"courseId": "",
+			"totalCourseTimes": "",
+			"overCourseTimes": "",
+			"createBy": "",
+			"createDate": "",
+			"updateBy": "",
+			"updateDate": "",
+			"delFlag": "",
+			"beginDate": "",
+			"endDate": ""
+		},
+		"pageCount": 0,
+		"eduOrderRefund": "",
+		"flag": 0
+	}
+</pre>
 ===QUESTION 问答对象===
 <pre>
  {

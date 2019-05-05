@@ -30,7 +30,6 @@ Content-Type: application/json
 
 ===白板每页标注轨迹模板保存路径，命名规则===
 *路径规则为：/机构id/课堂id/共享文件/页码.json
-   
 ===文件夹路径规划（机构ID、课程ID、默认图片路径、图片命名规则）===
 *默认共享图片存储位置： /机构id/
 *共享图片存储结构：https://github.com/ymywmk/cqt/wiki/%E8%BF%9C%E7%A8%8B%E6%95%99%E8%82%B2restapi#-6

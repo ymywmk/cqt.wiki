@@ -666,7 +666,7 @@ LESSON_DETAIL对象,...
 ]
 }
 </pre>
-===[GET]/orders/{orderId} 获取订单详情(旧的)===
+===[GET]/orders/{orderId} 获取订单详情===
 *请求类型 GET
 *接口描述 获取订单详情
 *请求内容

@@ -359,7 +359,7 @@ PATH_EXPIRED 路径过期
 }
 </pre>
 
-===[POST]/users/actions/code_login 验证码登录===
+===[POST]/users/actions/code_login 验证码登录 v2.2.0版本调整===
 *请求类型 post
 *接口描述 验证码登录
 *请求内容
@@ -379,7 +379,8 @@ PATH_EXPIRED 路径过期
   "userId": "ff8080815f7598b4015f7598b40e0000",
   "serverTime": "2018-06-29T10:48:21.121+0800",
   "clientMeetPwd": "",  --爱奇艺client token
-  "meetPwd":""  --爱奇艺server token
+  "meetPwd":"",  --爱奇艺server token
+  "companyId":"ff8080815f7598b4015f7598b40e0000" --租户Id
 }
 </pre>
 ===[GET]/session/actions/keep 用户登录session心跳保持===

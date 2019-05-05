@@ -666,13 +666,22 @@ LESSON_DETAIL对象,...
 ]
 }
 </pre>
-===[GET]/orders/{orderId} 获取订单详情===
+===[GET]/orders/{orderId} 获取订单详情(旧的)===
 *请求类型 GET
 *接口描述 获取订单详情
 *请求内容
 *响应示例
 <pre>
-  order对象
+  order对象(旧的)
+</pre>
+
+===[GET]/orders/{orderId} 获取订单详情(v2.2.0版本调整)===
+*请求类型 GET
+*接口描述 获取订单详情
+*请求内容
+*响应示例
+<pre>
+  order对象(新的)
 </pre>
 
 ===[POST]/orders/actions/assign 订单老师指派===

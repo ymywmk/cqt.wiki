@@ -1123,7 +1123,66 @@ LEAVE对象
   ]
 }
 </pre>
-
+====[GET]/group_courses?filterCompanyId={filterCompanyId}&&courseName={courseName}&courseType={courseType}&companyId={companyId}&courseMode={courseMode}&minCourseTimes={minCourseTimes}&maxCourseTimes={maxCourseTimes}&auditStatus={auditStatus}&publishStatus={publishStatus}&showMode={showMode}&belongType={belongType}&proxyMode={proxyMode}&limit=10&offset=0&count=true 获取课程列表(group by)(v2.2.0版本调整) ====
+*请求类型 GET
+*接口描述 特殊课程老师分配信息
+*url参数
+**filterCompanyId:需要过滤机构Id
+**courseName:课程名称
+**courseType:课程类别(1对1，1对4)
+**companyId:机构Id
+**courseMode:开课模式(0自营，1共享)
+**minCourseTimes:最小课时
+**maxCourseTimes:最大课时
+**auditStatus:审核状态(0审核中，1审核通过，-1审核不通过)
+**publishStatus:发布状态(1已发布，0下架)
+**showMode:课程展示模式(0公开展示，1指定展示)
+**belongType:课程类型
+**proxyMode:课程代理模式(0共同代理，1买断代理)
+*请求内容
+*响应代码
+**200 操作成功
+*响应示例
+<pre>
+{"count":10,
+"items":[{
+ "courseId": "2c9092866a583e5b016a583e5b360000", --课程id
+		"companyId": "d434b0cffa35491bb6b1b59d9b1de1df", --归属公司
+		"courseName": "test6", --课程名称
+		"englishName": "test", --课程英文名称
+		"type": 0, --课程分类 0  默认，10 试听课,20 补课
+		"belongType": "business", --课程类型
+		"courseType": "101", --课程类别(1对1，1对4)
+		"courseTimes": 2, --课时
+		"totalInventory": 2, --剩余总库存
+		"coursePhoto": "06528698a6064d32b9b2c464fe089063", --课程图片
+		"courseIntroduce": "<p>1231</p>", --课程简介
+		"studentsNum": 1, --上课人数
+		"coursePrice": "0.01", --课程价格
+		"promotionalPrice": "", --促销价格
+		"courseMode": 1, --开课模式(0自营，1共享)
+		"showMode": 0, --课程展示模式(0公开展示，1指定展示)
+		"proxyMode": 0, --课程代理模式(0共同代理，1买断代理)
+		"buyoutProxyPrice": "",--买断代理模式-买断代理价格
+		"platformPercentage": 0.15, --平台分配比例
+		"sharePercentage": 0.75, --分享者比例
+		"proxyPercentage": 0.1, --代理者比例
+		"auditStatus": 1,--审核状态(0审核中，1审核通过，-1审核不通过)
+		"auditRemark": "\n                    ",--审核批注
+		"create_By": "1",
+		"createDate": "2019-04-26T06:04:03.000+0000",
+		"updateBy": "1",
+		"updateDate": "2019-04-26T06:08:50.000+0000",
+		"delFlag": "1",
+		"publishStatus": 1, --发布状态(1已发布，0下架)
+		"totalTeacherNum": 2, --剩余教师授课数
+		"items": "", --外部属性
+		"companyName": "",--外部属性
+		"classType": ""--外部属性
+  },...
+  ]
+}
+</pre>
 ====[POST]/orders 创建订单====
 *请求类型 POST
 *接口描述 创建订单

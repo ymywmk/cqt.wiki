@@ -359,7 +359,7 @@ PATH_EXPIRED 路径过期
 }
 </pre>
 
-===[POST]/users/actions/code_login 验证码登录 v2.2.0版本调整===
+===[POST]/users/actions/code_login 验证码登录 (v2.2.0版本调整)===
 *请求类型 post
 *接口描述 验证码登录
 *请求内容

@@ -1143,10 +1143,11 @@ LEAVE对象
   ]
 }
 </pre>
-====[GET]/group_courses?filterCompanyId={filterCompanyId}&&courseName={courseName}&courseType={courseType}&companyId={companyId}&courseMode={courseMode}&minCourseTimes={minCourseTimes}&maxCourseTimes={maxCourseTimes}&auditStatus={auditStatus}&publishStatus={publishStatus}&showMode={showMode}&belongType={belongType}&proxyMode={proxyMode}&limit=10&offset=0&count=true 获取课程列表(group by)(v2.2.0版本调整) ====
+====[GET]/group_courses?proxyCompanyId={proxyCompanyId}&filterCompanyId={filterCompanyId}&&courseName={courseName}&courseType={courseType}&companyId={companyId}&courseMode={courseMode}&minCourseTimes={minCourseTimes}&maxCourseTimes={maxCourseTimes}&auditStatus={auditStatus}&publishStatus={publishStatus}&showMode={showMode}&belongType={belongType}&proxyMode={proxyMode}&limit=10&offset=0&count=true 获取课程列表(group by)(v2.2.0版本调整) ====
 *请求类型 GET
 *接口描述 特殊课程老师分配信息
 *url参数
+**proxyCompanyId:代理机构id
 **filterCompanyId:需要过滤机构Id
 **courseName:课程名称
 **courseType:课程类别(1对1，1对4)

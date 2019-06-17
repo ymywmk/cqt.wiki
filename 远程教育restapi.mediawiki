@@ -2530,6 +2530,24 @@ LEAVE对象
  "platformPercentage`:"平台分配比例"
 }
 </pre>
+===BBB集成模块===
+====[GET]proxy_courses?classroomId={classroomId}&customerId={customerId}&isHTML5Client={isHTML5Client} 获取BBB加入会议室的地址====
+*请求类型 GET
+*接口描述 获取BBB加入会议室的地址
+*请求参数
+<pre>
+ "classroomId":"课堂id",
+ "customerId":"用户ID",
+ "isHTML5Client":true //是否是HTML5客户端
+</pre>
+*响应代码
+**200 操作成功
+*响应示例
+<pre>
+{
+ "joinUrl":"进入BBB课堂的URL"
+}
+</pre>
 == IM消息结构体 ==
 ===Protocal对象===
 <pre>

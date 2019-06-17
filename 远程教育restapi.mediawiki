@@ -376,6 +376,7 @@ PATH_EXPIRED 路径过期
             "fileFlag": "1",--文件标识（1-课件，2-预习，3-复习，4-资料）
             "fileUrl": "",--文件路径
             "downloadTimes": "",--下载次数
+            "allowDownload":1, --是否允许下载，1=是，0否
             "fileSize": 3077632,--文件大小
             "createBy": "",--创建人
             "createDate": "2018-03-26 14:49:24",--创建时间

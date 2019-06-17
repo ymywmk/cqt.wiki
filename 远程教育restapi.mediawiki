@@ -91,6 +91,8 @@ STUDYING_AND_NOT_MODIFY 已进入学习，无法修改
 REPEAT_REFUND 重复退款
 --20190114
 PATH_EXPIRED 路径过期
+--20190617
+NOT_BBB 非BBB课堂模式
 }
 </pre>
 ==数据结构==

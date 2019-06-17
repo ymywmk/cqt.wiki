@@ -2531,7 +2531,7 @@ LEAVE对象
 }
 </pre>
 ===BBB集成模块===
-====[GET]/bbbs/join_bbb_url?classroomId={classroomId}&customerId={customerId}&isHTML5Client={isHTML5Client} 获取加入BBB会议室的url地址====
+====[GET]/bbbs/join_url?classroomId={classroomId}&customerId={customerId}&isHTML5Client={isHTML5Client} 获取加入BBB会议室的url地址====
 *请求类型 GET
 *接口描述 获取BBB加入会议室的地址
 *请求参数

@@ -1090,6 +1090,14 @@ LEAVE对象
 ]
 }
 </pre>
+===[GET]/course_three_lvl?companyId=&parentId=&delFlag= 获取三级分类列表===
+*请求类型 GET
+*接口描述 获取三级分类列表
+*请求内容
+*响应示例
+<pre>
+三级分类对象
+</pre>
 ===试听模块===
 ====[POST]/experience_courses/actions/order 领取试听课====
 *请求类型 POST

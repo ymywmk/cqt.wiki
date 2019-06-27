@@ -147,6 +147,7 @@ NOT_BBB 非BBB课堂模式
  {
             "flowId": 11973,--学生课程流水号
             "classroomId": "7880",--课堂id
+            "classroomName": "课时1",--课堂名称
             "customerId": "ff8080815f7598b4015f7598b40e0000",--客户id
             "customerName": "software Lin",--客户名称
             "planStudyTime": "2018-07-04T16:00:00.000+0000",--计划上课时间

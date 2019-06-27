@@ -164,10 +164,13 @@ NOT_BBB 非BBB课堂模式
             "coursePhoto": "asdqqwq1112",--课程图片
             "overCourseTimes": 6,--已完结课时
             "totalCourseTimes": 12- -总课时
-            "study_bg_time":"正常上课时间",
-            "study_ed_time":"正常下课时间",
-            "course_type":"课程类型(1对1，1对4)",
-            "belong_type":"所属类别"
+            "studyBgTime":"正常上课时间",
+            "studyEdTime":"正常下课时间",
+            "courseType":"课程类型(1对1，1对4)",
+            "belongType":"所属类别",
+            "course_interactive_type": 1, '课程互动属性(1 播互动公开课，2 直播公开课，点播公开课)-V2.3.0版本新增',
+            "three_level_type": 1,  '三级分类属性-V2.3.0版本新增',
+            "allow_recording_screen": 1 '是否支持录屏会看(0 不支持，1支持)-V2.3.0版本新增',
         }
 </pre>
 

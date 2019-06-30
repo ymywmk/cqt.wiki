@@ -2144,7 +2144,7 @@ LEAVE对象
 ===课程管理模块===
 ====[GET]/course_bases?courseName={courseName}&courseType={courseType}&companyId={companyId}&limit=10&offset=0&count=true&auditStatus={auditStatus}&courseMode={courseMode}&showMode={showMode}&belongType={belongType}&proxyMode={proxyMode}&proxyCompanyId={proxyCompanyId}&filterCompanyId={filterCompanyId} 获取课程基础信息列表 ====
 *请求类型 GET
-*接口描述 特殊课程老师分配信息
+*接口描述 获取课程基础信息列表
 *url参数
 **courseName:课程名称
 **courseType:课程类别(1对1，1对4)
@@ -2194,7 +2194,10 @@ LEAVE对象
   "createDate":"创建时间",
   "updateBy":"更新人",
   "updateDate":"更新时间",
-  "delFlag":"状态（1启动，0停用）"
+  "delFlag":"状态（1启动，0停用）",
+  "teacher_id":"教师id(2.3.0新增)",
+  "begin_date":"课程开始时间(2.3.0新增)",
+  "teacher_name":"教师名称(2.3.0新增)"
   },...
   ]
 }

@@ -2762,6 +2762,7 @@ LEAVE对象
  "joinUrl":"进入BBB课堂的URL"
 }
 </pre>
+
 == IM消息结构体 ==
 ===Protocal对象===
 <pre>
@@ -2776,6 +2777,98 @@ LEAVE对象
 }=
 </pre>
 
+===录制课堂模块===
+====[POST]/videos 创建录制视频 ====
+*请求类型 POST
+*接口描述 创建录制视频
+*请求内容
+<pre>
+{
+ "videoName":"视频名称",
+ "videoPath":"视频网盘地址",
+ "fileSize":"视频大小(字节)",
+ "companyId":"归属公司",
+ "uploadType":"上传类型(1 本地上传，2 录制上传)"
+ "uploadUserType":"上传用户类型(1 机构管理员，2 机构教师)",
+ "uploadId":"上传者id",
+ "createTime":"创建时间",
+ "uploadName":"上传者名称"
+}
+</pre>
+*响应代码
+**201 操作成功
+*响应示例
+<pre>
+{
+ "id":"流水号",
+ "videoName":"视频名称",
+ "videoPath":"视频网盘地址",
+ "fileSize":"视频大小(字节)",
+ "companyId":"归属公司",
+ "uploadType":"上传类型(1 本地上传，2 录制上传)"
+ "uploadUserType":"上传用户类型(1 机构管理员，2 机构教师)",
+ "uploadId":"上传者id",
+ "createTime":"创建时间",
+ "uploadName":"上传者名称"
+}
+</pre>
+====[DELETE]/videos/{id} 删除录制视频 ====
+*请求类型 DELETE
+*接口描述 删除录制视频
+*请求内容
+*响应代码
+**200 操作成功
+*响应示例
+<pre>
+{
+}
+</pre>
+
+====[GET]/videos 获取录制视频列表 ====
+*请求类型 GET
+*接口描述 获取录制视频列表
+*请求内容
+*响应代码
+**200 操作成功
+*响应示例
+<pre>
+{"count":10
+"items":[
+{
+ "id":"流水号",
+ "videoName":"视频名称",
+ "videoPath":"视频网盘地址",
+ "fileSize":"视频大小(字节)",
+ "companyId":"归属公司",
+ "uploadType":"上传类型(1 本地上传，2 录制上传)"
+ "uploadUserType":"上传用户类型(1 机构管理员，2 机构教师)",
+ "uploadId":"上传者id",
+ "createTime":"创建时间",
+ "uploadName":"上传者名称"
+}]
+}
+</pre>
+====[DELETE]/videos/{id} 获取录制视频详情 ====
+*请求类型 GET
+*接口描述 获取录制视频详情
+*请求内容
+*响应代码
+**200 操作成功
+*响应示例
+<pre>
+{
+ "id":"流水号",
+ "videoName":"视频名称",
+ "videoPath":"视频网盘地址",
+ "fileSize":"视频大小(字节)",
+ "companyId":"归属公司",
+ "uploadType":"上传类型(1 本地上传，2 录制上传)"
+ "uploadUserType":"上传用户类型(1 机构管理员，2 机构教师)",
+ "uploadId":"上传者id",
+ "createTime":"创建时间",
+ "uploadName":"上传者名称"
+}
+</pre>
 ===消息内容对象===
 <pre>
 {

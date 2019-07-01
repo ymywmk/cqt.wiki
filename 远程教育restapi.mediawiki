@@ -2775,9 +2775,7 @@ LEAVE对象
  "companyId":"归属公司",
  "uploadType":"上传类型(1 本地上传，2 录制上传)"
  "uploadUserType":"上传用户类型(1 机构管理员，2 机构教师)",
- "uploadId":"上传者id",
- "createTime":"创建时间",
- "uploadName":"上传者名称"
+ "uploadId":"上传者id"
 }
 </pre>
 *响应代码

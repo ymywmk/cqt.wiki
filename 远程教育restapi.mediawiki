@@ -2142,7 +2142,7 @@ LEAVE对象
 }
 </pre>
 ===课程管理模块===
-====[GET]/course_bases?courseName={courseName}&courseType={courseType}&companyId={companyId}&limit=10&offset=0&count=true&auditStatus={auditStatus}&courseMode={courseMode}&showMode={showMode}&belongType={belongType}&proxyMode={proxyMode}&proxyCompanyId={proxyCompanyId}&filterCompanyId={filterCompanyId} 获取课程基础信息列表 ====
+====[GET]/course_bases?courseName={courseName}&courseType={courseType}&companyId={companyId}&limit=10&offset=0&count=true&auditStatus={auditStatus}&courseMode={courseMode}&showMode={showMode}&belongType={belongType}&proxyMode={proxyMode}&proxyCompanyId={proxyCompanyId}&filterCompanyId={filterCompanyId}&courseInteractiveType={courseInteractiveType}&threeLevelType={threeLevelType} 获取课程基础信息列表 ====
 *请求类型 GET
 *接口描述 获取课程基础信息列表
 *url参数

@@ -2197,7 +2197,10 @@ LEAVE对象
   "delFlag":"状态（1启动，0停用）",
   "teacher_id":"教师id(2.3.0新增)",
   "begin_date":"课程开始时间(2.3.0新增)",
-  "teacher_name":"教师名称(2.3.0新增)"
+  "teacher_name":"教师名称(2.3.0新增)",
+  "course_interactive_type": 1, '课程互动属性(1 播互动公开课，2 直播公开课，点播公开课)-V2.3.0版本新增',
+  "three_level_type": 1,  '三级分类属性-V2.3.0版本新增',
+  "allow_recording_screen": 1 '是否支持录屏会看(0 不支持，1支持)-V2.3.0版本新增',
   },...
   ]
 }

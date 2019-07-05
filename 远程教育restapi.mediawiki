@@ -2932,39 +2932,26 @@ LEAVE对象
 {"count":10
 "items":[
 {
- "flowId": "",
-            "classroomId": "622",
-            "customerId": "9652aa5d188f40f7be977f397709cee9",
-            "customerName": "zcx",
-            "planStudyTime": "2018-09-06T03:15:00.000+0000",
-            "realStudyTime": "",
-            "studyTimeLong": 1,
-            "belongSchedule": "2c90928d65acce010165accf064f0004",
-            "createBy": "1",
-            "createTime": "2018-09-06T03:08:47.000+0000",
-            "studyBgTime": "",
-            "classId": "class_id",
-            "attendanceState": "",
-            "type": "",
-            "companyId": "d434b0cffa35491bb6b1b59d9b1de1df",
-            "studyEdTime": "",
-            "belongType": "",
-            "courseType": "",
-            "englishName": "",
-            "courseTimes": 0,
-            "coursePeriod": "",
-            "courseId": "",
-            "courseName": "",
-            "teacherId": "",
-            "teacherName": "",
-            "studyTime": "",
-            "coursePhoto": "",
-            "totalCourseTimes": "",
-            "overCourseTimes": "",
-            "courseInteractiveType": "",
-            "threeLevelType": "",
-            "allowRecordingScreen": ""
-}]
+            "flowId": "",   --流水号
+            "classroomId": "622",--课堂id
+            "customerId": "9652aa5d188f40f7be977f397709cee9",--客户id
+            "customerName": "zcx",--客户名称
+            "planStudyTime": "2018-09-06T03:15:00.000+0000",--计划上课时间
+            "realStudyTime": "",--实际上课时
+            "studyTimeLong": 1,--上课时长
+            "belongSchedule": "2c90928d65acce010165accf064f0004",--所属周期
+            "createBy": "1",--分配人
+            "createTime": "2018-09-06T03:08:47.000+0000",--分配时间
+            "studyBgTime": "",--正常上课时间
+            "classId": "class_id",--课堂系列id
+            "attendanceState": "",--考勤状态（0未开课，1正常，10迟到，20早退，30矿工，40请假））
+            "type": "",--课程类别 0  默认，10 试听课,20 补课
+            "companyId": "d434b0cffa35491bb6b1b59d9b1de1df",--归属公司
+            "studyEdTime": "",--正常下课时间
+            "belongType": "",--课程类型(1对1，1对4)
+            "courseType": "",--所属类别
+            "classroomName": "", --课堂名称(2.3.0版本新增冗余)
+           }]
 }
 </pre>
 == IM消息结构体 ==

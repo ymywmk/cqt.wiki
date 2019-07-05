@@ -2821,6 +2821,7 @@ LEAVE对象
 "items":[
 {
  "id":"流水号",
+ "typeId":"视频类别id",
  "videoName":"视频名称",
  "videoPath":"视频网盘地址",
  "fileSize":"视频大小(字节)",
@@ -2843,6 +2844,7 @@ LEAVE对象
 <pre>
 {
  "id":"流水号",
+ "typeId":"视频类别id",
  "videoName":"视频名称",
  "videoPath":"视频网盘地址",
  "fileSize":"视频大小(字节)",

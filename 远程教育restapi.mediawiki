@@ -169,9 +169,9 @@ NOT_BBB 非BBB课堂模式
             "studyEdTime":"正常下课时间",
             "courseType":"课程类型(1对1，1对4)",
             "belongType":"所属类别",
-            "course_interactive_type": 1, '课程互动属性(1 播互动公开课，2 直播公开课，点播公开课)-V2.3.0版本新增',
-            "three_level_type": 1,  '三级分类属性-V2.3.0版本新增',
-            "allow_recording_screen": 1 '是否支持录屏会看(0 不支持，1支持)-V2.3.0版本新增',
+            "courseInteractiveType": 1, '课程互动属性(1 播互动公开课，2 直播公开课，点播公开课)-V2.3.0版本新增',
+            "threeLevelType": 1,  '三级分类属性-V2.3.0版本新增',
+            "allowRecordingScreen": 1 '是否支持录屏会看(0 不支持，1支持)-V2.3.0版本新增',
         }
 </pre>
 
@@ -2890,7 +2890,7 @@ LEAVE对象
             "threeLevelType": 0,--三级分类属性-V2.3.0版本新增
             "teacherName": "",--教师名称
             "courseIntroduce": "",--课程简介
-            "course_photo": ""--课程图片
+            "coursePhoto": ""--课程图片
         },]
 }
 </pre>
@@ -2923,7 +2923,7 @@ LEAVE对象
             "threeLevelType": 0,--三级分类属性-V2.3.0版本新增
             "teacherName": "",--教师名称
             "courseIntroduce": "",--课程简介
-            "course_photo": ""--课程图片
+            "coursePhoto": ""--课程图片
 }
 </pre>
 ====[GET]/student_classes/{classId}/classrooms?limit=10&offset=0&count=true 获取课时列表 ====

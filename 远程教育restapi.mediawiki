@@ -2772,6 +2772,7 @@ LEAVE对象
 <pre>
 {
  "videoName":"视频名称",
+ "typeId":"视频类别id",
  "videoPath":"视频网盘地址",
  "fileSize":"视频大小(字节)",
  "companyId":"归属公司",

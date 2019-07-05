@@ -2886,7 +2886,8 @@ LEAVE对象
             "courseInteractiveType": 1,
             "threeLevelType": 0,
             "teacherName": "",
-            "courseIntroduce": ""
+            "courseIntroduce": "",
+            "course_photo": ""--课程图片
         },]
 }
 </pre>

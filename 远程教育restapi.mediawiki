@@ -2857,6 +2857,31 @@ LEAVE对象
  "uploadName":"上传者名称"
 }
 </pre>
+===我的课堂视频模块（未开发）===
+====[GET]/classroom_videos/{classroomId}?limit=10&offset=0&count=true 获取课堂视频列表 ====
+*请求类型 GET
+*接口描述 获取课堂视频列表
+*请求内容
+*响应代码
+**200 操作成功
+*响应示例
+<pre>
+{"count":10
+"items":[
+{
+"id":"流水号",
+"classroom_id":"课堂id",
+"company_id": "机构id",
+"edu_teacher_video_id": "视频id",
+"create_by": "创建者id",
+"create_date": "创建时间",
+"update_by":"更新时间",
+"update_date": 更新日期",
+"video_name" :"视频名称",
+"video_path":"视频网盘地址",
+}]
+}
+</pre>
 ===我的课程模块===
 
 ====[GET]/student_classes?courseInteractiveType={courseInteractiveType}&customerId={customerId}&limit=10&offset=0&count=true 获取学生课程列表 ====
@@ -2926,7 +2951,7 @@ LEAVE对象
             "coursePhoto": ""--课程图片
 }
 </pre>
-====[GET]/student_classes/{classId}/classrooms?limit=10&offset=0&count=true 获取课时列表 ====
+====[GET]/student_classes/{classId}/classrooms?limit=10&offset=0&count=true 获取课时列表 (待优化)====
 *请求类型 GET
 *接口描述 获取课时列表
 *请求内容

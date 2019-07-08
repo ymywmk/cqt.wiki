@@ -2882,7 +2882,7 @@ LEAVE对象
 }]
 }
 </pre>
-===我的课程模块===
+===我的课程模块（学生）===
 
 ====[GET]/student_classes?courseInteractiveType={courseInteractiveType}&customerId={customerId}&limit=10&offset=0&count=true 获取学生课程列表 ====
 *请求类型 GET

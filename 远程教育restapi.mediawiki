@@ -171,8 +171,7 @@ NOT_BBB 非BBB课堂模式
             "courseType":"课程类型(1对1，1对4)",
             "belongType":"所属类别",
             "courseInteractiveType": 1, '课程互动属性(1 播互动公开课，2 直播公开课，点播公开课)-V2.3.0版本新增',
-            "threeLevelType": 1,  '三级分类属性-V2.3.0版本新增',
-            "allowRecordingScreen": 1 '是否支持录屏会看(0 不支持，1支持)-V2.3.0版本新增',
+
         }
 </pre>
 
@@ -455,8 +454,8 @@ NOT_BBB 非BBB课堂模式
   "courseInteractive_type": 1, '课程互动属性(1 播互动公开课，2 直播公开课，3 点播公开课)-V2.3.0版本新增',
   "threeLevelType": 1,  '三级分类属性-V2.3.0版本新增',
   "allowRecordingScreen": 1 '是否支持录屏会看(0 不支持，1支持)-V2.3.0版本新增',
-  "items":"" --方案json字符串,
-  "classId":"" --课程系列id (直播和点播才有)
+  "items":"" --方案json字符串,(详情页面有值)
+  "classId":"" --课程系列id (详情页面的直播和点播有值)
   }
 </pre>
 ===Three lvl 三级分类对象===

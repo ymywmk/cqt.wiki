@@ -2196,13 +2196,13 @@ LEAVE对象
   "updateBy":"更新人",
   "updateDate":"更新时间",
   "delFlag":"状态（1启动，0停用）",
-  "teacher_id":"教师id(2.3.0新增)",
-  "begin_date":"课程开始时间(2.3.0新增)",
-  "teacher_name":"教师名称(2.3.0新增)",
-  "course_interactive_type": 1, '课程互动属性(1 播互动公开课，2 直播公开课，点播公开课)-V2.3.0版本新增',
-  "three_level_type": 1,  '三级分类属性-V2.3.0版本新增',
-  "allow_recording_screen": 1 '是否支持录屏会看(0 不支持，1支持)-V2.3.0版本新增',
-  },...
+  "teacherId":"教师id(2.3.0新增)",
+  "beginDate":"课程开始时间(2.3.0新增)",
+  "teacherName":"教师名称(2.3.0新增)",
+  "courseInteractive_type": 1, '课程互动属性(1 播互动公开课，2 直播公开课，3 点播公开课)-V2.3.0版本新增',
+  "threeLevelType": 1,  '三级分类属性-V2.3.0版本新增',
+  "allowRecording_Screen": 1 '是否支持录屏会看(0 不支持，1支持)-V2.3.0版本新增',
+  },... 
   ]
 }
 </pre>
@@ -2436,7 +2436,14 @@ LEAVE对象
   "createDate":"创建时间",
   "updateBy":"更新人",
   "updateDate":"更新时间",
-  "delFlag":"状态（1启动，0停用）"   
+  "delFlag":"状态（1启动，0停用）"   ,
+	"courseInteractiveType": 2,  --课程互动属性(1 播互动公开课，2 直播公开课，点播公开课)-V2.3.0版本新增
+	"threeLevelType": 1, --三级分类属性-V2.3.0版本新增
+	"allowRecordingScreen": 1,
+	"teacherId": "ff8080816aa1aa72016aa1b094190001",
+	"beginDate": "2019-07-08T19:00:00.000+0000",
+	"teacherName": "老师本师"
+
 }
 </pre>
 ====[GET]/courses?courseId={courseId}&courseName={courseName}&courseType={courseType}&courseTimes={courseTimes}&companyId={companyId}&limit=10&offset=0&count=true 获取课程方案 ====

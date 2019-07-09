@@ -146,6 +146,7 @@ NOT_BBB 非BBB课堂模式
 <pre>
  {
             "flowId": 11973,--学生课程流水号
+            "classId": "7880",--课程系列id
             "classroomId": "7880",--课堂id
             "classroomName": "课时1",--课堂名称
             "customerId": "ff8080815f7598b4015f7598b40e0000",--客户id
@@ -453,7 +454,9 @@ NOT_BBB 非BBB课堂模式
   "teacherName":"教师名称(2.3.0新增)",
   "courseInteractive_type": 1, '课程互动属性(1 播互动公开课，2 直播公开课，3 点播公开课)-V2.3.0版本新增',
   "threeLevelType": 1,  '三级分类属性-V2.3.0版本新增',
-  "allowRecording_Screen": 1 '是否支持录屏会看(0 不支持，1支持)-V2.3.0版本新增',
+  "allowRecordingScreen": 1 '是否支持录屏会看(0 不支持，1支持)-V2.3.0版本新增',
+  "items":"" --方案json字符串,
+  "classId":"" --课程系列id (直播和点播才有)
   }
 </pre>
 ===Three lvl 三级分类对象===

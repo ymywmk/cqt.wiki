@@ -2837,7 +2837,7 @@ CourseBase对象
 }
 </pre>
 ===我的课堂视频模块（未开发）===
-====[GET]/classroom_videos/{classroomId}?limit=10&offset=0&count=true 获取课堂视频列表 ====
+====[GET]/classroom_videos?classroomId={classroomId}?limit=10&offset=0&count=true 获取课堂视频列表 ====
 *请求类型 GET
 *接口描述 获取课堂视频列表
 *请求内容

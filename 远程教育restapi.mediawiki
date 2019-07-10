@@ -1251,7 +1251,32 @@ LEAVE对象
 "items":[userId,..]--期望上课结束时间 必填
 }
 </pre>
-
+====[PUT]/special_classrooms/{classroom_id}/actions/update 修改特殊课程分配====
+*请求类型 PUT
+*接口描述 修改特殊课程分配
+*url参数
+*classroom_id：classroom_id
+*请求内容
+<pre>
+{
+"expectedStartTime": "2018-3-26T14:00:00.275+0800",--期望上课开始时间 必填
+"expectedEndTime": "2018-3-26T15:00:00.275+0800",--期望上课结束时间 必填
+"teacherId": "2c90928c6656cd1d016656cfbd770003",--老师id 必填
+"items":[userId,..]--用户id列表  必填
+}
+</pre>
+*响应代码
+**200 操作成功
+*响应示例
+<pre>
+{
+"expectedStartTime": "2018-3-26T14:00:00.275+0800",--期望上课开始时间 必填
+"expectedEndTime": "2018-3-26T15:00:00.275+0800",--期望上课结束时间 必填
+"teacherId": "2c90928c6656cd1d016656cfbd770003",--老师id 必填
+"items":[userId,..]--用户id列表  必填
+}
+</pre>
+==教师课时模块==
 ====[GET]/classrooms?classId={classId}&type={type}&courseName={courseName}&limit=10&offset=0&count=true  获取老师课时列表====
 *请求类型 GET
 *接口描述 获取老师课时列表
@@ -1333,31 +1358,7 @@ LEAVE对象
   ]
 }
 </pre>
-====[PUT]/special_classrooms/{classroom_id}/actions/update 修改特殊课程分配====
-*请求类型 PUT
-*接口描述 修改特殊课程分配
-*url参数
-*classroom_id：classroom_id
-*请求内容
-<pre>
-{
-"expectedStartTime": "2018-3-26T14:00:00.275+0800",--期望上课开始时间 必填
-"expectedEndTime": "2018-3-26T15:00:00.275+0800",--期望上课结束时间 必填
-"teacherId": "2c90928c6656cd1d016656cfbd770003",--老师id 必填
-"items":[userId,..]--用户id列表  必填
-}
-</pre>
-*响应代码
-**200 操作成功
-*响应示例
-<pre>
-{
-"expectedStartTime": "2018-3-26T14:00:00.275+0800",--期望上课开始时间 必填
-"expectedEndTime": "2018-3-26T15:00:00.275+0800",--期望上课结束时间 必填
-"teacherId": "2c90928c6656cd1d016656cfbd770003",--老师id 必填
-"items":[userId,..]--用户id列表  必填
-}
-</pre>
+
 ===课程订单模块===
 ====[GET]/group_courses?courseName={courseName}&courseType={courseType}&companyId={companyId}&limit=10&offset=0&count=true 获取课程列表(group by) ====
 *请求类型 GET

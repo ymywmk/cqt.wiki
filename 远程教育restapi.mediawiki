@@ -1276,7 +1276,7 @@ LEAVE对象
 "items":[userId,..]--用户id列表  必填
 }
 </pre>
-==教师课时模块==
+===教师课时模块===
 ====[GET]/classrooms?classId={classId}&type={type}&courseName={courseName}&limit=10&offset=0&count=true  获取老师课时列表====
 *请求类型 GET
 *接口描述 获取老师课时列表

@@ -2930,7 +2930,7 @@ CourseBase对象
             "coursePhoto": ""--课程图片
 }
 </pre>
-====[GET]/student_classes/{classId}/classrooms?limit=10&offset=0&count=true 获取课时列表 (待优化)====
+====[GET]/student_classes/{classId}/classrooms?limit=10&offset=0&count=true&&customerId={customerId} 获取课时列表 (待优化)====
 *请求类型 GET
 *接口描述 获取课时列表
 *请求内容

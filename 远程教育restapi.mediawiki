@@ -978,45 +978,6 @@ COURSE_FILE 课程文件对象,...
 <pre>
 COURSE_FILE 课程文件对象
 </pre>
-===[POST]/questions 学生提问===
-*请求类型 POST
-*接口描述 学生提问
-*请求内容
-<pre>
-{
-
-            "questionType": "1",--消息类型（1-普通，2-公开）
-            "questionContent": "a",--问题内容
-            "createBy": "68999efd4a444b1687f814a20d814b05",--提问者
-            "classroomId": "7984"--课堂id
-
-}
-</pre>
-*响应示例
-<pre>
-question对象
-</pre>
-===[GET]/questions?createBy={userId}&questionType={questionType}&questionState={questionState}&limit=10&offset=0&count=true&classroomId={classroomId}获取提问列表===
-*请求类型 GET
-*接口描述 获取提问列表
-*请求内容
-*响应示例
-<pre>
-{
-"count"：10，
-"items":[
-question对象,...
-]
-}
-</pre>
-===[GET]/questions/{questionId} 获取提问详情===
-*请求类型 GET
-*接口描述 获取提问详情
-*请求内容
-*响应示例
-<pre>
-question对象
-</pre>
 ===[GET]/msgs?msgType={msgType}&sendToGroup={sendToGroup}&sendToUser={sendToUser}&limit=10&offset=0&count=true  获取消息（公告）列表===
 *请求类型 GET
 *接口描述 获取消息（公告）列表
@@ -1152,6 +1113,46 @@ LEAVE对象
 *响应示例
 <pre>
 三级分类对象
+</pre>
+===问答模块===
+====[POST]/questions 学生提问====
+*请求类型 POST
+*接口描述 学生提问
+*请求内容
+<pre>
+{
+
+            "questionType": "1",--消息类型（1-普通，2-公开）
+            "questionContent": "a",--问题内容
+            "createBy": "68999efd4a444b1687f814a20d814b05",--提问者
+            "classroomId": "7984"--课堂id
+
+}
+</pre>
+*响应示例
+<pre>
+question对象
+</pre>
+=====[GET]/questions?createBy={userId}&questionType={questionType}&questionState={questionState}&limit=10&offset=0&count=true&classroomId={classroomId}获取提问列表====
+*请求类型 GET
+*接口描述 获取提问列表
+*请求内容
+*响应示例
+<pre>
+{
+"count"：10，
+"items":[
+question对象,...
+]
+}
+</pre>
+====[GET]/questions/{questionId} 获取提问详情====
+*请求类型 GET
+*接口描述 获取提问详情
+*请求内容
+*响应示例
+<pre>
+question对象
 </pre>
 ===试听模块===
 ====[POST]/experience_courses/actions/order 领取试听课====

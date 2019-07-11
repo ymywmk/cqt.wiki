@@ -2962,6 +2962,7 @@ CourseBase对象
             "studyEdTime": "",--正常下课时间
             "belongType": "",--课程类型(1对1，1对4)
             "courseType": "",--所属类别
+            "sortNum": "",--课堂序号
             "classroomName": "", --课堂名称(2.3.0版本新增冗余)
            }]
 }

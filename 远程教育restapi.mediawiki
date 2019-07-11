@@ -343,6 +343,7 @@ NOT_BBB 非BBB课堂模式
 <pre>
  {
             "questionId": 44,--question_id
+            "classId": "课堂系列id",
             "questionType": "1",--消息类型（1-普通，2-公开）
             "questionContent": "a",--问题内容
             "createBy": "68999efd4a444b1687f814a20d814b05",--提问者
@@ -352,6 +353,7 @@ NOT_BBB 非BBB课堂模式
             "answerContent": "a",--问题答案
             "questionState": "1",--问题状态(0-未答复，1-已答复，-1撤回，2删除)
             "classroomId": "7984",--课堂id
+            "classroomName": "课堂名称",
             "updateBy": "2c90928c647d1acb01647d1acbfd0000",--更新者
             "updateTime": "2018-07-12T09:17:16.000+0000"--更新时间
         }
@@ -1133,7 +1135,7 @@ LEAVE对象
 <pre>
 question对象
 </pre>
-=====[GET]/questions?createBy={userId}&questionType={questionType}&questionState={questionState}&limit=10&offset=0&count=true&classroomId={classroomId}获取提问列表====
+====GET]/questions?createBy={userId}&questionType={questionType}&questionState={questionState}&limit=10&offset=0&count=true&classroomId={classroomId}获取提问列表====
 *请求类型 GET
 *接口描述 获取提问列表
 *请求内容

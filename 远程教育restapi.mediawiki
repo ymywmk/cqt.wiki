@@ -353,6 +353,7 @@ NOT_BBB 非BBB课堂模式
             "answerContent": "a",--问题答案
             "questionState": "1",--问题状态(0-未答复，1-已答复，-1撤回，2删除)
             "classroomId": "7984",--课堂id
+            "sort_num":"课堂序号",
             "classroomName": "课堂名称",
             "updateBy": "2c90928c647d1acb01647d1acbfd0000",--更新者
             "updateTime": "2018-07-12T09:17:16.000+0000"--更新时间

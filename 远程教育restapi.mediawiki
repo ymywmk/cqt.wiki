@@ -84,7 +84,7 @@ NO_LEAVE_TIME 无请假次数
 NO_PERMIT_ORDER 无资格领取
 CLASSROOM_ID_ERROR CLASSROOM_ID错误
 USER_IDS_TOO MUCH  USER_ID数量太多
-FAIL 失败
+FAIL 失败chch
 ORDER_RECORD_NOT_FOUND 订单记录不存在
 STUDYING_AND_NOT_MODIFY 已进入学习，无法修改
 --20190107
@@ -1280,7 +1280,43 @@ question对象
 "items":[userId,..]--用户id列表  必填
 }
 </pre>
-===教师课时模块===
+===教师的课程课时模块===
+====[GET]/classes?teacherId={teacherId}&type={type}&courseName={courseName}&limit=10&offset=0&count=true  获取老师的课程列表====
+*请求类型 GET
+*接口描述 获取老师的课程列表
+*url参数
+**type：课程类别
+**courseName:课程名称
+*请求内容
+*响应代码
+**200 操作成功
+*响应示例
+<pre>
+{"count":10,
+"items":[{
+   "classId":"课堂系列id",
+  "companyId" :"归属公司",
+  "teacherId":"教师id",
+  "courseId":"课程id",
+  "totalCourse_times":"总课时",
+  "overCourse_times":"已完结课时",
+  "createBy":"创建人",
+  "createDate":"创建时间",
+  "updateBy":"更新人",
+  "updateDate":"更新时间",
+  "delFlag":"状态（1启动，0停用）",
+  "beginDate":"开课时间",
+  "endDate":"结课事件",
+  "type":"课程类别 0  默认，10 试听课,20 补课",
+  "coursePhoto":"课程图片",
+  "courseName:"课程名称",
+  "studentsNum":"上课人数",
+  "courseType":"课程类别(1对1，1对4)",
+  "courseInteractiveType":"课程互动属性(1 播互动公开课，2 直播公开课，3 点播公开课)-V2.3.0版本新增",
+  },...
+  ]
+}
+</pre>
 ====[GET]/classrooms?classId={classId}&type={type}&courseName={courseName}&limit=10&offset=0&count=true  获取老师课时列表====
 *请求类型 GET
 *接口描述 获取老师课时列表

@@ -3018,7 +3018,22 @@ CourseBase对象
 }=
 </pre>
 
-
+===阿里直播模块===
+====[GET]/ali/live/getUrl/{roodId}/{effTime} 获取阿里直播推流拉流url ====
+*请求类型 GET
+**roodId:教室id
+**effTime:url有效时间(单位为分钟；0:默认300分钟)
+*接口描述 获取阿里直播推流拉流url
+*请求示例：127.0.0.1:8080//ali/live/getUrl/444/0
+*响应代码
+**200 操作成功
+*响应示例
+<pre>
+{
+	"pushUrl": "rtmp://educmt.linkcircle.net/educm/444?auth_key=1562659160-0-0-30c59d4db6b0f3e56eeb5b3f8be33388", --推流地址
+	"pullUrl": "rtmp://educm.linkcircle.net/educm/444?auth_key=1562659160-0-0-e3c0d509bb830984860c185dd0e4337c"  --拉流地址
+}
+</pre>
 ===消息内容对象===
 <pre>
 {

@@ -1281,7 +1281,7 @@ question对象
 }
 </pre>
 ===教师的课程课时模块===
-====[GET]/classes?teacherId={teacherId}&type={type}&courseName={courseName}&limit=10&offset=0&count=true  获取老师的课程列表====
+====[GET]/classes?teacherId={teacherId}&courseInteractiveType={courseInteractiveType}&type={type}&courseName={courseName}&limit=10&offset=0&count=true  获取老师的课程列表====
 *请求类型 GET
 *接口描述 获取老师的课程列表
 *url参数

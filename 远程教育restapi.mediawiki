@@ -2902,7 +2902,6 @@ CourseBase对象
 }
 </pre>
 ===我的课程模块（学生）===
-
 ====[GET]/student_classes?courseInteractiveType={courseInteractiveType}&customerId={customerId}&limit=10&offset=0&count=true 获取学生课程列表 ====
 *请求类型 GET
 *接口描述 获取学生课程列表
@@ -2970,7 +2969,7 @@ CourseBase对象
             "coursePhoto": ""--课程图片
 }
 </pre>
-====[GET]/student_classes/{classId}/classrooms?limit=10&offset=0&count=true&&customerId={customerId} 获取课时列表 (待优化)====
+====[GET]/student_classes/{classId}/classrooms?limit=10&offset=0&count=true&&customerId={customerId} 获取课时列表====
 *请求类型 GET
 *接口描述 获取课时列表
 *请求内容

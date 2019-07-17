@@ -864,6 +864,20 @@ user对象
 ]
 }
 </pre>
+===[GET]/users/{userId}/classrooms/{classroomId}/muteUser_info 获取用户标注信息===
+*请求类型 GET
+*接口描述 获取用户标注信息
+*请求内容
+*响应代码
+**200 操作成功
+*响应示例
+<pre>
+{
+"items":[
+用户ID,...
+]
+}
+</pre>
 ===[PATCH]/users/{userId}/classrooms/{classroomId}/update_intime 更新学生首次进入教室时间及试听课状态===
 *请求类型 PATCH
 *接口描述 更新学生首次进入教室时间及试听课状态

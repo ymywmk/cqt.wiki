@@ -93,6 +93,9 @@ REPEAT_REFUND 重复退款
 PATH_EXPIRED 路径过期
 --20190617
 NOT_BBB 非BBB课堂模式
+--20190717 
+CLASSES_HAVE_BEGUN_ERROR 课程已经开课的错误code
+DOUBLE_BOOKING_ERROR  课程重复购买的错误code
 }
 </pre>
 ==数据结构==

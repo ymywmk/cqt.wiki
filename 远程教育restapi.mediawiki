@@ -1368,7 +1368,7 @@ question对象
   "assignStudentsNum":"新增指派人数",
   "realBgTime":"实际上课时间",
   "realEdTime":"实际下课时间",
-  "attendanceState":"考勤状态（0未开课，1正常，10迟到，20早退，30矿工）",
+  "attendanceState":"考勤状态（0未开课，1正常，10迟到，20早退，30矿工 40请假）", 1对1时 有40状态
   "createTime":"创建时间",
   "createBy":"创建人",
   "updateTime":"更新时间",

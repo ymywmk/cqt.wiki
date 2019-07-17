@@ -3009,7 +3009,7 @@ CourseBase对象
             "createTime": "2018-09-06T03:08:47.000+0000",--分配时间
             "studyBgTime": "",--正常上课时间
             "classId": "class_id",--课堂系列id
-            "attendanceState": "",--考勤状态（0未开课，1正常，10迟到，20早退，30矿工，40请假））
+            "attendanceState": "",--考勤状态（0未开课，1正常，10迟到，20早退，30矿工，40请假））目前无 10迟到，20早退，30矿工 状态
             "type": "",--课程类别 0  默认，10 试听课,20 补课
             "companyId": "d434b0cffa35491bb6b1b59d9b1de1df",--归属公司
             "studyEdTime": "",--正常下课时间

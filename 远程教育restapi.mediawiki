@@ -3144,3 +3144,104 @@ CourseBase对象
 == redis key ==
 ===VIRTUALPATH:{userId}_STRING 用户的站点虚拟路径===
 *存储用户的站点虚拟路径 例如值为/CEdu_new
+===  [POST]vedio_play_his/master/add
+*请求类型 POST
+*接口描述 教师视频回放记录开始观看时间
+*请求内容
+<pre>
+{
+"id":"",
+"duration":"",
+"classRoomId":""
+}
+</pre>
+*响应代码
+**201 操作成功
+*响应示例
+<pre>
+{
+"id": "ff8080816aa190e1016aa1988c310014"--提示
+}
+</pre>
+===  [POST]vedio_play_his/stu/add
+*请求类型 POST
+*接口描述 点播课、直播课、互动课记录开始观看时间
+*请求内容
+<pre>
+{
+"id":"",---必填
+"duration":"",---非必填
+"classRoomId":""---必填
+}
+</pre>
+*响应代码
+**201 操作成功
+*响应示例
+<pre>
+{
+"id": "ff8080816aa190e1016aa1988c310014"--提示
+}
+</pre>
+===  [PATCH]vedio_play_his/duration/update
+*请求类型 PATCH
+*接口描述 定时上报开始计时，每累计60秒上报给服务端
+*请求内容
+<pre>
+{
+"id":"",---必填
+"duration":"",---必填
+"classRoomId":""---非必填
+}
+</pre>
+*响应代码
+**201 操作成功
+*响应示例
+<pre>
+{
+"id": "ff8080816aa190e1016aa1988c310014"--提示
+}
+</pre>
+===  [PATCH]teacher/update_entrytime/{classroomId}
+*请求类型 PATCH
+*接口描述 教师进入课堂，调用接口
+*响应代码
+**201 操作成功
+*响应示例
+<pre>
+{
+"flowId": "11904"--提示
+}
+</pre>
+===  [PATCH]teacher/update_logouttime/{flowId}
+*请求类型 PATCH
+*接口描述 教师客户端开启定时器，每隔1分钟心跳
+*响应代码
+**201 操作成功
+*响应示例
+<pre>
+{
+"success": true--提示
+}
+</pre>
+===  [PATCH]users/{customerId}/classrooms/{classroomId}/update_entrytime
+*请求类型 PATCH
+*接口描述 学生进入课堂，调用接口
+*响应代码
+**201 操作成功
+*响应示例
+<pre>
+{
+"flowId": "11904"--提示
+}
+</pre>
+===  [PATCH]users/student/update_logouttime/{logoutId}
+*请求类型 PATCH
+*接口描述 学生客户端开启定时器，每隔1分钟心跳
+*响应代码
+**201 操作成功
+*响应示例
+<pre>
+{
+"success": true--提示
+}
+</pre>

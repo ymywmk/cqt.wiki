@@ -3144,6 +3144,7 @@ CourseBase对象
 == redis key ==
 ===VIRTUALPATH:{userId}_STRING 用户的站点虚拟路径===
 *存储用户的站点虚拟路径 例如值为/CEdu_new
+== 账单计时入库 ==
 ===  [POST]vedio_play_his/master/add
 *请求类型 POST
 *接口描述 教师视频回放记录开始观看时间

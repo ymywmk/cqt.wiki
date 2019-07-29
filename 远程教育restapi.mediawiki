@@ -2244,7 +2244,7 @@ question对象
 }
 </pre>
 ===课程管理模块===
-====[GET]/course_bases?courseName={courseName}&courseType={courseType}&companyId={companyId}&limit=10&offset=0&count=true&auditStatus={auditStatus}&courseMode={courseMode}&showMode={showMode}&belongType={belongType}&proxyMode={proxyMode}&proxyCompanyId={proxyCompanyId}&filterCompanyId={filterCompanyId}&courseInteractiveType={courseInteractiveType}&threeLevelType={threeLevelType}&threeLvlId={threeLvlId} 获取课程基础信息列表 ====
+====[GET]/course_bases?courseName={courseName}&courseType={courseType}&companyId={companyId}&limit=10&offset=0&count=true&auditStatus={auditStatus}&courseMode={courseMode}&showMode={showMode}&belongType={belongType}&proxyMode={proxyMode}&proxyCompanyId={proxyCompanyId}&filterCompanyId={filterCompanyId}&courseInteractiveType={courseInteractiveType}&threeLevelType={threeLevelType}&threeLvlId={threeLvlId}&filterStartingLive={filterStartingLive}}&filterInventoryZone={filterInventoryZone} 获取课程基础信息列表 ====
 *请求类型 GET
 *接口描述 获取课程基础信息列表
 *url参数
@@ -2262,6 +2262,8 @@ question对象
 **proxyCompanyId:代理机构ID
 **filterCompanyId:不等于CompanyId
 **threeLvlId:三级分类id,空值查询所有分类
+**filterStartingLive:过滤已经开始的直播课 1过滤，默认空，不过滤
+**filterInventoryZone:过滤库存为0的互动课 1过滤，默认空，不过滤
 *请求内容
 *响应代码
 **200 操作成功

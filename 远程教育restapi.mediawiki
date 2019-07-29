@@ -3170,9 +3170,9 @@ CourseBase对象
 *请求内容
 <pre>
 {
-"id":"",---必填
+"id":"",----非必填
 "duration":"",---非必填
-"classRoomId":""---必填
+"classRoomId":""---直播、互动课必填、点播课非必填
 }
 </pre>
 *响应代码

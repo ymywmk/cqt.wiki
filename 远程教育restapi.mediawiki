@@ -1118,7 +1118,7 @@ LEAVE对象
 ]
 }
 </pre>
-===[GET]/course_three_lvl?companyId=&parentId=&delFlag= 获取三级分类列表===
+===[GET]/course_three_lvl?companyId=&parentIds=&delFlag= 获取三级分类列表===
 *请求类型 GET
 *接口描述 获取三级分类列表
 *请求内容
@@ -1126,7 +1126,7 @@ LEAVE对象
 <pre>
 {
    "companyId":"",//三级分类所属机构 必填
-   "parentId":"",//三级分类父亲分类 非必填
+   "parentIds":"",//三级分类祖父ids 非必填
    "delFlag":""  //删除标注 1未删除，0删除 默认值1
 }
 </pre>

@@ -3022,7 +3022,16 @@ CourseBase对象
            }]
 }
 </pre>
-
+====[POST]/classrooms/student/updateAttendance?attendanceState=&classroomId=  更新学生考勤状态 ====
+*请求类型 POST
+*接口描述 更新学生考勤状态
+*请求内容
+<pre>
+ "attendanceState" //考勤状态（0未开课，1正常，10迟到，20早退，30矿工，40请假））
+ "classroomId"  //课堂id
+</pre>
+*响应代码
+**201 操作成功
 ===阿里直播模块===
 ====[GET]/ali/live/getUrl/{roodId}/{effTime} 获取阿里直播推流拉流url ====
 *请求类型 GET

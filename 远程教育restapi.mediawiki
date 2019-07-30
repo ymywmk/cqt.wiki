@@ -3221,7 +3221,7 @@ CourseBase对象
 "id": "402867816c3d2ee9016c3d2ee9350000"--返回id保存更新的时候要用
 }
 </pre>
-===  [PATCH]users/student/update_logouttime/{id}
+===  [PATCH]bill/student/update_logouttime/{id}
 *请求类型 PATCH
 *接口描述 学生客户端开启定时器，每隔1分钟心跳
 *响应代码

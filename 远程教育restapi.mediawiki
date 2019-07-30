@@ -3200,7 +3200,7 @@ CourseBase对象
 "id": "ff8080816aa190e1016aa1988c310014"--提示
 }
 </pre>
-===  [POST]bill/add/{classroomId}
+===  [POST]bill/add
 *请求类型 POST
 *接口描述 学生进入课堂，调用接口
 *请求内容

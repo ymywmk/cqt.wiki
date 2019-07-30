@@ -3165,7 +3165,7 @@ CourseBase对象
 "id":"",----非必填
 "duration":"",---非必填
 "classRoomId":""---直播、互动课必填、点播课非必填
-"roomType":"3"-----默认填3、必填
+"roomType":"3"-----互动：1、直播：2、点播：3、必填
 "userType":"1"-----默认填1、必填
 "countryType":"0"----国内：0、国外：1
 }
@@ -3187,7 +3187,7 @@ CourseBase对象
 "id":"",---必填
 "duration":"",---必填
 "classRoomId":""---非必填
-"roomType":"3"-----默认填3、必填
+"roomType":"3"-----互动：1、直播：2、点播：3、必填
 "userType":"1"-----默认填1、必填
 "countryType":"0"----国内：0、国外：1
 }

@@ -3050,6 +3050,24 @@ CourseBase对象
 	"pullUrl": "rtmp://educm.linkcircle.net/educm/444?auth_key=1562659160-0-0-e3c0d509bb830984860c185dd0e4337c"  --拉流地址
 }
 </pre>
+
+====[GET]]/v0.1/api/ali/live/isPush/{roodId} 获取推流状态 ====
+*请求类型 GET
+**roodId:教室id
+*接口描述 获取阿里直播推流拉流url
+*请求示例：127.0.0.1:8080/v0.1/api/ali/live/isPush/8888
+*响应代码
+**200 操作成功
+*响应示例
+<pre>
+返回参数（String）
+0:正在推流
+1：未推流
+返回示例：
+0
+1
+</pre>
+
 == IM消息结构体 ==
 ===Protocal对象===
 <pre>

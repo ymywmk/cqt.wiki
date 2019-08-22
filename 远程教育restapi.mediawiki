@@ -866,7 +866,7 @@ user对象
 ]
 }
 </pre>
-===[GET]/users/{userId}/classrooms/{classroomId}/muteUser_info 获取用户标注信息===
+===[GET]/users/{userId}/classrooms/{classroomId}/shareUser_info 获取课堂可标注用户列表==
 *请求类型 GET
 *接口描述 获取用户标注信息
 *请求内容
@@ -878,6 +878,18 @@ user对象
 "items":[
 用户ID,...
 ]
+}
+</pre>
+===[GET]/users/classrooms/{classroomId}/chat_info 获取教师操作禁止输入聊天，恢复输入聊天事件==
+*请求类型 GET
+*接口描述  获取教师操作禁止输入聊天，恢复输入操作信息
+*请求内容
+*响应代码
+**200 操作成功
+*响应示例
+<pre>
+{
+"body":"1" //0教师禁止输入聊天，教师允许输入聊天
 }
 </pre>
 ===[PATCH]/users/{userId}/classrooms/{classroomId}/update_intime 更新学生首次进入教室时间及试听课状态===

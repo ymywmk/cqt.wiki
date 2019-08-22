@@ -2301,7 +2301,7 @@ CourseBase对象,...
   "type" : "课程类别 0  默认，10 试听课,20 补课",
   "belongType": "课程类型",
   "courseType" : "课程类别(1对1，1对4)",
-  "courseScale" : "课程类别(规模：1v1，1v2, 1v4, 1v8)",  --2.3.1新增
+  "courseScale" : "课程类别(规模：1:1v1，2:1v2, 4:1v4, 8:1v8)",  --2.3.1新增
   "courseTimes":"课时",
   "totalInventory": "剩余总库存",
   "totalTeacherNum": "剩余教师授课数",

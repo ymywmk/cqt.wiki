@@ -866,7 +866,7 @@ user对象
 ]
 }
 </pre>
-===[GET]/users/{userId}/classrooms/{classroomId}/shareUser_info 获取课堂可标注用户列表==
+===[GET]/users/{userId}/classrooms/{classroomId}/shareUser_info 获取课堂可标注用户列表===
 *请求类型 GET
 *接口描述 获取用户标注信息
 *请求内容
@@ -880,7 +880,7 @@ user对象
 ]
 }
 </pre>
-===[GET]/users/classrooms/{classroomId}/chat_info 获取教师操作禁止输入聊天，恢复输入聊天事件==
+===[GET]/users/classrooms/{classroomId}/chat_info 获取教师操作禁止输入聊天，恢复输入聊天事件===
 *请求类型 GET
 *接口描述  获取教师操作禁止输入聊天，恢复输入操作信息
 *请求内容

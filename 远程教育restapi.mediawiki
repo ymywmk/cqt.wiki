@@ -98,6 +98,8 @@ CLASSES_HAVE_BEGUN_ERROR 课程已经开课的错误code
 DOUBLE_BOOKING_ERROR  课程重复购买的错误code
 --20190807
 REFUND_EXPIRED 退款失败异常 
+--20190823
+ACCOUNT_INSTITUTIONS_DISABLED_EXCEPTIONS 尊敬的用户，您的平台使用账号因机构业务合作到期终止服务，如您有使用疑问，可致电机构客服电话进行处理。
 }
 </pre>
 ==数据结构==

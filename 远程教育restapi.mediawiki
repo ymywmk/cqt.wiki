@@ -711,13 +711,16 @@ ACCOUNT_INSTITUTIONS_DISABLED_EXCEPTIONS 尊敬的用户，您的平台使用账
 *接口描述 用户注册*请求内容
 <pre>
 {
-"telephone": "", --支持手机
-"password": "", --用户密码
-"confirmpwd": "", --确认密码
-"email": "", --邮箱
-"englishName": "", --英语昵称
-"icode": "", --注册码
-"appName": ""  --租户名（多租户隔离）
+"telephone": "", --支持手机 必填
+"companyId":"", --机构Id 必填
+"appName": "",  --租户名（多租户隔离） 必填
+"englishName": "", --姓名 必填
+"nickName": "", --昵称 非必填
+"sex": "", --性别 必填
+"email": "", --邮箱 必填
+"password": "", --用户密码 必填
+"confirmpwd": "", --确认密码 必填
+"icode": "" --注册码 非必填
 }
 </pre>
 *响应代码

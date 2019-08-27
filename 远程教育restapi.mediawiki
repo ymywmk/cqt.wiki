@@ -2065,6 +2065,49 @@ question对象
         },...]
 }
 </pre>
+====[GET]/companys/list?name= 获取所有机构列表====
+*请求类型 GET
+*接口描述 获取所有机构列表
+*请求内容
+**name:按机构名称过滤 非必填
+*响应代码
+**200 操作成功
+*响应示例
+<pre>
+{
+"items":[
+ {
+            "id": "d434b0cffa35491bb6b1b59d9b1de1df",
+            "appName": "cqt",
+            "parentId": "0",
+            "parentIds": "0,",
+            "name": "承启通",
+            "sort": 30,
+            "areaId": "bb76c1a6a72e494e867a4ae4ea3c02ad",
+            "code": "1",
+            "type": "1",
+            "grade": "1",
+            "address": "",
+            "financeCode": "",
+            "socialCode": "",
+            "planNum": "",
+            "workNum": "",
+            "property": "",
+            "master": "",
+            "phone": "",
+            "fax": "",
+            "email": "",
+            "useable": "1",
+            "primaryPerson": "",
+            "deputyPerson": "",
+            "createBy": "1",
+            "createDate": "2016-11-27T07:25:32.000+0000",
+            "updateDate": "2016-11-27T07:25:32.000+0000",
+            "remarks": "",
+            "delFlag": "0"
+        },...]
+}
+</pre>
 ===机构配置===
 ====[PATCH]/company_configs/{company_id} 修改机构配置信息====
 *请求类型 PATCH

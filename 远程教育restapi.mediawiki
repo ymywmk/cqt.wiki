@@ -2329,7 +2329,7 @@ question对象
 **threeLvlId:三级分类id,空值查询所有分类
 **filterStartingLive:过滤已经开始的直播课 1过滤，默认空，不过滤
 **filterInventoryZone:过滤库存为0的互动课 1过滤，默认空，不过滤
-**courseInteractiveTypeList:筛选互动课=1，点播课=2，直播课=3 如1,2,3
+**courseInteractiveTypeList:筛选互动课=1，直播课=2，点播课=3 如1,2,3
 **filterScreeningFree:筛选免费课程 1筛选,默认不筛选
 **filterScreeningPromotion:筛选免费课程促销课程 1筛选，默认不筛选
 **descPriceAsc:价格排序0=综合排序 综合排序则为按课程添加时间倒叙排序，1=价格从低到高，2=价格从高到底，默认综合排序

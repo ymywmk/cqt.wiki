@@ -11,6 +11,11 @@
 ==数据结构==
 ===USER 用户信息===
 ==/api 接口==
-===[POST]/meeting 创建会议===
-===[POST]/meeting/actions/join 加入会议===
-===[POST]/meeting/actions/end 结束会议===
+===[POST]/meetings 创建会议===
+===[POST]/meetings/{meetingId}/actions/join 加入会议===
+===[POST]/meetings/actions/end 结束会议===
+===[GET]/meetings/{meetingId}/users 获取会议人员名单===
+===[GET]/meetings/{meetingId}/infos 获取会议信息===
+===[GET]/meetings/{meetingId}/recordings 获取会议录制信息===
+===[GET]/meetings/{meetingId}/messages 获取会议聊天消息===
+

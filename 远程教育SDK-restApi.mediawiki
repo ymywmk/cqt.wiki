@@ -63,7 +63,45 @@
 }
 </pre>
 ===[POST]/meetings/{meetingId}/actions/join 加入会议===
-===[POST]/meetings/actions/end 结束会议===
+*请求类型 POST
+*接口描述 加入会议
+*url参数 
+**meetingId 会议id 必填
+*请求内容
+<pre>
+{
+"userName": "",--用户名称  必填
+"userId": "", --用户ID
+"language": "", --当前用户语种 1中文  2英语
+}
+</pre>
+*响应代码
+**201 操作成功
+*响应示例
+<pre>
+{
+"id": "",--流水号
+"user_id": "",--用户Id
+"url": "https://yourserver.com/client/xxx.html?authToken=ai1wqj8wb6s7rnk0",--用户Id
+"authToken":"ai1wqj8wb6s7rnk0" --token信息
+}
+</pre>
+===[PATCH]/meetings/{meetingId}/actions/end 结束会议===
+*请求类型 PATCH
+*接口描述 结束会议
+*url参数 
+**meetingId 会议id 必填
+*响应代码
+**200 操作成功
+*响应示例
+<pre>
+{
+"id": "",--流水号
+"userId": "",--用户Id
+"url": "https://yourserver.com/client/xxx.html?authToken=ai1wqj8wb6s7rnk0",--用户Id
+"authToken":"ai1wqj8wb6s7rnk0" --token信息
+}
+</pre>
 ===[GET]/meetings/{meetingId}/users 获取会议人员名单===
 ===[GET]/meetings/{meetingId}/infos 获取会议信息===
 ===[GET]/meetings/{meetingId}/recordings 获取会议录制信息===

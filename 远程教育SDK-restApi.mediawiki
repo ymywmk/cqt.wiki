@@ -5,6 +5,17 @@
 ====测试环境：http://58.220.51.56/v0.1====
 ====测试环境: https://edutest.linkcircle.cn:9081/v0.1====
 ====线上环境：http://edu.linkcircle.cn/v0.1====
+===checkNum用法===
+*以下需要权限的接口需要传checksum授权信息鉴权，salt 是给用户的凭证信息
+<pre>
+String urlJoin = URL + "api/join?";
+String joinParameters = "meetingID=" + urlEncode(meetingID)
+                + "&fullName=" + urlEncode(username )
+                + "&userID=" + urlEncode(userId )
+                + "&companyId=" + companyId
+                + "&redirect=true";
+String checksum=checksum("join" + joinParameters + salt);
+</pre>
 ===web页面===
 ===异常处理===
 ==错误code信息==

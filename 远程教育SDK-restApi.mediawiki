@@ -163,4 +163,25 @@
 }
 </pre>
 ===[GET]/meetings/{meetingId}/messages 获取会议聊天消息===
+*请求类型 GET
+*接口描述 获取会议聊天消息
+*url参数 
+**meetingId 会议id 必填
+*响应代码
+**200 操作成功
+*响应示例
+<pre>
+{
 
+"items":[
+{
+"id": "",--流水号
+"userId": "",--用户ID
+"userName": "",--用户名称
+"userRole": "",--用户角色 1 主持人  2 观众
+"content": "",--消息内容
+},...
+]
+
+}
+</pre>

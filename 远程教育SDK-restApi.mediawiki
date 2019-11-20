@@ -18,9 +18,9 @@
 <pre>
 {
 "name": "",--会议名称  必填
-"meetingId": "",--会议id 必填
 "callbackUrl": 1234444555, --回调地址URL，主要用于教师、学生进入课堂、退出课堂、结束课程等消息通知 
 "courseTitle": 1244444555, --课程标题
+"roomId": "",--roomId
 "companyId": "",  --机构ID
 "roomType": "",  --课程模板类型（0互动、1直播、2双师课，。。。）
 "pptAnimation": "",  --课件URL地址，多个课件用符号|分割
@@ -58,8 +58,7 @@
 *响应示例
 <pre>
 {
-"id": "",--流水号
-"meetingId": "",--会议id
+"meetingId": "",--会议id流水号
 }
 </pre>
 ===[POST]/meetings/{meetingId}/actions/join 加入会议===
@@ -119,6 +118,30 @@
 }
 </pre>
 ===[GET]/meetings/{meetingId}/infos 获取会议信息===
+*请求类型 GET
+*接口描述 获取会议人员名单
+*url参数 
+**meetingId 会议id 必填
+*响应代码
+**200 操作成功
+*响应示例
+<pre>
+{
+"meetingId": "",--流水号
+"meetingName": "",--用户Id
+"createTime": "1",-- 1 主持人  2 观众
+"running":"ai1wqj8wb6s7rnk0" --用户名
+"attendees":[
+{
+"id": "",--流水号
+"userId": "",--用户Id
+"role": "1",-- 1 主持人  2 观众
+"userName":"ai1wqj8wb6s7rnk0" --用户名
+}
+]
+
+}
+</pre>
 ===[GET]/meetings/{meetingId}/recordings 获取会议录制信息===
 ===[GET]/meetings/{meetingId}/messages 获取会议聊天消息===
 

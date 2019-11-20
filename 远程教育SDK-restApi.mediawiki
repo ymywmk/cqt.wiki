@@ -12,6 +12,56 @@
 ===USER 用户信息===
 ==/api 接口==
 ===[POST]/meetings 创建会议===
+*请求类型 POST
+*接口描述 创建会议
+*请求内容
+<pre>
+{
+"name": "",--会议名称  必填
+"meetingId": "",--会议id 必填
+"callbackUrl": 1234444555, --回调地址URL，主要用于教师、学生进入课堂、退出课堂、结束课程等消息通知 
+"courseTitle": 1244444555, --课程标题
+"companyId": "",  --机构ID
+"roomType": "",  --课程模板类型（0互动、1直播、2双师课，。。。）
+"pptAnimation": "",  --课件URL地址，多个课件用符号|分割
+"waterText": "",  --文字水印
+"waterTextColor": "",  --文字水印颜色
+"waterTextFont": "",  --文字水印字体
+"waterImgUrl": "",  --水印图片URL
+"waterTransparence": "",  --水印图片透明度
+"waterPosition": "",  ---水印位置：1左上角、2右上角、3左下角、4右下角、5中心点
+"bgImgUrl": "",  --白板背景图片URL
+"logoImgUrl": "",  --企业Logo图片URL
+"logoText": "",  --企业Logo文字
+"logoTextColor": "",  --企业Logo文字颜色
+"logoTextFont": "",  --企业Logo文字字体
+"notifyContent": "",  --公告信息
+"beginTime": "",  --课程开始时间
+"endTime": "",  --课程结束时间
+"preWarnTime": "",  -- 下课提前n分钟提醒，0表示不提醒，默认为0
+"isForceCheckOut": "",  --课程结束时间到是否强制退出，1为强制退出，默认为0
+"logoutUrl": "",  --退出课堂时跳转页面Url地址
+"isKeepImRecords": "",  --是否保存聊天记录 1保存  0不保存
+"isSetup": "",  --是否进行音视频设置，1为需要设置，默认为0
+"videoQuality": "",  --视频质量：0高清、1标清、2低清、3流畅。（避免繁琐设置，各等级质量预设好视频分辨率、码率、帧率）
+"audioQuality": "",  --音频质量：0标准品质、1高品质（避免繁琐设置，各等级质量预设好音频采样率、码率）
+"IsMuteOnStart": "",  --是否进入时全体学生静音 1全体静音  0不全体静音
+"isVPN": "",  --是否VPN加速，1为加速，默认为0
+"isAudioOnly": "",  --是否只听音频，1为只听音频，默认为0
+"isRecord": "",  --是否开启自动录制，1为自动录制，默认为0
+"frameRate": "" --录制帧频，帧频越大越流畅，10~30直接的数字，默认为20
+
+}
+</pre>
+*响应代码
+**201 操作成功
+*响应示例
+<pre>
+{
+"id": "",--流水号
+"meetingId": "",--会议id
+}
+</pre>
 ===[POST]/meetings/{meetingId}/actions/join 加入会议===
 ===[POST]/meetings/actions/end 结束会议===
 ===[GET]/meetings/{meetingId}/users 获取会议人员名单===

@@ -29,24 +29,29 @@ String checksum=checksum("join" + joinParameters + salt);
 <pre>
 {
 "name": "",--会议名称  必填
-"callbackUrl": 1234444555, --回调地址URL，主要用于教师、学生进入课堂、退出课堂、结束课程等消息通知 
-"courseTitle": 1244444555, --课程标题
+"callbackUrl": "", --回调地址URL，主要用于教师、学生进入课堂、退出课堂、结束课程等消息通知 
+"courseTitle": "", --课程标题
 "roomId": "",--roomId
 "companyId": "",  --机构ID
 "roomType": "",  --课程模板类型（0互动、1直播、2双师课，。。。）
-"pptAnimation": "",  --课件URL地址，多个课件用符号|分割
-"waterText": "",  --文字水印
-"waterTextColor": "",  --文字水印颜色
-"waterTextFont": "",  --文字水印字体
-"waterImgUrl": "",  --水印图片URL
-"waterTransparence": "",  --水印图片透明度
-"waterPosition": "",  ---水印位置：1左上角、2右上角、3左下角、4右下角、5中心点
+"pptAnimation": [ URL,...],  --课件URL地址，多个课件用符号|分割
+"water":{
+"text": "",  --文字水印
+"textColor": "",  --文字水印颜色
+"textFont": "",  --文字水印字体
+"imgUrl": "",  --水印图片URL
+"transparence": "",  --水印图片透明度
+"position": "",  ---水印位置：1左上角、2右上角、3左下角、4右下角、5中心点
+},
 "bgImgUrl": "",  --白板背景图片URL
-"logoImgUrl": "",  --企业Logo图片URL
-"logoText": "",  --企业Logo文字
-"logoTextColor": "",  --企业Logo文字颜色
-"logoTextFont": "",  --企业Logo文字字体
+"logo":{
+"imgUrl": "",  --企业Logo图片URL
+"text": "",  --企业Logo文字
+"textColor": "",  --企业Logo文字颜色
+"textFont": "",  --企业Logo文字字体
+}
 "notifyContent": "",  --公告信息
+"maxCount": "",  --课程最大人数
 "beginTime": "",  --课程开始时间
 "endTime": "",  --课程结束时间
 "preWarnTime": "",  -- 下课提前n分钟提醒，0表示不提醒，默认为0
@@ -56,12 +61,11 @@ String checksum=checksum("join" + joinParameters + salt);
 "isSetup": "",  --是否进行音视频设置，1为需要设置，默认为0
 "videoQuality": "",  --视频质量：0高清、1标清、2低清、3流畅。（避免繁琐设置，各等级质量预设好视频分辨率、码率、帧率）
 "audioQuality": "",  --音频质量：0标准品质、1高品质（避免繁琐设置，各等级质量预设好音频采样率、码率）
-"IsMuteOnStart": "",  --是否进入时全体学生静音 1全体静音  0不全体静音
+"isMuteOnStart": "",  --是否进入时全体学生静音 1全体静音  0不全体静音
 "isVPN": "",  --是否VPN加速，1为加速，默认为0
 "isAudioOnly": "",  --是否只听音频，1为只听音频，默认为0
 "isRecord": "",  --是否开启自动录制，1为自动录制，默认为0
 "frameRate": "" --录制帧频，帧频越大越流畅，10~30直接的数字，默认为20
-
 }
 </pre>
 *响应代码
@@ -83,6 +87,7 @@ String checksum=checksum("join" + joinParameters + salt);
 "userName": "",--用户名称  必填
 "userId": "", --用户ID
 "language": "", --当前用户语种 1中文  2英语
+"role": "1",-- 1 主持人  2 观众
 }
 </pre>
 *响应代码

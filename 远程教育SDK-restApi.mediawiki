@@ -194,6 +194,7 @@ String checksum=checksum("join" + joinParameters + salt);
 "userName": "",--用户名称
 "userRole": "",--用户角色 1 主持人  2 观众
 "content": "",--消息内容
+"sendTime": "",--消息发送时间
 },...
 ]
 

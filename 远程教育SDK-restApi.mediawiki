@@ -81,7 +81,7 @@
 {
 "id": "",--流水号
 "user_id": "",--用户Id
-"url": "https://yourserver.com/client/xxx.html?authToken=ai1wqj8wb6s7rnk0",--用户Id
+"url": "https://yourserver.com/client/xxx.html?authToken=ai1wqj8wb6s7rnk0",--会议地址页面
 "authToken":"ai1wqj8wb6s7rnk0" --token信息
 }
 </pre>
@@ -95,10 +95,6 @@
 *响应示例
 <pre>
 {
-"id": "",--流水号
-"userId": "",--用户Id
-"url": "https://yourserver.com/client/xxx.html?authToken=ai1wqj8wb6s7rnk0",--用户Id
-"authToken":"ai1wqj8wb6s7rnk0" --token信息
 }
 </pre>
 ===[GET]/meetings/{meetingId}/users 获取会议人员名单===
@@ -110,12 +106,14 @@
 **200 操作成功
 *响应示例
 <pre>
+"items":[
 {
 "id": "",--流水号
 "userId": "",--用户Id
 "role": "1",-- 1 主持人  2 观众
-"userName":"ai1wqj8wb6s7rnk0" --用户名
+"userName":"" --用户名
 }
+]
 </pre>
 ===[GET]/meetings/{meetingId}/infos 获取会议信息===
 *请求类型 GET
@@ -130,13 +128,13 @@
 "meetingId": "",--流水号
 "meetingName": "",--用户Id
 "createTime": "1",-- 1 主持人  2 观众
-"running":"ai1wqj8wb6s7rnk0" --用户名
+"running":"1" -- 是否会议中  1 会议中 0不是会议中
 "attendees":[
 {
 "id": "",--流水号
 "userId": "",--用户Id
 "role": "1",-- 1 主持人  2 观众
-"userName":"ai1wqj8wb6s7rnk0" --用户名
+"userName":"" --用户名
 }
 ]
 

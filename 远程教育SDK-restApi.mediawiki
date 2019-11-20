@@ -210,3 +210,19 @@ String checksum=checksum("join" + joinParameters + salt);
 
 }
 </pre>
+==/api 回调接口==
+===[POST]用户进出状态接口回调===
+*请求类型 POST
+*接口描述 用户进出状态接口回调
+*请求内容
+{
+"userId": "",--用户ID sdk服务这边的id
+"meetingId": "",--会议ID
+"inOrOut": ""--进入或退出教室，1进入  0退出
+}
+*响应代码
+**200 操作成功
+*响应示例
+<pre>
+{
+}

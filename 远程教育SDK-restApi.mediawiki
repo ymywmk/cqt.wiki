@@ -66,6 +66,16 @@ String checksum=checksum("join" + joinParameters + salt);
 "isAudioOnly": "",  --是否只听音频，1为只听音频，默认为0
 "isRecord": "",  --是否开启自动录制，1为自动录制，默认为0
 "frameRate": "" --录制帧频，帧频越大越流畅，10~30直接的数字，默认为20
+"users":[
+{
+"id": "",--流水号
+"userId": "",--用户Id
+"role": "1",-- 1 主持人  2 观众
+"userName":"" --用户名
+}
+},...
+]
+
 }
 </pre>
 *响应代码
@@ -143,7 +153,7 @@ String checksum=checksum("join" + joinParameters + salt);
 {
 "meetingId": "",--流水号
 "meetingName": "",--用户Id
-"createTime": "1",-- 1 主持人  2 观众
+"createTime": "",-- 创建时间
 "running":"1" -- 是否会议中  1 会议中 0不是会议中
 "attendees":[
 {

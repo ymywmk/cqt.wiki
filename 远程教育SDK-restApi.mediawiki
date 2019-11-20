@@ -119,7 +119,7 @@
 </pre>
 ===[GET]/meetings/{meetingId}/infos 获取会议信息===
 *请求类型 GET
-*接口描述 获取会议人员名单
+*接口描述 获取会议信息
 *url参数 
 **meetingId 会议id 必填
 *响应代码
@@ -143,5 +143,24 @@
 }
 </pre>
 ===[GET]/meetings/{meetingId}/recordings 获取会议录制信息===
+*请求类型 GET
+*接口描述 获取会议录制信息
+*url参数 
+**meetingId 会议id 必填
+*响应代码
+**200 操作成功
+*响应示例
+<pre>
+{
+
+"items":[
+{
+"id": "",--流水号
+"recordFileUrl": "",--课堂录制视频文件url地址
+},...
+]
+
+}
+</pre>
 ===[GET]/meetings/{meetingId}/messages 获取会议聊天消息===
 

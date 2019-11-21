@@ -29,31 +29,17 @@ String checksum=checksum("join" + joinParameters + salt);
 <pre>
 {
 "name": "",--会议名称  必填
-"callbackUrl": "", --回调地址URL，主要用于教师、学生进入课堂、退出课堂、结束课程等消息通知 
-"courseTitle": "", --课程标题
+"maxCount": "",  --最大人数
+"title": "", --标题，课程标题
 "roomId": "",--roomId
 "companyId": "",  --机构ID
-"roomType": "",  --课程模板类型（0互动、1直播、2双师课，。。。）
-"pptAnimation": [ URL,...],  --课件URL地址，多个课件用符号|分割
-"water":{
-"text": "",  --文字水印
-"textColor": "",  --文字水印颜色
-"textFont": "",  --文字水印字体
-"imgUrl": "",  --水印图片URL
-"transparence": "",  --水印图片透明度
-"position": "",  ---水印位置：1左上角、2右上角、3左下角、4右下角、5中心点
-},
-"bgImgUrl": "",  --白板背景图片URL
-"logo":{
-"imgUrl": "",  --企业Logo图片URL
-"text": "",  --企业Logo文字
-"textColor": "",  --企业Logo文字颜色
-"textFont": "",  --企业Logo文字字体
-}
-"notifyContent": "",  --公告信息
-"maxCount": "",  --课程最大人数
-"beginTime": "",  --课程开始时间
+"beginTime": "",  --开始时间
 "endTime": "",  --课程结束时间
+"roomType": "",  --课程模板类型（0互动、1直播、2双师课，。。。）
+"callbackUrl": "", --回调地址URL，主要用于教师、学生进入课堂、退出课堂、结束课程等消息通知 
+"bgImgUrl": "",  --白板背景图片URL
+"pptAnimation": [ URL,...],  --课件URL地址，多个课件用符号|分割
+"notifyContent": "",  --公告信息
 "preWarnTime": "",  -- 下课提前n分钟提醒，0表示不提醒，默认为0
 "isForceCheckOut": "",  --课程结束时间到是否强制退出，1为强制退出，默认为0
 "logoutUrl": "",  --退出课堂时跳转页面Url地址
@@ -66,6 +52,20 @@ String checksum=checksum("join" + joinParameters + salt);
 "isAudioOnly": "",  --是否只听音频，1为只听音频，默认为0
 "isRecord": "",  --是否开启自动录制，1为自动录制，默认为0
 "frameRate": "" --录制帧频，帧频越大越流畅，10~30直接的数字，默认为20
+"water":{
+"text": "",  --文字水印
+"textColor": "",  --文字水印颜色
+"textFont": "",  --文字水印字体
+"imgUrl": "",  --水印图片URL
+"transparence": "",  --水印图片透明度
+"position": "",  ---水印位置：1左上角、2右上角、3左下角、4右下角、5中心点
+},
+"logo":{
+"imgUrl": "",  --企业Logo图片URL
+"text": "",  --企业Logo文字
+"textColor": "",  --企业Logo文字颜色
+"textFont": "",  --企业Logo文字字体
+}
 "users":[
 {
 "id": "",--流水号

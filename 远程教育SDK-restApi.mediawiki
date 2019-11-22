@@ -29,22 +29,24 @@ String checksum=checksum("join" + joinParameters + salt);
 <pre>
 {
 "name": "",--会议名称  必填
-"maxCount": "",  --最大人数
+"maxNum": "",  --会议限制最大人数
+"topNum": "",  --实际会议的峰值人数
 "title": "", --标题，课程标题
-"roomId": "",--roomId
 "companyId": "",  --机构ID
 "beginTime": "",  --开始时间
-"endTime": "",  --课程结束时间
+"endTime": "",  --结束时间
+"realBeginTime": "",  --实际开始时间
+"realEndTime": "",  --实际结束时间
 "roomType": "",  --课程模板类型（0互动、1直播、2双师课，。。。）
 "callbackUrl": "", --回调地址URL，主要用于教师、学生进入课堂、退出课堂、结束课程等消息通知 
 "bgImgUrl": "",  --白板背景图片URL
-"pptAnimation": [ URL,...],  --课件URL地址，多个课件用符号|分割
-"notifyContent": "",  --公告信息
+"pptAnimation": [ URL,...],  --课件URL地址,json
+"notifyContent": [ content,...],  --公告信息, content:公告内容
 "preWarnTime": "",  -- 下课提前n分钟提醒，0表示不提醒，默认为0
 "isForceCheckOut": "",  --课程结束时间到是否强制退出，1为强制退出，默认为0
 "logoutUrl": "",  --退出课堂时跳转页面Url地址
 "isKeepImRecords": "",  --是否保存聊天记录 1保存  0不保存
-"isSetup": "",  --是否进行音视频设置，1为需要设置，默认为0
+"isVideoSet": "",  --是否进行音视频设置，1为需要设置，默认为0
 "videoQuality": "",  --视频质量：0高清、1标清、2低清、3流畅。（避免繁琐设置，各等级质量预设好视频分辨率、码率、帧率）
 "audioQuality": "",  --音频质量：0标准品质、1高品质（避免繁琐设置，各等级质量预设好音频采样率、码率）
 "isMuteOnStart": "",  --是否进入时全体学生静音 1全体静音  0不全体静音
@@ -68,12 +70,11 @@ String checksum=checksum("join" + joinParameters + salt);
 }
 "users":[
 {
-"id": "",--流水号
 "userId": "",--用户Id
 "role": "1",-- 1 主持人  2 观众
 "userName":"" --用户名
 }
-},...
+,...
 ]
 
 }

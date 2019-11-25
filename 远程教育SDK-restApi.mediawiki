@@ -28,8 +28,8 @@ String checksum=checksum("join" + joinParameters + salt);
 *请求内容
 <pre>
 {
-"companyId": "",--客户机构id
-"key": ""  --用户凭证
+"companyId": "",--客户机构id 必填
+"key": ""  --用户凭证 必填
 }
 </pre>
 *响应代码

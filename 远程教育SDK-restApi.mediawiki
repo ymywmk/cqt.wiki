@@ -22,6 +22,24 @@ String checksum=checksum("join" + joinParameters + salt);
 ==数据结构==
 ===USER 用户信息===
 ==/api 接口==
+===[POST]/bearToken 创建bearToken===
+*请求类型 POST
+*接口描述 创建token
+*请求内容
+<pre>
+{
+"companyId": "",--客户机构id
+"key": ""  --用户凭证
+}
+</pre>
+*响应代码
+**201 操作成功
+*响应示例
+<pre>
+{
+"bearToken": "",--token值 
+}
+</pre>
 ===[POST]/meetings 创建会议===
 *请求类型 POST
 *接口描述 创建会议

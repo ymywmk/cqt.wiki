@@ -80,7 +80,7 @@ String checksum=checksum("join" + joinParameters + salt);
 "textColor": "",  --企业Logo文字颜色
 "textFont": "",  --企业Logo文字字体
 },
-"users":[           --（必填）
+"users":[           --（非必填）
 {
 "userId": "",   --用户Id （必填）
 "role": "1",     -- 1 主持人 ，2观众（必填）

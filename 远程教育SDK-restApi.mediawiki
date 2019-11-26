@@ -103,7 +103,6 @@ authtoken：2YotnFZFEjr1zCsicMWpAA
 *请求内容
 <pre>
 {
-"token":"",      --token  （必填）String
 "userId": "",    --用户ID （必填） String 
 "companyId":"",  --机构ID （必填） String
 "userName": "",  --用户名称  （必填）String

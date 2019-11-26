@@ -103,14 +103,14 @@ authtoken：bearer 2YotnFZFEjr1zCsicMWpAA
 *请求内容
 <pre>
 {
-"userId": "",    --用户ID （必填） String 
-"companyId":"",  --机构ID （必填） String
-"userName": "",  --用户名称  （必填）String
+"userId": "",    --用户ID （必填） String（64） 
+"companyId":"",  --机构ID （必填） String（64）
+"userName": "",  --用户名称  （必填）String（64）
 "language":1,    --当前用户语种1=中文，2=英语 （非必填）Int 选择范围1~2，默认值1
 "role": "1",     --用户角色1=主持人，2=观众，3=旁观者 （非必填）Int 选择范围1~3，默认值2
-"header":"",     --用户头像url地址 （非必填） String
-"param1":"",     --接入方自定义字段1 （非必填）String
-"param2":""      --接入方自定义字段1 （非必填）String
+"header":"",     --用户头像url地址 （非必填） String（255）
+"param1":"",     --接入方自定义字段1 （非必填）String（1000）
+"param2":""      --接入方自定义字段1 （非必填）String（1000）
 }
 </pre>
 *响应代码
@@ -118,17 +118,17 @@ authtoken：bearer 2YotnFZFEjr1zCsicMWpAA
 *响应示例
 <pre>
 {
-"id": "",--流水号
-"userId": "", --用户Id
-"meetingId": "", --会议Id
-"url": "https://yourserver.com/client/xxx.html?meetingId=123613&userId=2356&token=37267621",--会议地址页面
+"id": "",--流水号 String
+"userId": "", --用户Id String
+"meetingId": "", --会议Id String
+"url": "https://yourserver.com/client/xxx.html?meetingId=123613&userId=2356&token=37267621",--会议地址页面 String
 }
 </pre>
 ===[PATCH]/meetings/{meetingId}/actions/end 结束会议===
 *请求类型 PATCH
 *接口描述 结束会议
 *url参数 
-**meetingId 会议id 必填
+**meetingId 会议id 必填 String
 *响应代码
 **200 操作成功
 *响应示例
@@ -147,10 +147,10 @@ authtoken：bearer 2YotnFZFEjr1zCsicMWpAA
 <pre>
 "items":[
 {
-"id": "",--流水号
-"userId": "",--用户Id
-"role": "1",-- 1 主持人  2 观众
-"userName":"" --用户名
+"id": "",--流水号 String
+"userId": "",--用户Id String
+"role": "1",-- 1 主持人  2 观众  Int
+"userName":"" --用户名 String
 }
 ]
 </pre>
@@ -158,22 +158,22 @@ authtoken：bearer 2YotnFZFEjr1zCsicMWpAA
 *请求类型 GET
 *接口描述 获取会议信息
 *url参数 
-**meetingId 会议id 必填
+**meetingId 会议id 必填 String
 *响应代码
 **200 操作成功
 *响应示例
 <pre>
 {
-"meetingId": "",--流水号
-"meetingName": "",--用户Id
-"createTime": "",-- 创建时间
-"running":"1" -- 是否会议中  1 会议中 0不是会议中
-"attendees":[
+"meetingId": "",--流水号 String
+"meetingName": "",--会议名称 String
+"createTime": "",-- 创建时间 String
+"running":"1" -- 是否会议中  1 会议中 0不是会议中 Int
+"attendees":[  --会议成员列表 String
 {
-"id": "",--流水号
-"userId": "",--用户Id
-"role": "1",-- 1 主持人  2 观众
-"userName":"" --用户名
+"id": "",--流水号 String
+"userId": "",--用户Id String
+"role": "1",-- 1 主持人  2 观众 Int
+"userName":"" --用户名 String
 }
 ]
 
@@ -192,8 +192,8 @@ authtoken：bearer 2YotnFZFEjr1zCsicMWpAA
 
 "items":[
 {
-"id": "",--流水号
-"recordFileUrl": "",--课堂录制视频文件url地址
+"id": "",--流水号 String
+"recordFileUrl": "",--课堂录制视频文件url地址 String
 },...
 ]
 
@@ -203,7 +203,7 @@ authtoken：bearer 2YotnFZFEjr1zCsicMWpAA
 *请求类型 GET
 *接口描述 获取会议聊天消息
 *url参数 
-**meetingId 会议id 必填
+**meetingId 会议id 必填 String
 *响应代码
 **200 操作成功
 *响应示例
@@ -212,12 +212,12 @@ authtoken：bearer 2YotnFZFEjr1zCsicMWpAA
 
 "items":[
 {
-"id": "",--流水号
-"userId": "",--用户ID
-"userName": "",--用户名称
-"userRole": "",--用户角色 1 主持人  2 观众
-"content": "",--消息内容
-"sendTime": "",--消息发送时间
+"id": "",--流水号 String
+"userId": "",--用户ID String
+"userName": "",--用户名称 String
+"userRole": "",--用户角色 1 主持人  2 观众 Int
+"content": "",--消息内容 String
+"sendTime": "",--消息发送时间 String
 },...
 ]
 
@@ -230,9 +230,9 @@ authtoken：bearer 2YotnFZFEjr1zCsicMWpAA
 *请求内容
 <pre>
 {
-"userId": "",--用户ID sdk服务这边的id
-"meetingId": "",--会议ID
-"inOrOut": ""--进入或退出教室，1进入  0退出
+"userId": "",--用户ID sdk服务这边的id String(64)
+"meetingId": "",--会议ID String(64)
+"inOrOut": ""--进入或退出教室，1进入  0退出 Int
 }
 </pre>
 *响应代码

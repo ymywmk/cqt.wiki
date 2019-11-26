@@ -8,7 +8,7 @@
 ===authtoken===
 *authtoken为调用对外接口的凭证，需要从获取token接口获得，报文头Header附上authtoken, 格式如下： 
 <pre>
-authtoken：2YotnFZFEjr1zCsicMWpAA
+authtoken：bearer 2YotnFZFEjr1zCsicMWpAA
 </pre>
 ===web页面===
 ===异常处理===

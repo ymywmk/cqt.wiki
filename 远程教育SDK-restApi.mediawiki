@@ -109,6 +109,7 @@ String checksum=checksum("join" + joinParameters + salt);
 *请求内容
 <pre>
 {
+"token":"",      --token  （必填）String
 "userId": "",    --用户ID （必填） String 
 "companyId":"",  --机构ID （必填） String
 "userName": "",  --用户名称  （必填）String
@@ -125,9 +126,9 @@ String checksum=checksum("join" + joinParameters + salt);
 <pre>
 {
 "id": "",--流水号
-"user_id": "",--用户Id
-"url": "https://yourserver.com/client/xxx.html?authToken=ai1wqj8wb6s7rnk0",--会议地址页面
-"authToken":"ai1wqj8wb6s7rnk0" --token信息
+"userId": "", --用户Id
+"meetingId": "", --会议Id
+"url": "https://yourserver.com/client/xxx.html?meetingId=123613&userId=2356&token=37267621",--会议地址页面
 }
 </pre>
 ===[PATCH]/meetings/{meetingId}/actions/end 结束会议===

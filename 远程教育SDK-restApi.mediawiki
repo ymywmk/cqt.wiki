@@ -61,18 +61,18 @@ authtoken：bearer 2YotnFZFEjr1zCsicMWpAA
 "isRecord": "",  --是否开启自动录制，1为自动录制，0为五自动录制，默认为0 int（非必填）
 "frameRate": "", --录制帧频，帧频越大越流畅，10~30直接的数字，默认为20 int(非必填)
 "water":{              -- string(1000)（非必填） 
-"text": "",  --文字水印 string
-"textColor": "",  --文字水印颜色 string
-"textFont": "",  --文字水印字体 string
-"imgUrl": "",  --水印图片URL string
-"transparence": "",  --水印图片透明度 string
-"position": "",  ---水印位置：1左上角、2右上角、3左下角、4右下角、5中心点 string
+"text": "",  --文字水印 string（非必填）
+"textColor": "",  --文字水印颜色 string（非必填）
+"textFont": "",  --文字水印字体 string（非必填）
+"imgUrl": "",  --水印图片URL string（非必填）
+"transparence": "",  --水印图片透明度 string（非必填）
+"position": "",  ---水印位置：1左上角、2右上角、3左下角、4右下角、5中心点 string（非必填）
 },         
 "logo":{              --string(1000)（非必填） 
-"imgUrl": "",  --企业Logo图片URL string
-"text": "",  --企业Logo文字 string
-"textColor": "",  --企业Logo文字颜色 string
-"textFont": "",  --企业Logo文字字体 string
+"imgUrl": "",  --企业Logo图片URL string（非必填）
+"text": "",  --企业Logo文字 string（非必填）
+"textColor": "",  --企业Logo文字颜色 string（非必填）
+"textFont": "",  --企业Logo文字字体 string（非必填）
 },
 "users":[           --string(1000)（非必填）
 {
@@ -84,7 +84,6 @@ authtoken：bearer 2YotnFZFEjr1zCsicMWpAA
 "param2":""      --接入方自定义字段2 string（非必填）
 },...],
 "maxNum": "",  --会议限制最大人数 最多1000人 int（非必填）
-"createBy: "", --创建人id string(64)（必填）
 }
 </pre>
 *响应代码
@@ -212,12 +211,15 @@ authtoken：bearer 2YotnFZFEjr1zCsicMWpAA
 
 "items":[
 {
-"id": "",--流水号 String
-"userId": "",--用户ID String
-"userName": "",--用户名称 String
-"userRole": "",--用户角色 1 主持人  2 观众 Int
-"content": "",--消息内容 String
-"sendTime": "",--消息发送时间 String
+"msgId": "",--流水号 String
+"meeting_id": "",--会议id String
+"company_id": "",--归属公司 String
+"msg_type": "",--用户角色 1 主持人  2 观众 Int
+"content_type": "",--消息类型（1-单聊消息，2-群聊消息，3-群公告，4-系统消息，5-系统指令） String
+"msg_content": "",--内容 String
+"send_by": "",--发送者 String
+"send_date": "",--消息发送时间 String
+"send_to_user": "",--接收者 String
 },...
 ]
 

@@ -87,6 +87,7 @@ String checksum=checksum("join" + joinParameters + salt);
 ...],
 "topNum": "",  --实际会议的峰值人数 （非必填）
 "maxNum": "",  --会议限制最大人数 （非必填）
+"createBy: "", --创建人id （必填）
 }
 </pre>
 *响应代码

@@ -81,9 +81,11 @@ String checksum=checksum("join" + joinParameters + salt);
 "textFont": "",  --企业Logo文字字体
 },
 "users":[           --（必填）
-{"userId": "",--用户Id
-"role": "1",-- 1 主持人  2 观众
-"userName":"" --用户名},
+{"userId": "",   --用户Id
+"role": "1",     -- 1 主持人  2 观众
+"userName":"",   --用户名
+"header":""      --用户头像
+},
 ...],
 "maxNum": "",  --会议限制最大人数 （非必填）
 "createBy: "", --创建人id （必填）

@@ -5,10 +5,10 @@
 ====测试环境：http://58.220.51.56/v0.1====
 ====测试环境: https://edutest.linkcircle.cn:9081/v0.1====
 ====线上环境：http://edu.linkcircle.cn/v0.1====
-===beartoken===
-*beartoken为调用对外接口的凭证，需要从获取token接口获得，报文头Header附上beartoken, 格式如下： 
+===authtoken===
+*authtoken为调用对外接口的凭证，需要从获取token接口获得，报文头Header附上authtoken, 格式如下： 
 <pre>
-beartoken：2YotnFZFEjr1zCsicMWpAA
+authtoken：2YotnFZFEjr1zCsicMWpAA
 </pre>
 ===web页面===
 ===异常处理===
@@ -16,7 +16,7 @@ beartoken：2YotnFZFEjr1zCsicMWpAA
 ==数据结构==
 ===USER 用户信息===
 ==/api 接口==
-===[POST]/bearToken 创建bearToken===
+===[POST]/token 创建token===
 *请求类型 POST
 *接口描述 创建token
 *请求内容
@@ -31,7 +31,7 @@ beartoken：2YotnFZFEjr1zCsicMWpAA
 *响应示例
 <pre>
 {
-"bearToken": "",--token值 string 
+"token": "",--token值 string 
 }
 </pre>
 ===[POST]/meetings 创建会议===

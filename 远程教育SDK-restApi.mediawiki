@@ -156,11 +156,12 @@ authtoken：bearer 2YotnFZFEjr1zCsicMWpAA
 }
 ]
 </pre>
-===[GET]/meetings/{meetingId}/infos 获取会议信息===
+===[GET]/meetings/{meetingId}/info?id={meetingUserId} 获取会议信息===
 *请求类型 GET
 *接口描述 获取会议信息
 *url参数 
 **meetingId 会议id 必填 String
+**id 会议的用户id 选填 String
 *响应代码
 **200 操作成功
 *响应示例

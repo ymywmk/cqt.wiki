@@ -106,7 +106,7 @@ authtoken：bearer 2YotnFZFEjr1zCsicMWpAA
 "companyId":"",  --机构ID （必填） String（64）
 "userName": "",  --用户名称  （必填）String（64）
 "language":1,    --当前用户语种1=中文，2=英语 （非必填）Int 选择范围1~2，默认值1
-"role": "1",     --用户角色1=主持人，2=观众，3=旁观者 （非必填）Int 选择范围1~3，默认值2
+"role": "1",     --用户角色1=主持人，2=观众，3=旁观者 （必填）Int 选择范围1~3
 "header":"",     --用户头像url地址 （非必填） String（255）
 "param1":"",     --接入方自定义字段1 （非必填）String（1000）
 "param2":""      --接入方自定义字段1 （非必填）String（1000）

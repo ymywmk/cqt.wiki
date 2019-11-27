@@ -130,6 +130,7 @@ authtoken：bearer 2YotnFZFEjr1zCsicMWpAA
 *接口描述 结束会议
 *url参数 
 **meetingId 会议id 必填 String
+**userId 会议用户id 必填 String
 *响应代码
 **200 操作成功
 *响应示例

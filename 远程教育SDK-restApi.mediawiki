@@ -125,7 +125,7 @@ authtoken：bearer 2YotnFZFEjr1zCsicMWpAA
 "iqiyiUid": "", --iqiyi 用户Id String
 }
 </pre>
-===[PATCH]/meetings/{meetingId}/actions/end 结束会议===
+===[PATCH]/meetings/{meetingId}/actions/end?userId={userId} 结束会议===
 *请求类型 PATCH
 *接口描述 结束会议
 *url参数 

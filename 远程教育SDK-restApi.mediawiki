@@ -179,6 +179,8 @@ authtoken：bearer 2YotnFZFEjr1zCsicMWpAA
 "role": "1",-- 1 主持人  2 观众 Int
 "userName":""， --用户名 String
 "iqiyiUid": "", --iqiyi 用户Id String
+"iqiyiUidPwd": "", --iqiyi用户服务端密码 String
+"iqiyi_client_uid_pwd": "", --iqiyi用户客户端密码 String
 }
 ]
 

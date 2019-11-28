@@ -83,6 +83,7 @@ authtoken：bearer 2YotnFZFEjr1zCsicMWpAA
 "param1":"",     --接入方自定义字段1 string（非必填） 
 "param2":""      --接入方自定义字段2 string（非必填）
 },...],
+"createBy":"", --创建人 String 必填
 "maxNum": "",  --会议限制最大人数 最多1000人 int（非必填）
 }
 </pre>

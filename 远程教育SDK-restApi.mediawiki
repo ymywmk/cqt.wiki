@@ -172,7 +172,7 @@ authtoken：bearer 2YotnFZFEjr1zCsicMWpAA
 <pre>
 {
 "meetingId": "",--流水号 String
-"meetingName": "",--会议名称 String
+"name": "",--会议名称 String
 "createTime": "",-- 创建时间 String
 "attendees":[  --会议成员列表 String
 {

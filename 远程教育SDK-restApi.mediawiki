@@ -254,3 +254,30 @@ authtoken：bearer 2YotnFZFEjr1zCsicMWpAA
 {
 }
 </pre>
+===[GET]/meetings/{meetingId}/notices 获取公告列表===
+*请求类型 GET
+*接口描述 获取公告
+*url参数 
+**meetingId 会议id 必填 String
+*响应代码
+**200 操作成功
+*响应示例
+<pre>
+{
+"data":[
+{
+"noticeId": "",--流水号 String
+"meetingId": "",--会议id String
+"companyId": "",--归属公司 String
+"content": "",--内容 String
+"createBy": "",--创建者 String
+"createDate": "",--创建时间String
+"updateBy": "",--更新者 String
+"updateDate": "",--更新时间 String
+"delFlag": "",--接收者 String
+},...
+],
+"resp_code": 0,
+"resp_msg": "操作成功"
+}
+</pre>

@@ -254,7 +254,7 @@ authtoken：bearer 2YotnFZFEjr1zCsicMWpAA
 {
 }
 </pre>
-===[GET]/meetings/{meetingId}/notices?pageNum=1&pageSize=20 获取公告列表===
+===[GET]/users/{meetingId}/notices?pageNum=1&pageSize=20 获取公告列表===
 *请求类型 GET
 *接口描述 获取公告
 *url参数 
@@ -311,5 +311,22 @@ authtoken：bearer 2YotnFZFEjr1zCsicMWpAA
   },
 "resp_code": 0,
 "resp_msg": "操作成功"
+}
+</pre>
+===[GET]/users/{meetingId}/muteUser_info 获取课堂静音用户列表===
+*请求类型 GET
+*接口描述 获取课堂静音用户列表
+*url参数 
+**meetingId 会议id 必填 String
+*响应代码
+**200 操作成功
+*响应示例
+<pre>
+{
+ "data": [
+    用户ID,...
+  ],
+  "resp_code": 0,
+  "resp_msg": "string"
 }
 </pre>

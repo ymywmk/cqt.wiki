@@ -330,3 +330,20 @@ authtoken：bearer 2YotnFZFEjr1zCsicMWpAA
   "resp_msg": "string"
 }
 </pre>
+===[GET]/users/{meetingId}/shareUser_info 获取课堂可标注用户列表===
+*请求类型 GET
+*接口描述 获取用户标注信息
+*url参数 
+**meetingId 会议id 必填 String
+*响应代码
+**200 操作成功
+*响应示例
+<pre>
+{
+ "data": [
+    用户ID,...
+  ],
+  "resp_code": 0,
+  "resp_msg": "string"
+}
+</pre>

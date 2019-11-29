@@ -4,7 +4,8 @@
 ====本地环境：http://localhost:xx/v0.1====
 ====测试环境：http://58.220.51.56/v0.1====
 ====测试环境: https://edutest.linkcircle.cn:9081/v0.1====
-====线上环境：http://edu.linkcircle.cn/v0.1====
+====旧线上环境：http://edu.linkcircle.cn/v0.1====
+====新线上环境：https://edu.linkclass.com.cn/v0.1====
 ===web页面===
 *学生端登陆地址:https://edutest.linkcircle.cn:9081/f/{appName} 如：http://58.220.51.56/CEdu_new/f/cqt
 *教师端登陆地址:https://edutest.linkcircle.cn:9081/f/master/{appName}  如：https://edutest.linkcircle.cn:9081/f/master/cqt

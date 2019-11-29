@@ -688,6 +688,8 @@ ACCOUNT_INSTITUTIONS_DISABLED_EXCEPTIONS 尊敬的用户，您的平台使用账
 ===[POST]/users/actions/login 用户登录===
 *请求类型 post
 *接口描述 用户登录
+*请求示例
+**https://edu.linkclass.com.cn/v0.1/api/users/actions/login
 *请求内容
 <pre>
 {
@@ -710,7 +712,10 @@ ACCOUNT_INSTITUTIONS_DISABLED_EXCEPTIONS 尊敬的用户，您的平台使用账
 </pre>
 ===[POST]/users/actions/regist用户注册===
 *请求类型 post
-*接口描述 用户注册*请求内容
+*接口描述 用户注册
+*请求示例
+**https://edu.linkclass.com.cn/v0.1/api/users/actions/regist
+*请求内容
 <pre>
 {
 "telephone": "", --支持手机 必填
@@ -746,6 +751,7 @@ ACCOUNT_INSTITUTIONS_DISABLED_EXCEPTIONS 尊敬的用户，您的平台使用账
 "appName": ""  --租户名（多租户隔离）
 }
 </pre>
+
 *响应代码
 **201 操作成功
 *响应示例
@@ -773,6 +779,8 @@ ACCOUNT_INSTITUTIONS_DISABLED_EXCEPTIONS 尊敬的用户，您的平台使用账
 ===[POST]/codes/actions/send 发送验证码===
 *请求类型 POST
 *接口描述 发送验证码
+*请求示例
+**https://edu.linkclass.com.cn/v0.1/api/codes/actions/send
 *请求内容
 <pre>
 {
@@ -788,6 +796,8 @@ ACCOUNT_INSTITUTIONS_DISABLED_EXCEPTIONS 尊敬的用户，您的平台使用账
 ===[POST]/codes/actions/check 验证验证码===
 *请求类型 POST
 *接口描述 验证验证码
+*请求示例
+**https://edu.linkclass.com.cn/v0.1/api/codes/actions/check
 *请求内容
 <pre>
 {

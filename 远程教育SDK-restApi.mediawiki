@@ -254,29 +254,61 @@ authtoken：bearer 2YotnFZFEjr1zCsicMWpAA
 {
 }
 </pre>
-===[GET]/meetings/{meetingId}/notices 获取公告列表===
+===[GET]/meetings/{meetingId}/notices?pageNum=1&pageSize=20 获取公告列表===
 *请求类型 GET
 *接口描述 获取公告
 *url参数 
 **meetingId 会议id 必填 String
+**pageNum 当前页 非必填 int
+**pageSize 页数大小 非必填 int
 *响应代码
 **200 操作成功
 *响应示例
 <pre>
 {
-"data":[
-{
-"noticeId": "",--流水号 String
-"meetingId": "",--会议id String
-"companyId": "",--归属公司 String
-"content": "",--内容 String
-"createBy": "",--创建者 String
-"createDate": "",--创建时间String
-"updateBy": "",--更新者 String
-"updateDate": "",--更新时间 String
-"delFlag": "",--接收者 String
-},...
-],
+"data": {
+    "pageNum": 1,
+    "pageSize": 1,
+    "size": 1,
+    "startRow": 1,
+    "endRow": 1,
+    "total": 28,
+    "pages": 28,
+    "list": [
+     {
+         "noticeId": "",--流水号 String
+         "meetingId": "",--会议id String
+         "companyId": "",--归属公司 String
+         "content": "",--内容 String
+         "createBy": "",--创建者 String
+         "createDate": "",--创建时间String
+         "updateBy": "",--更新者 String
+         "updateDate": "",--更新时间 String
+         "delFlag": "",--接收者 String
+      },...
+    ],
+    "prePage": 0,
+    "nextPage": 2,
+    "isFirstPage": true,
+    "isLastPage": false,
+    "hasPreviousPage": false,
+    "hasNextPage": true,
+    "navigatePages": 8,
+    "navigatepageNums": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "navigateFirstPage": 1,
+    "navigateLastPage": 8,
+    "lastPage": 8,
+    "firstPage": 1
+  },
 "resp_code": 0,
 "resp_msg": "操作成功"
 }

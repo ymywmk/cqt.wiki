@@ -792,7 +792,11 @@ ACCOUNT_INSTITUTIONS_DISABLED_EXCEPTIONS 尊敬的用户，您的平台使用账
 </pre>
 *响应代码
 **201 操作成功
-
+*响应示例
+<pre>
+{
+}
+</pre>
 ===[POST]/codes/actions/check 验证验证码===
 *请求类型 POST
 *接口描述 验证验证码
@@ -809,6 +813,11 @@ ACCOUNT_INSTITUTIONS_DISABLED_EXCEPTIONS 尊敬的用户，您的平台使用账
 </pre>
 *响应代码
 **200 操作成功
+*响应示例
+<pre>
+{
+}
+</pre>
 ===[PUT]/users/password 设置用户密码===
 *请求类型 PUT
 *接口描述 设置用户密码

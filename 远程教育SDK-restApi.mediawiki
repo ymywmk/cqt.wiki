@@ -347,3 +347,20 @@ authtoken：bearer 2YotnFZFEjr1zCsicMWpAA
   "resp_msg": "string"
 }
 </pre>
+===[GET]/users/{meetingId}/chat_info 获取教师操作禁止输入聊天，恢复输入聊天事件===
+*请求类型 GET
+*接口描述 获取教师操作禁止输入聊天，恢复输入聊天事件
+*url参数 
+**meetingId 会议id 必填 String
+*响应代码
+**200 操作成功
+*响应示例
+<pre>
+{
+ "data":{
+     "body":"1" //0教师禁止输入聊天，教师允许输入聊天
+  },
+  "resp_code": 0,
+  "resp_msg": "string"
+}
+</pre>

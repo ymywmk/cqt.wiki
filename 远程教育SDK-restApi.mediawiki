@@ -364,7 +364,7 @@ authtoken：bearer 2YotnFZFEjr1zCsicMWpAA
   "resp_msg": "string"
 }
 </pre>
-===[GET]/course_files 获取课程文件对象列表列表===
+===[GET]/meetingFiles 获取课程文件对象列表列表===
 *请求类型 GET
 *接口描述 获取课程文件对象列表列表
 *url参数 

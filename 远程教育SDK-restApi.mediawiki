@@ -364,3 +364,37 @@ authtoken：bearer 2YotnFZFEjr1zCsicMWpAA
   "resp_msg": "string"
 }
 </pre>
+===[GET]/course_files 获取课程文件对象列表列表===
+*请求类型 GET
+*接口描述 获取课程文件对象列表列表
+*url参数 
+**
+*响应代码
+**200 操作成功
+*响应示例
+<pre>
+{
+ "data":{
+     "file_id":"" //流水id String
+     "meeting_id:"" //会议id String
+     "company_id`:"" //归属公司',String
+     "original_filename:"" // 原文件名',String
+     "file_type:"" //文件后缀',String
+     "file_flag:"" //'文件标识（1-课件-已废弃，2-预习文件，3-复习文件，4-课中文件）',String
+     "file_url:"" //'文件路径',String
+     "download_times:"" //'下载次数',
+     "allow_download:"" //'是否允许下载，1=是，0否',int
+     "file_size:"" //文件大小',int
+     "create_by:"" //创建人',String
+     "create_date:"" //创建时间',String
+     "file_remark:"" //文件说明',String
+     "over_date:"" //过期时间',String
+     "update_by:"" //更新人',String
+     "update_date:"" //更新时间',String
+     "status:"" //标识课件是否在演示中',String
+     "del_flag:"" //状态（0 正常，1删除）',int
+  },
+  "resp_code": 0,
+  "resp_msg": "string"
+}
+</pre>

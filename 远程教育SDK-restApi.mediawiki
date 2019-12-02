@@ -355,28 +355,53 @@ authtoken：bearer 2YotnFZFEjr1zCsicMWpAA
 *响应示例
 <pre>
 {
- "data":{
-     "fileId":"" //流水id String
-     "meetingId:"" //会议id String
-     "companyId`:"" //归属公司',String
-     "originalFilename:"" // 原文件名',String
-     "fileType:"" //文件后缀',String
-     "fileFlag:"" //'文件标识（1-课件-已废弃，2-预习文件，3-复习文件，4-课中文件）',String
-     "fileUrl:"" //'文件路径',String
-     "downloadTimes:"" //'下载次数',
-     "allowDownload:"" //'是否允许下载，1=是，0否',int
-     "fileSize:"" //文件大小',int
-     "createBy:"" //创建人',String
-     "createDate:"" //创建时间',String
-     "fileRemark:"" //文件说明',String
-     "overDate:"" //过期时间',String
-     "updateBy:"" //更新人',String
-     "updateDate:"" //更新时间',String
-     "status:"" //标识课件是否在演示中',String
-     "delFlag:"" //状态（0 正常，1删除）',int
-  },
-  "resp_code": 0,
-  "resp_msg": "string"
+    "data": {
+        "pageNum": 1,
+        "pageSize": 20,
+        "size": 1,
+        "startRow": 1,
+        "endRow": 1,
+        "total": 1,
+        "pages": 1,
+        "list": [
+            {
+                "fileId": "1",//流水id String
+                "meetingId": "1",//会议id String
+                "companyId": "1",//归属公司',String
+                "originalFilename": "1",// 原文件名',String
+                "fileType": "1",//文件后缀',String
+                "fileFlag": "1",//'文件标识（1-课件-已废弃，2-预习文件，3-复习文件，4-课中文件）',String
+                "fileUrl": "1",//'文件路径',String
+                "downloadTimes": 1,//'下载次数',
+                "allowDownload": 11,//'是否允许下载，1=是，0否',int
+                "fileSize": 1,//文件大小',int
+                "createBy": "1",//创建人',String
+                "createDate": "1",//创建时间',String
+                "fileRemark": "1", //文件说明',String
+                "overDate": "2019-12-01T16:55:00.000+0000",//过期时间',String
+                "updateBy": "1",//更新人',String
+                "updateDate": "11",//更新时间',String
+                "status": "1", //标识课件是否在演示中',String
+                "delFlag": 0//状态（0 正常，1删除）',int
+            }
+        ],
+        "prePage": 0,
+        "nextPage": 0,
+        "isFirstPage": true,
+        "isLastPage": true,
+        "hasPreviousPage": false,
+        "hasNextPage": false,
+        "navigatePages": 8,
+        "navigatepageNums": [
+            1
+        ],
+        "navigateFirstPage": 1,
+        "navigateLastPage": 1,
+        "lastPage": 1,
+        "firstPage": 1
+    },
+    "resp_code": 0,
+    "resp_msg": "ok"
 }
 </pre>
 ==/api 回调接口==

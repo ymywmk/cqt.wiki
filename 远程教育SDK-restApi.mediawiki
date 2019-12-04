@@ -141,6 +141,21 @@ authtoken：bearer 2YotnFZFEjr1zCsicMWpAA
 {
 }
 </pre>
+===[GET]/meetings/{meetingId}/pc_url 获取会议PC端Url地址===
+*请求类型 GET
+*接口描述 获取会议PC端Url地址
+*url参数 
+**meetingId 会议id 必填 String
+*响应代码
+**200 操作成功
+*响应示例
+<pre>
+{
+    "data": "https://www.wushuihuashuai.com/402802816eb11194016eb1120de/xxx.html",
+    "resp_code": 0,
+    "resp_msg": "操作成功"
+}
+</pre>
 ===[GET]/meetings/{meetingId}/users 获取会议人员名单===
 *请求类型 GET
 *接口描述 获取会议人员名单

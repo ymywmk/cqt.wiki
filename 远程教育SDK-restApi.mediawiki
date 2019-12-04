@@ -38,7 +38,7 @@ authtoken：bearer 2YotnFZFEjr1zCsicMWpAA
     "resp_msg": "操作成功"
 }
 </pre>
-===[POST]/meetings 创建会议===
+===[POST]/v0.1/api/meetings 创建会议===
 *请求类型 POST
 *接口描述 创建会议
 *请求内容
@@ -99,7 +99,7 @@ authtoken：bearer 2YotnFZFEjr1zCsicMWpAA
 "meetingId": "",--会议id流水号  string(64)
 }
 </pre>
-===[POST]/meetings/{meetingId}/actions/join 加入会议===
+===[POST]/v0.1/api/meetings/{meetingId}/actions/join 加入会议===
 *请求类型 POST
 *接口描述 加入会议
 *url参数 
@@ -132,7 +132,7 @@ authtoken：bearer 2YotnFZFEjr1zCsicMWpAA
 "iqiyiClientUidPwd": "",   --iqiyi用户客户端密码 String
 }
 </pre>
-===[PATCH]/meetings/{meetingId}/actions/end?userId={userId} 结束会议===
+===[PATCH]/v0.1/api/meetings/{meetingId}/actions/end?userId={userId} 结束会议===
 *请求类型 PATCH
 *接口描述 结束会议
 *url参数 
@@ -145,7 +145,7 @@ authtoken：bearer 2YotnFZFEjr1zCsicMWpAA
 {
 }
 </pre>
-===[GET]/meetings/{meetingId}/pc_url 获取会议PC端Url地址===
+===[GET]/v0.1/api/meetings/{meetingId}/pc_url 获取会议PC端Url地址===
 *请求类型 GET
 *接口描述 获取会议PC端Url地址
 *url参数 
@@ -160,7 +160,7 @@ authtoken：bearer 2YotnFZFEjr1zCsicMWpAA
     "resp_msg": "操作成功"
 }
 </pre>
-===[GET]/meetings/{meetingId}/users 获取会议人员名单===
+===[GET]/v0.1/api/meetings/{meetingId}/users 获取会议人员名单===
 *请求类型 GET
 *接口描述 获取会议人员名单
 *url参数 
@@ -179,7 +179,7 @@ authtoken：bearer 2YotnFZFEjr1zCsicMWpAA
 }
 ]
 </pre>
-===[GET]/meetings/{meetingId}/info?id={meetingUserId} 获取会议信息===
+===[GET]/v0.1/api/meetings/{meetingId}/info?id={meetingUserId} 获取会议信息===
 *请求类型 GET
 *接口描述 获取会议信息
 *url参数 
@@ -207,7 +207,7 @@ authtoken：bearer 2YotnFZFEjr1zCsicMWpAA
 
 }
 </pre>
-===[GET]/meetings/{meetingId}/recordings 获取会议录制信息===
+===[GET]/v0.1/api/meetings/{meetingId}/recordings 获取会议录制信息===
 *请求类型 GET
 *接口描述 获取会议录制信息
 *url参数 
@@ -227,7 +227,7 @@ authtoken：bearer 2YotnFZFEjr1zCsicMWpAA
 
 }
 </pre>
-===[GET]/meetings/{meetingId}/messages 获取会议聊天消息===
+===[GET]/v0.1/api/meetings/{meetingId}/messages 获取会议聊天消息===
 *请求类型 GET
 *接口描述 获取会议聊天消息
 *url参数 

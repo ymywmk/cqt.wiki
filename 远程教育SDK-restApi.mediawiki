@@ -16,7 +16,7 @@ authtoken：bearer 2YotnFZFEjr1zCsicMWpAA
 ==数据结构==
 ===USER 用户信息===
 ==/api 接口==
-===[POST]/token 创建token===
+===[POST]/v0.1/api/bearToken 创建token===
 *请求类型 POST
 *接口描述 创建token
 *请求内容
@@ -27,11 +27,15 @@ authtoken：bearer 2YotnFZFEjr1zCsicMWpAA
 }
 </pre>
 *响应代码
-**201 操作成功
+**200 操作成功
 *响应示例
 <pre>
 {
-"token": "",--token值 string 
+    "data": {
+        "bearToken": "202bc64952acc3e060c59ae56c47a449"
+    },
+    "resp_code": 0,
+    "resp_msg": "操作成功"
 }
 </pre>
 ===[POST]/meetings 创建会议===

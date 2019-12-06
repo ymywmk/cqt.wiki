@@ -11,7 +11,24 @@
 authtoken：bearer 2YotnFZFEjr1zCsicMWpAA
 </pre>
 ===web页面===
-===异常处理===
+===数据返回===
+====异常处理(http code 为500且"resp_code": 500时)====
+{
+    "resp_code": 500,
+    "resp_msg": "请求参数中无clientId信息"
+}
+====正常数据返回(http code 为200,201且"resp_code": 0时)====
+{
+    "data": null,
+    "resp_code": 0,
+    "resp_msg": "操作成功"
+}
+====错误数据返回(http code 为200且"resp_code": 1时)====
+{
+    "data": null,
+    "resp_code": 1,
+    "resp_msg": "操作失败"
+}
 ==错误code信息==
 ==数据结构==
 ===USER 用户信息===

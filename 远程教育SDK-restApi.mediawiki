@@ -12,23 +12,36 @@ authtoken：bearer 2YotnFZFEjr1zCsicMWpAA
 </pre>
 ===web页面===
 ===数据返回===
-====异常处理(http code 为500时)====
-{
-    "resp_code": 500,
-    "resp_msg": "请求参数中无clientId信息"
-}
+
 ====正常数据返回(http code 为200,201且"resp_code": 0时)====
+<pre>
 {
     "data": null,
     "resp_code": 0,
     "resp_msg": "操作成功"
 }
+</pre>
 ====错误数据返回(http code 为200且"resp_code": 1时)====
+<pre>
 {
     "data": null,
     "resp_code": 1,
     "resp_msg": "操作失败"
 }
+</pre>
+====异常返回(http code 为400+到500+时)====
+<pre>
+{
+    "resp_code": "401",
+    "resp_msg": "Full authentication is required to access this resource"
+}
+</pre>
+<pre>
+{
+    "resp_code": 500,
+    "resp_msg": "请求参数中无clientId信息"
+}
+</pre>
 ==错误code信息==
 ==数据结构==
 ===USER 用户信息===

@@ -12,7 +12,7 @@ authtoken：bearer 2YotnFZFEjr1zCsicMWpAA
 </pre>
 ===web页面===
 ===数据返回===
-====异常处理(http code 为500且"resp_code": 500时)====
+====异常处理(http code 为500时)====
 {
     "resp_code": 500,
     "resp_msg": "请求参数中无clientId信息"

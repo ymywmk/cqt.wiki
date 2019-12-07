@@ -46,7 +46,7 @@ authtoken：bearer 2YotnFZFEjr1zCsicMWpAA
 ==数据结构==
 ===USER 用户信息===
 ==/api 接口==
-===[POST]/v0.1/api/bearToken 创建token===
+===<s>[POST]/v0.1/api/bearToken 创建token</s>===
 *请求类型 POST
 *接口描述 创建token
 *请求内容

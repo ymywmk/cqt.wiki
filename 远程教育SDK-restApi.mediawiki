@@ -29,14 +29,14 @@
     "scope": "all"
 }
 </pre>
-====2使用token调用接口示例====
+====2.使用token调用接口示例====
 *请求类型 POST
 *接口描述 加入会议
 *请求示例url:https://cqt-edudevocp.linkclass.com.cn/edusdk/v0.1/api/meetings/402802816edf1e92016edf1e92e30000/actions/join
 *请求头部内容
 <pre>
 {
-"Authorization": "bearer 58a08e1d-c7da-420c-8a7e-72895aa8bc66",--客户机构id   string 必填 
+"Authorization": "bearer 58a08e1d-c7da-420c-8a7e-72895aa8bc66",--客户机构id   string 必填 58a08e1d-c7da-420c-8a7e-72895aa8bc66 为上面access_token值
 "Content-Type": "application/json"  --应用密钥  string 必填 
 }
 </pre>

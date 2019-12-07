@@ -5,11 +5,70 @@
 ====测试环境：http://58.220.51.56/v0.1====
 ====测试环境: https://edutest.linkcircle.cn:9081/v0.1====
 ====线上环境：http://edu.linkcircle.cn/v0.1====
-===authtoken 接口凭证使用方法===
-*authtoken为调用对外接口的凭证，需要从获取token接口获得，报文头Header附上authtoken, 格式如下： 
+===token 的使用方法===
+====1.[POST]/oauth/client/token/clientId获取token====
+*请求类型 POST
+*接口描述 创建token
+*请求示例url:https://cqt-edudevocp.linkclass.com.cn/api-auth/oauth/client/token
+*请求头部内容
 <pre>
-authtoken：bearer 2YotnFZFEjr1zCsicMWpAA
+{
+"client_id": "sdktest",--客户机构id   string 必填 
+"client_secret": "sdktest"  --应用密钥  string 必填 
+}
 </pre>
+*响应代码
+**200 操作成功
+*响应示例
+<pre>
+{
+    "access_token": "58a08e1d-c7da-420c-8a7e-72895aa8bc66",
+    "token_type": "bearer",
+    "refresh_token": "abf2653c-ff6b-45d4-b0e0-35725e6b85db",
+    "expires_in": 16835,
+    "scope": "all"
+}
+</pre>
+====2使用token调用接口示例===
+*请求类型 POST
+*接口描述 加入会议
+*请求示例url:https://cqt-edudevocp.linkclass.com.cn/edusdk/v0.1/api/meetings/402802816edf1e92016edf1e92e30000/actions/join
+*请求头部内容
+<pre>
+{
+"Authorization": "bearer 58a08e1d-c7da-420c-8a7e-72895aa8bc66",--客户机构id   string 必填 
+"Content-Type": "application/json"  --应用密钥  string 必填 
+}
+</pre>
+*响应代码
+**200 操作成功
+*响应示例
+<pre>
+{
+    "data": {
+        "iqiyiClientUidPwd": "0_linkcircle_c2e022dc6edf4d25016edf4d25dc0000_B6kanxxUzhKDJh0ScxXDdti+voE=",
+        "meetingId": "402802816edf1e92016edf1e92e30000",
+        "userName": "w",
+        "userId": "1",
+        "hosterId": "402802816edf1e92016edf1e96080001",
+        "currentBoardUrl": null,
+        "companyId": "123123",
+        "meetingName": "第一个sdk",
+        "courseBoardUrl": null,
+        "defaultBackground": "LpWZPCjP,Z9Cf9vdX,KBs8kZQr,40mMzkFi,3yoj3LCh,Q3eLaQ5z",
+        "paperBoardUrl": "https://cqt-edudevocp.linkclass.com.cn:9251/boards/0,1,LpWZPCjP,Z9Cf9vdX,KBs8kZQr,40mMzkFi,3yoj3LCh,Q3eLaQ5z",
+        "iqiyiUidPwd": "IBC3/ulMTl/YLW4ejMxB+uTMWgk=",
+        "logoutUrl": "http://www.baidu.com",
+        "header": "",
+        "iqiyiMeetId": "911842488347",
+        "id": "c2e022dc6edf4d25016edf4d25dc0000",
+        "iqiyiUid": "linkcircle_c2e022dc6edf4d25016edf4d25dc0000"
+    },
+    "resp_code": 0,
+    "resp_msg": "操作成功"
+}
+</pre>
+
 ===web页面===
 ===数据返回===
 
@@ -148,7 +207,7 @@ authtoken：bearer 2YotnFZFEjr1zCsicMWpAA
 }
 </pre>
 *响应代码
-**201 操作成功
+**200 操作成功
 *响应示例
 <pre>
 {

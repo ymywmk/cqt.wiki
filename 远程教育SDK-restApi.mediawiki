@@ -29,7 +29,7 @@
     "scope": "all"
 }
 </pre>
-====2使用token调用接口示例===
+====2使用token调用接口示例====
 *请求类型 POST
 *接口描述 加入会议
 *请求示例url:https://cqt-edudevocp.linkclass.com.cn/edusdk/v0.1/api/meetings/402802816edf1e92016edf1e92e30000/actions/join

@@ -2,11 +2,11 @@
 ==用户指引==
 ===请求地址===
 ====本地环境：http://localhost:xx/v0.1====
-====测试环境：http://58.220.51.56/v0.1====
-====测试环境: https://edutest.linkcircle.cn:9081/v0.1====
+====测试环境网关地址：https://cqt-edudevocp.linkclass.com.cn====
+====测试环境sdk地址：https://cqt-edudevocp.linkclass.com.cn/edusdk/v0.1====
 ====线上环境：http://edu.linkcircle.cn/v0.1====
 ===token 的使用方法===
-====1.[POST]/oauth/client/token/clientId获取token====
+====1.[POST]/oauth/client/token/clientId 获取token====
 *请求类型 POST
 *接口描述 创建token
 *请求示例url:https://cqt-edudevocp.linkclass.com.cn/api-auth/oauth/client/token

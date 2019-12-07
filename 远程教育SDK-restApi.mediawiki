@@ -79,7 +79,7 @@ authtoken：bearer 2YotnFZFEjr1zCsicMWpAA
 "roomType": 0,  --课程模板类型(0互动、1直播、2双师课) int（必填）
 "beginTime": "",  --开始时间 格式如 "2019-11-25T11:44:14.000+0000" string（必填）
 "endTime": "",  --结束时间 格式如 "2019-11-25T11:44:14.000+0000" string（必填）
-"callbackUrl": "", --回调地址URL，主要用于教师、学生进入课堂、退出课堂、结束课程等消息通知 string（500）（非必填）
+"callBackUrl": "", --回调地址URL，主要用于教师、学生进入课堂、退出课堂、结束课程等消息通知 string（500）（非必填）
 "bgImgUrl": "",  --白板背景图片URL string（500）（非必填）
 "pptAnimation": [ URL,...],  --课件URL地址,json string(1000)（非必填）
 "preWarnTime": "",  -- 下课提前n分钟提醒，0表示不提醒，默认值为0 int（非必填）

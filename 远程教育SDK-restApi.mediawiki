@@ -506,6 +506,38 @@ KEY_VALUE_MISNATCH key value mismatch!
     "resp_msg": "ok"
 }
 </pre>
+===[POST]/v0.1/api/meetingNotice 创建会议公告(内部接口)===
+*请求类型 POST
+*接口描述 创建会议公告
+*请求内容
+<pre>
+{
+	"meetingId":"c2e022dc6eeefc3f016ef27af2200027", --会议ID String 必填
+	"companyId":"123123", --机构ID String 必填
+	"content":"wsh|多大实践活动骄傲啥222", --公告内容 String 必填
+	"createBy":"c2e022dc6eeefc3f016ef27c6fe60028" --创建人 String 必填
+}
+</pre>
+*响应代码
+**200 操作成功
+*响应示例
+<pre>
+{
+    "data": {
+        "noticeId": "402802816ef82ee1016ef82ee12a0000",
+        "meetingId": "c2e022dc6eeefc3f016ef27af2200027",
+        "companyId": "123123",
+        "content": "wsh|多大实践活动骄傲啥222",
+        "createBy": "c2e022dc6eeefc3f016ef27c6fe60028",
+        "createDate": "2019-12-12T03:37:32.202+0000",
+        "updateBy": "c2e022dc6eeefc3f016ef27c6fe60028",
+        "updateDate": "2019-12-12T03:37:32.202+0000",
+        "delFlag": 0
+    },
+    "resp_code": 0,
+    "resp_msg": "操作成功"
+}
+</pre>
 ==/api 回调接口==
 ===[POST]用户进出状态接口回调===
 *请求类型 POST

@@ -6,7 +6,7 @@
 ====测试环境sdk地址：https://cqt-edudevocp.linkclass.com.cn/edusdk/v0.1====
 ====线上环境：http://edu.linkcircle.cn/v0.1====
 ===token 的使用方法===
-====1.[POST]/oauth/client/token/clientId 获取token====
+====1.[POST]/oauth/client/token/clientId 获取token(外部接口)====
 *请求类型 POST
 *接口描述 创建token
 *请求示例url:https://cqt-edudevocp.linkclass.com.cn/api-auth/oauth/client/token
@@ -29,7 +29,7 @@
     "scope": "all"
 }
 </pre>
-====2.使用token调用接口示例====
+====2.使用token调用接口示例(外部接口)====
 *请求类型 POST
 *接口描述 加入会议
 *请求示例url:https://cqt-edudevocp.linkclass.com.cn/edusdk/v0.1/api/meetings/402802816edf1e92016edf1e92e30000/actions/join
@@ -71,7 +71,6 @@
 
 ===web页面===
 ===数据返回===
-
 ====正常数据返回(http code 为200,201且"resp_code": 0时)====
 <pre>
 {
@@ -140,29 +139,7 @@ KEY_VALUE_MISNATCH key value mismatch!
 ==数据结构==
 ===USER 用户信息===
 ==/api 接口==
-===<s>[POST]/v0.1/api/bearToken 创建token</s>===
-*请求类型 POST
-*接口描述 创建token
-*请求内容
-<pre>
-{
-"companyId": "",--客户机构id   string 必填 
-"key": ""  --用户凭证  string 必填 
-}
-</pre>
-*响应代码
-**200 操作成功
-*响应示例
-<pre>
-{
-    "data": {
-        "bearToken": "202bc64952acc3e060c59ae56c47a449"
-    },
-    "resp_code": 0,
-    "resp_msg": "操作成功"
-}
-</pre>
-===[POST]/v0.1/api/meetings 创建会议===
+===[POST]/v0.1/api/meetings 创建会议(外部接口)===
 *请求类型 POST
 *接口描述 创建会议
 *请求内容
@@ -223,7 +200,7 @@ KEY_VALUE_MISNATCH key value mismatch!
 "meetingId": "",--会议id流水号  string(64)
 }
 </pre>
-===[POST]/v0.1/api/meetings/{meetingId}/actions/join 加入会议===
+===[POST]/v0.1/api/meetings/{meetingId}/actions/join 加入会议(内部接口)===
 *请求类型 POST
 *接口描述 加入会议
 *url参数 
@@ -256,7 +233,7 @@ KEY_VALUE_MISNATCH key value mismatch!
 "iqiyiClientUidPwd": "",   --iqiyi用户客户端密码 String
 }
 </pre>
-===[PATCH]/v0.1/api/meetings/{meetingId}/actions/end?userId={userId} 结束会议===
+===[PATCH]/v0.1/api/meetings/{meetingId}/actions/end?userId={userId} 结束会议(内部接口)===
 *请求类型 PATCH
 *接口描述 结束会议
 *url参数 
@@ -269,7 +246,7 @@ KEY_VALUE_MISNATCH key value mismatch!
 {
 }
 </pre>
-===[GET]/v0.1/api/meetings/{meetingId}/pc_url 获取会议PC端Url地址===
+===[GET]/v0.1/api/meetings/{meetingId}/pc_url 获取会议PC端Url地址(外部接口)===
 *请求类型 GET
 *接口描述 获取会议PC端Url地址
 *url参数 
@@ -284,7 +261,7 @@ KEY_VALUE_MISNATCH key value mismatch!
     "resp_msg": "操作成功"
 }
 </pre>
-===[GET]/v0.1/api/meetings/{meetingId}/users 获取会议人员名单===
+===[GET]/v0.1/api/meetings/{meetingId}/users 获取会议人员名单(外部接口)===
 *请求类型 GET
 *接口描述 获取会议人员名单
 *url参数 
@@ -303,7 +280,7 @@ KEY_VALUE_MISNATCH key value mismatch!
 }
 ]
 </pre>
-===[GET]/v0.1/api/meetings/{meetingId}/info?id={meetingUserId} 获取会议信息===
+===[GET]/v0.1/api/meetings/{meetingId}/info?id={meetingUserId} 获取会议信息(外部接口)===
 *请求类型 GET
 *接口描述 获取会议信息
 *url参数 
@@ -331,7 +308,7 @@ KEY_VALUE_MISNATCH key value mismatch!
 
 }
 </pre>
-===[GET]/v0.1/api/meetings/{meetingId}/recordings 获取会议录制信息===
+===[GET]/v0.1/api/meetings/{meetingId}/recordings 获取会议录制信息(外部接口)===
 *请求类型 GET
 *接口描述 获取会议录制信息
 *url参数 
@@ -351,7 +328,7 @@ KEY_VALUE_MISNATCH key value mismatch!
 
 }
 </pre>
-===[GET]/v0.1/api/meetings/{meetingId}/messages 获取会议聊天消息===
+===[GET]/v0.1/api/meetings/{meetingId}/messages 获取会议聊天消息(外部接口)===
 *请求类型 GET
 *接口描述 获取会议聊天消息
 *url参数 
@@ -378,66 +355,18 @@ KEY_VALUE_MISNATCH key value mismatch!
 
 }
 </pre>
-===[GET]/users/{meetingId}/notices?pageNum=1&pageSize=20 获取公告列表===
+===[GET]/v0.1/api/meetings/{meetingId}/notices 获取会议公告(外部接口)===
 *请求类型 GET
 *接口描述 获取公告
 *url参数 
 **meetingId 会议id 必填 String
-**pageNum 当前页 非必填 int
-**pageSize 页数大小 非必填 int
 *响应代码
 **200 操作成功
 *响应示例
 <pre>
-{
-"data": {
-    "pageNum": 1,
-    "pageSize": 1,
-    "size": 1,
-    "startRow": 1,
-    "endRow": 1,
-    "total": 28,
-    "pages": 28,
-    "list": [
-     {
-         "noticeId": "",--流水号 String
-         "meetingId": "",--会议id String
-         "companyId": "",--归属公司 String
-         "content": "",--内容 String
-         "createBy": "",--创建者 String
-         "createDate": "",--创建时间String
-         "updateBy": "",--更新者 String
-         "updateDate": "",--更新时间 String
-         "delFlag": "",--接收者 String
-      },...
-    ],
-    "prePage": 0,
-    "nextPage": 2,
-    "isFirstPage": true,
-    "isLastPage": false,
-    "hasPreviousPage": false,
-    "hasNextPage": true,
-    "navigatePages": 8,
-    "navigatepageNums": [
-      1,
-      2,
-      3,
-      4,
-      5,
-      6,
-      7,
-      8
-    ],
-    "navigateFirstPage": 1,
-    "navigateLastPage": 8,
-    "lastPage": 8,
-    "firstPage": 1
-  },
-"resp_code": 0,
-"resp_msg": "操作成功"
-}
+
 </pre>
-===[GET]/class/{meetingId}/muteUser_info 获取课堂静音用户列表===
+===[GET]/class/{meetingId}/muteUser_info 获取课堂静音用户列表(内部接口)===
 *请求类型 GET
 *接口描述 获取课堂静音用户列表
 *url参数 
@@ -454,7 +383,7 @@ KEY_VALUE_MISNATCH key value mismatch!
   "resp_msg": "string"
 }
 </pre>
-===[GET]/class/{meetingId}/shareUser_info 获取课堂可标注用户列表===
+===[GET]/class/{meetingId}/shareUser_info 获取课堂可标注用户列表(内部接口)===
 *请求类型 GET
 *接口描述 获取用户标注信息
 *url参数 
@@ -471,7 +400,7 @@ KEY_VALUE_MISNATCH key value mismatch!
   "resp_msg": "string"
 }
 </pre>
-===[GET]/class/{meetingId}/chat_info 获取教师操作禁止输入聊天，恢复输入聊天事件===
+===[GET]/class/{meetingId}/chat_info 获取教师操作禁止输入聊天，恢复输入聊天事件(内部接口)===
 *请求类型 GET
 *接口描述 获取教师操作禁止输入聊天，恢复输入聊天事件
 *url参数 

@@ -367,7 +367,34 @@ KEY_VALUE_MISNATCH key value mismatch!
 **200 操作成功
 *响应示例
 <pre>
-
+{
+    "data": [
+        {
+            "noticeId": "402802816ef82762016ef82762c30000",
+            "meetingId": "c2e022dc6eeefc3f016ef27af2200027",
+            "companyId": "123123",
+            "content": "wsh|多大实践活动骄傲啥",
+            "createBy": "c2e022dc6eeefc3f016ef27c6fe60028",
+            "createDate": "2019-12-12T03:29:22.000+0000",
+            "updateBy": "c2e022dc6eeefc3f016ef27c6fe60028",
+            "updateDate": "2019-12-12T03:29:22.000+0000",
+            "delFlag": 0
+        },
+        {
+            "noticeId": "402802816ef82ee1016ef82ee12a0000",
+            "meetingId": "c2e022dc6eeefc3f016ef27af2200027",
+            "companyId": "123123",
+            "content": "wsh|多大实践活动骄傲啥222",
+            "createBy": "c2e022dc6eeefc3f016ef27c6fe60028",
+            "createDate": "2019-12-12T03:37:32.000+0000",
+            "updateBy": "c2e022dc6eeefc3f016ef27c6fe60028",
+            "updateDate": "2019-12-12T03:37:32.000+0000",
+            "delFlag": 0
+        }
+    ],
+    "resp_code": 0,
+    "resp_msg": "操作成功"
+}
 </pre>
 ===[GET]/class/{meetingId}/muteUser_info 获取课堂静音用户列表(内部接口)===
 *请求类型 GET

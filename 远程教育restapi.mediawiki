@@ -3264,7 +3264,7 @@ CourseBase对象
 ===VIRTUALPATH:{userId}_STRING 用户的站点虚拟路径===
 *存储用户的站点虚拟路径 例如值为/CEdu_new
 == 账单计时入库 ==
-===  [POST]vedio_play_his/add
+===[POST]vedio_play_his/add
 *请求类型 POST
 *接口描述 点播课、直播课、互动课记录开始观看时间
 *请求内容
@@ -3287,7 +3287,7 @@ CourseBase对象
 "id": "ff8080816aa190e1016aa1988c310014"--返回id保存更新的时候要用
 }
 </pre>
-===  [PATCH]vedio_play_his/update
+===[PATCH]vedio_play_his/update
 *请求类型 PATCH
 *接口描述 定时上报开始计时，每累计60秒上报给服务端
 *请求内容
@@ -3309,7 +3309,7 @@ CourseBase对象
 "id": "ff8080816aa190e1016aa1988c310014"--提示
 }
 </pre>
-===  [POST]bill/add
+===[POST]bill/add
 *请求类型 POST
 *接口描述 学生进入课堂，调用接口
 *请求内容
@@ -3330,7 +3330,7 @@ CourseBase对象
 "id": "402867816c3d2ee9016c3d2ee9350000"--返回id保存更新的时候要用
 }
 </pre>
-===  [PATCH]bill/student/update_logouttime/{id}
+===[PATCH]bill/student/update_logouttime/{id}
 *请求类型 PATCH
 *接口描述 学生客户端开启定时器，每隔1分钟心跳
 *响应代码
@@ -3341,6 +3341,7 @@ CourseBase对象
 "success": true--提示
 }
 </pre>
+== 版本升级 ==
 </pre>
 ===[GET]/v0.1/api/sysversion/versionNumber?versionNumber={versionNumber}&versionType={versionType}&versionPossess={versionPossess} ===
 *请求类型 GET

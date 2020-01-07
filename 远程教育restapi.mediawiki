@@ -3342,7 +3342,7 @@ CourseBase对象
 }
 </pre>
 == 版本升级 ==
-===[GET]/v0.1/api/sysversion/versionNumber?versionNumber={versionNumber}&versionType={versionType}&versionPossess={versionPossess} ===
+===[GET]/v0.1/api/sysversion/versionNumber?versionNumber={versionNumber}&versionType={versionType}&versionPossess={versionPossess} 根据版本号和版本类型查找版本===
 *请求类型 GET
 *接口描述 根据版本号和版本类型查找版本
 *请求内容
@@ -3373,7 +3373,7 @@ CourseBase对象
     "sonList": "" --跟随子版本
 }
 </pre>
-===[GET]/v0.1/api/sysversion/new/versionNumber?versionNumber={versionNumber}&versionType={versionType}&versionPossess={versionPossess} ===
+===[GET]/v0.1/api/sysversion/new/versionNumber?versionNumber={versionNumber}&versionType={versionType}&versionPossess={versionPossess} 根据版本号和版本类型查找最新的版本===
 *请求类型 GET
 *接口描述 根据版本号和版本类型查找最新的版本
 *请求内容

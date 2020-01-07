@@ -3342,7 +3342,6 @@ CourseBase对象
 }
 </pre>
 == 版本升级 ==
-</pre>
 ===[GET]/v0.1/api/sysversion/versionNumber?versionNumber={versionNumber}&versionType={versionType}&versionPossess={versionPossess} ===
 *请求类型 GET
 *接口描述 根据版本号和版本类型查找版本
@@ -3373,7 +3372,6 @@ CourseBase对象
     "updateDate": "2019-12-18T16:00:00.000+0000", --更新时间
     "sonList": "" --跟随子版本
 }
-</pre>
 </pre>
 ===[GET]/v0.1/api/sysversion/new/versionNumber?versionNumber={versionNumber}&versionType={versionType}&versionPossess={versionPossess} ===
 *请求类型 GET

@@ -3341,3 +3341,67 @@ CourseBase对象
 "success": true--提示
 }
 </pre>
+</pre>
+===[GET]/v0.1/api/sysversion/versionNumber?versionNumber={versionNumber}&versionType={versionType}&versionPossess={versionPossess} ===
+*请求类型 GET
+*接口描述 根据版本号和版本类型查找版本
+*请求内容
+**versionNumber:版本号
+**versionType:版本类型（1=web，2=pc，3=mac，4=android，5=ios）
+**versionPossess:版本归属（1=AI云教室，2=瀚渺）
+*响应示例
+<pre>
+{
+    "id": "1", --id主键
+    "versionNumber": "1.0.0",  --版本号
+    "versionSize": 233843863,  --更新包大小
+    "publishTime": "2019-12-18T16:00:00.000+0000",  --版本发布时间
+    "versionExplain": "AI云教室测试V1.0.0版本---就只是个测试V1.0.0V1.0.0V1.0.0",  --版本描述
+    "downloadUrl": "https://cqt-edudevai.linkclass.com.cn/CEdu-upload/app_download/cqt/ai/edu_1.0.0.exe", --版本下载地址
+    "versionPublishNames": "吴水华", --版本发布人
+    "md5": "123", --更新包md5值
+    "sha1": "123", --更新包sha1值
+    "versionGrade": 1, --版本更新等级(1=强制更新，2=提醒更新，3=无需更新，默认值3)
+    "versionType": 2, --版本类型（1=web，2=pc，3=mac，4=android，5=ios，默认值1）
+    "versionPossess": 1, --版本归属（1=AI云教室，2=瀚渺，默认值1）
+    "upgradableVersion": "", --可升级版本
+    "ascriptionVersion": "", --归属主版本
+    "createBy": "1", --创建人
+    "createDate": "2019-12-18T16:00:00.000+0000", --创建时间
+    "updateBy": "1", --更新人
+    "updateDate": "2019-12-18T16:00:00.000+0000", --更新时间
+    "sonList": "" --跟随子版本
+}
+</pre>
+</pre>
+===[GET]/v0.1/api/sysversion/new/versionNumber?versionNumber={versionNumber}&versionType={versionType}&versionPossess={versionPossess} ===
+*请求类型 GET
+*接口描述 根据版本号和版本类型查找最新的版本
+*请求内容
+**versionNumber:版本号
+**versionType:版本类型（1=web，2=pc，3=mac，4=android，5=ios）
+**versionPossess:版本归属（1=AI云教室，2=瀚渺）
+*响应示例
+<pre>
+{
+    "id": "1", --id主键
+    "versionNumber": "1.0.0",  --版本号
+    "versionSize": 233843863,  --更新包大小
+    "publishTime": "2019-12-18T16:00:00.000+0000",  --版本发布时间
+    "versionExplain": "AI云教室测试V1.0.0版本---就只是个测试V1.0.0V1.0.0V1.0.0",  --版本描述
+    "downloadUrl": "https://cqt-edudevai.linkclass.com.cn/CEdu-upload/app_download/cqt/ai/edu_1.0.0.exe", --版本下载地址
+    "versionPublishNames": "吴水华", --版本发布人
+    "md5": "123", --更新包md5值
+    "sha1": "123", --更新包sha1值
+    "versionGrade": 1, --版本更新等级(1=强制更新，2=提醒更新，3=无需更新，默认值3)
+    "versionType": 2, --版本类型（1=web，2=pc，3=mac，4=android，5=ios，默认值1）
+    "versionPossess": 1, --版本归属（1=AI云教室，2=瀚渺，默认值1）
+    "upgradableVersion": "", --可升级版本
+    "ascriptionVersion": "", --归属主版本
+    "createBy": "1", --创建人
+    "createDate": "2019-12-18T16:00:00.000+0000", --创建时间
+    "updateBy": "1", --更新人
+    "updateDate": "2019-12-18T16:00:00.000+0000", --更新时间
+    "sonList": "" --跟随子版本
+}
+</pre>
